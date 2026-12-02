@@ -85,6 +85,18 @@ I'm a third-year B.Tech CSE (AI & ML) student at KIET. My work follows one loop:
 </tr>
 </table>
 
+### Recently shipped
+
+<!-- recent:start -->
+- **[ProctorIQ](https://github.com/HarshDubey23/ProctorIQ)** · [README: screenshot, design rationale, pipeline diagram, confusion matrix](https://github.com/HarshDubey23/ProctorIQ/pull/8) · 2 Dec 2026
+- **[early-failure-detection-cot](https://github.com/HarshDubey23/early-failure-detection-cot)** · [Feat/risk controlled restart app e9j5wt](https://github.com/HarshDubey23/early-failure-detection-cot/pull/21) · 2 Dec 2026
+- **[abhed](https://github.com/HarshDubey23/abhed)** · [docs: autoplaying highlight loops at the top of the README](https://github.com/HarshDubey23/abhed/pull/9) · 14 Nov 2026
+- **[HarshDubey23](https://github.com/HarshDubey23/HarshDubey23)** · [Position the profile as full stack](https://github.com/HarshDubey23/HarshDubey23/pull/6) · 8 Nov 2026
+- **[StratIq](https://github.com/HarshDubey23/StratIq)** · [docs: live link now points to the Azure deployment](https://github.com/HarshDubey23/StratIq/pull/5) · 8 Nov 2026
+<!-- recent:end -->
+
+<sub>Updated daily from GitHub by <a href="tools/recent.py"><code>tools/recent.py</code></a>.</sub>
+
 ## Research
 
 <a href="https://github.com/HarshDubey23/early-failure-detection-cot"><img src="./assets/shots/research.jpg" width="100%" alt="Charts from the research: errors are not choke points, and restart is hard to beat."></a>
@@ -98,6 +110,31 @@ Two studies on when you can trust an LLM's reasoning, with Harshit Saini, Prasha
 | **Finding** | Retries inflate risk: a first-answer threshold breaks the budget in 54% of draws (ε = 0.2); a loop-level threshold holds it in every run. Checkers save generator calls, not always compute | A PRM finds 73% of human-labelled errors but only 45% of decisive steps; 33–66% of failures are decided before step one; restart beats repair at matched compute |
 | **What failed** | The FLOP advantage holds on 6 of 9 scale-up pairs but not on all 14 pooled (9/14); the hybrid policy failed 0/9 | Early signals mostly read problem difficulty (AUROC 0.588); the secondary RAG study's judge agrees only weakly with people (κ = 0.219) |
 | **Links** | [Paper](https://github.com/HarshDubey23/early-failure-detection-cot/blob/main/paper2/main.pdf) · [Preregistration](https://github.com/HarshDubey23/early-failure-detection-cot/blob/main/results/live_hotpot/PREREGISTRATION.md) | [Paper](https://github.com/HarshDubey23/early-failure-detection-cot/blob/main/paper/main.pdf) · [ChokeBench](https://huggingface.co/datasets/Harsharhs/ChokeBench) |
+
+<details>
+<summary><b>Cite</b></summary>
+
+```bibtex
+@misc{dubey2026calibrateloop,
+  title        = {Calibrate the Loop, Not the Answer: A Diagnostic Study of Risk Control in
+                  Generate--Verify--Retry Loops},
+  author       = {Dubey, Harsh and Saini, Harshit and Jain, Prashant and Kumar, Himanshu and
+                  Kaushal, Gaurav and Chaudhary, Rohit},
+  year         = {2026},
+  howpublished = {\url{https://github.com/HarshDubey23/early-failure-detection-cot}}
+}
+
+@misc{dubey2026chokepoints,
+  title        = {Errors Are Not Choke Points: Counterfactual Localisation of {LLM} Reasoning
+                  Failures, and Why Restart Is Hard to Beat},
+  author       = {Dubey, Harsh and Saini, Harshit and Jain, Prashant and Kumar, Himanshu and
+                  Kaushal, Gaurav and Chaudhary, Rohit},
+  year         = {2026},
+  howpublished = {\url{https://github.com/HarshDubey23/early-failure-detection-cot}}
+}
+```
+
+</details>
 
 <details>
 <summary><b>More projects</b></summary>
@@ -143,7 +180,11 @@ Two studies on when you can trust an LLM's reasoning, with Harshit Saini, Prasha
 - 💳 **Hackathon builds:** SELLABLE for the Razorpay AI Buildathon (AI Growth & Agentic Commerce track)
 - 📚 **Research:** two first-author preprints (not yet peer-reviewed) · [ChokeBench](https://huggingface.co/datasets/Harsharhs/ChokeBench) dataset on Hugging Face · research repository listed on the [XERJ Corpus Hub](https://hub.xerj.org/corpus/harshdubey23--early-failure-detection-cot) (a curated repository index, not a publication)
 - 🧪 **Now:** research intern on MaSecTrace, a security benchmark built from real multi-agent execution traces (Dec 2026)
-- 🔧 **Open-source pull requests (open, not yet merged):** [BerriAI/litellm#48368](https://github.com/BerriAI/litellm/pull/48368), forward provider-specific params in the Responses API for hosted vLLM · [ethz-spylab/agentdojo#232](https://github.com/ethz-spylab/agentdojo/pull/232), fix `--max-workers > 1` passing wrong arguments
+- 🔧 **Open-source pull requests** (status refreshed daily from GitHub):
+<!-- oss:start -->
+- **[BerriAI/litellm#48368](https://github.com/BerriAI/litellm/pull/48368)** (open, in review): fix(hosted_vllm): forward provider-specific params in Responses API (closes #48362)
+- **[ethz-spylab/agentdojo#232](https://github.com/ethz-spylab/agentdojo/pull/232)** (open, in review): Fix --max-workers > 1 passing wrong arguments to benchmark_suite
+<!-- oss:end -->
 - ☁️ **Certification:** AWS Certified Cloud Practitioner
 
 <picture>
