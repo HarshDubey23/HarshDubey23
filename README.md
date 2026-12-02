@@ -16,7 +16,8 @@ I build whole products: the **frontend** people use, the **backend** and databas
 
 - 🧱 **Full stack**: 7 apps live today, from Next.js and React frontends to FastAPI and Express backends on PostgreSQL, deployed on Azure and Render
 - 🛡️ **Guardrails**: 0 of 240 prompt-injection attacks moved money through SELLABLE's deterministic gate
-- 🔬 **Research**: first author of *Errors Are Not Choke Points* (preregistered; dataset [ChokeBench](https://huggingface.co/datasets/Harsharhs/ChokeBench))
+- 🔬 **Research**: first author of two preregistered LLM-reliability studies, *Calibrate the Loop, Not the Answer* and *Errors Are Not Choke Points* (dataset [ChokeBench](https://huggingface.co/datasets/Harsharhs/ChokeBench))
+- 🔐 **Zero-knowledge**: a neural credit model compiled into a 15,219-constraint circuit, verified on-chain for ~309k gas ([Saakh](https://github.com/HarshDubey23/saakh))
 - 🧪 **Now**: research intern on MaSecTrace, a public security benchmark built from real multi-agent execution traces (Dec 2026)
 - 🏆 **Winner**, CodeX 3.0 Hack Arena · 2x Smart India Hackathon (college round)
 - 🎓 B.Tech CSE (AI & ML), KIET Group of Institutions, 2028 · open to **paid remote work on agent security, LLM evaluation and MCP infrastructure**
@@ -29,7 +30,8 @@ I build whole products: the **frontend** people use, the **backend** and databas
 | ⚙️ **Backend** | FastAPI and Express services, REST APIs, JWT auth, crash-safe payment state machines, PostgreSQL/PostGIS, Supabase, SQLite, MongoDB | [SELLABLE](https://github.com/HarshDubey23/SELLABLE) · [StrataIQ](https://github.com/HarshDubey23/StratIq) · [ExpenseTracker](https://github.com/HarshDubey23/expensetracker) |
 | 🚀 **Deployment & ops** | Docker Compose on an Azure Ubuntu VM behind Caddy (automatic HTTPS, security headers, zero-error restarts), Render services, GitHub Actions CI, end-to-end and live smoke tests, database backups, load tests | [StrataIQ on Azure](https://strataiq-app.centralindia.cloudapp.azure.com/) · [SELLABLE CI](https://github.com/HarshDubey23/SELLABLE/actions) |
 | 🛡️ **Guardrails** | Deterministic policy gates for agent tool calls, prompt-injection defence, human approval bound to a hash of the exact action, signed tamper-evident ledgers | [SELLABLE](https://sellable-mcp.onrender.com) · [Abhed](https://abhed.onrender.com) |
-| 🤖 **AI & agents** | Remote MCP servers, tool calling, voice agents, RAG, LLM evaluation, where the LLM proposes and tested code decides | [SELLABLE MCP](https://sellable-mcp.onrender.com) · [Research](https://github.com/HarshDubey23/early-failure-detection-cot) |
+| 🤖 **AI & agents** | Remote MCP servers, tool calling, voice agents, RAG, LLM evaluation, where the LLM proposes and tested code decides | [SELLABLE MCP](https://sellable-mcp.onrender.com) · [RepoTale MCP](https://github.com/HarshDubey23/RepoTale) · [Research](https://github.com/HarshDubey23/early-failure-detection-cot) |
+| 🔐 **Applied crypto** | Zero-knowledge circuits (Circom, Groth16), Solidity verifiers, EdDSA signatures, nullifiers, hash-chained Ed25519 ledgers | [Saakh](https://github.com/HarshDubey23/saakh) · [Abhed](https://github.com/HarshDubey23/abhed) |
 
 ## Featured work
 
@@ -68,11 +70,11 @@ I build whole products: the **frontend** people use, the **backend** and databas
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/HarshDubey23/early-failure-detection-cot"><img src="./assets/shots/research.jpg" alt="Five charts: errors are not choke points, and restart is hard to beat."></a>
-<h3>Errors Are Not Choke Points · research</h3>
-<p>Where is an LLM's failed reasoning actually decided? Resampling from every prefix shows a verifier finds 73% of human-labelled errors but only <b>45% of decisive steps</b>, and plain restart beats repair at matched compute. Released as <b>ChokeBench</b>.</p>
-<p><code>preregistered</code> <code>4 generators</code> <code>XERJ Corpus Hub</code></p>
-<p><a href="https://github.com/HarshDubey23/early-failure-detection-cot/blob/main/paper/main.pdf"><b>Paper</b></a> · <a href="https://hub.xerj.org/corpus/harshdubey23--early-failure-detection-cot">XERJ</a> · <a href="https://huggingface.co/datasets/Harsharhs/ChokeBench">Dataset</a> · <a href="https://github.com/HarshDubey23/early-failure-detection-cot">Code</a></p>
+<a href="https://github.com/HarshDubey23/early-failure-detection-cot"><img src="./assets/shots/research.jpg" alt="Charts from the research: errors are not choke points, and restart is hard to beat."></a>
+<h3>LLM reliability research · 2 papers</h3>
+<p><b>Calibrate the Loop, Not the Answer:</b> a checker tuned on first answers breaks its error budget inside a retry loop (54% of draws at ε = 0.2); calibrating the loop holds it in every run. <b>Errors Are Not Choke Points:</b> a verifier finds 73% of human-labelled errors but only <b>45% of decisive steps</b>, and restart beats repair at matched compute. Released as <b>ChokeBench</b>.</p>
+<p><code>preregistered</code> <code>failed hypotheses reported</code> <code>XERJ Corpus Hub</code></p>
+<p><a href="https://github.com/HarshDubey23/early-failure-detection-cot/blob/main/paper2/main.pdf"><b>Paper 2</b></a> · <a href="https://github.com/HarshDubey23/early-failure-detection-cot/blob/main/paper/main.pdf"><b>Paper 1</b></a> · <a href="https://huggingface.co/datasets/Harsharhs/ChokeBench">Dataset</a> · <a href="https://github.com/HarshDubey23/early-failure-detection-cot">Code</a></p>
 </td>
 <td width="50%" valign="top">
 <a href="https://edxso-outreach-engine.onrender.com/app.html"><img src="./assets/shots/outreach.jpg" alt="Outreach engine dashboard: from 2,629 real YouTube channels to personalised, reviewed outreach."></a>
@@ -80,6 +82,22 @@ I build whole products: the **frontend** people use, the **backend** and databas
 <p>From 2,629 real YouTube channels to personalised, <b>human-reviewed</b> outreach: explainable filters, a trained niche classifier, an authenticity score, Gemini-written messages and n8n + Gmail sending with crash-safe dedupe.</p>
 <p><code>ML classifier</code> <code>Gemini</code> <code>human-in-the-loop</code></p>
 <p><a href="https://edxso-outreach-engine.onrender.com/app.html"><b>Live dashboard</b></a> · <a href="https://github.com/HarshDubey23/edxso-influencer-outreach">Code</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/HarshDubey23/saakh"><img src="./assets/shots/saakh.jpg" alt="Saakh: prove you're good for it, show nothing. A bank signs 19 numbers, your device proves a credit tier, the lending pool sees only the tier."></a>
+<h3>Saakh · zero-knowledge credit</h3>
+<p>Borrow on-chain <b>without showing your bank statement</b>. A neural credit model is compiled into a Circom circuit; your browser proves your tier from a bank-signed statement in about a second, and a Solidity contract learns one letter. 7 of 7 cheating attacks are stopped, each as a test.</p>
+<p><code>15,219 constraints</code> <code>256-byte proof</code> <code>~309k gas</code></p>
+<p><a href="https://github.com/HarshDubey23/saakh/blob/main/media/saakh-tour.mp4"><b>97-second tour</b></a> · <a href="https://github.com/HarshDubey23/saakh">Code</a></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://harshdubey23.github.io/RepoTale/"><img src="./assets/shots/repotale.jpg" alt="RepoTale drawing the architecture of a real repository from its import graph, with narration."></a>
+<h3>RepoTale</h3>
+<p>Understand any codebase and <b>trust what you are told</b>. Architecture from the real import graph, a reading order, pull-request impact, and an MCP server so coding agents ask <i>"what breaks if I change this?"</i> instead of grepping. Every claim points at a file and line.</p>
+<p><code>MCP server</code> <code>npm</code> <code>narrated films</code></p>
+<p><a href="https://harshdubey23.github.io/RepoTale/"><b>Live site</b></a> · <a href="https://github.com/HarshDubey23/RepoTale">Code</a> · <a href="https://www.npmjs.com/package/@theharshdubey/reporeel">npm</a></p>
 </td>
 </tr>
 </table>
@@ -91,6 +109,7 @@ I build whole products: the **frontend** people use, the **backend** and databas
 | Project | What it is | Links |
 | --- | --- | --- |
 | **Fraud scoring API** | XGBoost on a leakage-safe temporal split: PR-AUC 0.793 on unseen future transactions, and an honest note that it doesn't beat logistic regression | [Live API](https://fraud-scoring-api-jl0v.onrender.com/docs) · [Code](https://github.com/HarshDubey23/Credit-Card-Fraud-Detection) |
+| **RAG + LLM-as-judge** | Hybrid BM25 + dense retrieval on LanceDB, and a judge pipeline checked for position and self-preference bias; 991 judge calls for $0 | [Code](https://github.com/HarshDubey23/genai-rag-llm-judge) |
 | **abhed-mcp** | Zero-dependency MCP server that puts any agent's tool calls behind Abhed's gate | [Code](https://github.com/HarshDubey23/abhed-mcp) |
 | **RAG pipeline** | Medical document RAG with hybrid search, reranking and page-level citations | [Code](https://github.com/HarshDubey23/Rag_Pipeline) |
 | **ExpenseTracker** | React 19 + Express 5 + MongoDB finance tracker with JWT auth, bcrypt, Helmet and user-scoped CRUD | [Code](https://github.com/HarshDubey23/expensetracker) |
@@ -108,6 +127,7 @@ I build whole products: the **frontend** people use, the **backend** and databas
 | **622** | passing automated tests in SELLABLE (invariants, security, chaos, concurrency) | concurrency is still single-node SQLite |
 | **1 / 47** | attacks that got through Abhed without a human (24/26 blocked on the SDK path, 0/18 false blocks) | stand-in model; the no-code gateway relies on human holds for 10 of 21 |
 | **45% vs 73%** | decisive reasoning steps vs human-labelled errors a verifier finds | ChokeBench v1, 230 failed traces, exploratory |
+| **0 / 4,500** | held-out people whose Saakh credit tier changes when the model is compiled into the circuit | data is UCI Taiwan 2005; single-party trusted setup |
 | **27 KB** | ProctorIQ's attention model, running in the browser | 99.2% on 30 acted clips from one webcam |
 | **0.793** | fraud PR-AUC on a temporal test split | not better than logistic regression |
 
@@ -121,6 +141,7 @@ I build whole products: the **frontend** people use, the **backend** and databas
 **Backend:** FastAPI · Express · REST · JWT auth · PostgreSQL / PostGIS · Supabase · MongoDB  
 **Deploy:** Docker · Caddy · Azure VM · Render · GitHub Actions · Playwright end-to-end tests  
 **Guardrails & agents:** MCP servers · tool calling · guardrails · prompt-injection defence · human-in-the-loop approval · OpenAI / Gemini / Groq APIs  
+**Zero-knowledge:** Circom · Groth16 · snarkjs · Solidity · EdDSA-Poseidon  
 **ML:** PyTorch · XGBoost · ONNX · MediaPipe · process reward models · calibration · bootstrap CIs · adversarial red-teaming
 
 ## Recognition
