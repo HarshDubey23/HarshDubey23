@@ -12,7 +12,7 @@
 
 ### I take an AI problem from the question to the deployed product, and I measure it before I trust it.
 
-I'm a third-year B.Tech CSE (AI & ML) student at KIET. My work follows one loop: **investigate** where an AI system actually fails, **design** an architecture where the model can't cause that failure, **build** it end to end, **evaluate** it against real attacks or held-out data, and **ship** it with the caveats written next to the numbers. Seven of the projects below are live today, and every headline number links to the file that produced it.
+I'm a third-year B.Tech CSE (AI & ML) student at KIET. My work follows one loop: **investigate** where an AI system actually fails, **design** an architecture where the model can't cause that failure, **build** it end to end, **evaluate** it against real attacks or held-out data, and **ship** it with the caveats written next to the numbers. Eight of the projects below are live today, and every headline number links to the file that produced it.
 
 ## Start here: what are you hiring for?
 
@@ -60,11 +60,11 @@ I'm a third-year B.Tech CSE (AI & ML) student at KIET. My work follows one loop:
 <p><a href="https://proctoriq-exam.onrender.com"><b>Live site</b></a> · <a href="https://github.com/HarshDubey23/ProctorIQ">Code</a></p>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/HarshDubey23/saakh"><img src="./assets/shots/saakh.jpg" alt="Saakh: prove you're good for it, show nothing. A bank signs 19 numbers, your device proves a credit tier, the lending pool sees only the tier."></a>
+<a href="https://harshdubey23.github.io/saakh/"><img src="./assets/shots/saakh.jpg" alt="Saakh: prove you're good for it, show nothing. A bank signs 19 numbers, your device proves a credit tier, the lending pool sees only the tier."></a>
 <h3>Saakh · zero-knowledge credit</h3>
 <p>Borrow on-chain <b>without showing your bank statement</b>. A neural credit model is compiled into a Circom circuit; your browser proves your tier from a bank-signed statement in about a second, and a Solidity contract learns one letter. 7 of 7 cheating attacks are stopped, each as a test.</p>
 <p><code>15,219 constraints</code> <code>256-byte proof</code> <code>~309k gas</code></p>
-<p><a href="https://github.com/HarshDubey23/saakh/blob/main/media/saakh-tour.mp4"><b>97-second tour</b></a> · <a href="https://github.com/HarshDubey23/saakh">Code</a></p>
+<p><a href="https://harshdubey23.github.io/saakh/"><b>Live demo</b></a> · <a href="https://github.com/HarshDubey23/saakh/blob/main/media/saakh-tour.mp4">97-second tour</a> · <a href="https://github.com/HarshDubey23/saakh">Code</a></p>
 </td>
 </tr>
 <tr>
@@ -132,7 +132,7 @@ Two studies on when you can trust an LLM's reasoning, with Harshit Saini, Prasha
 
 | Level | Skills | Where it is proven |
 | --- | --- | --- |
-| **Deployed and kept running** | FastAPI · Next.js 15 / React · TypeScript · PostgreSQL + PostGIS · Docker Compose behind Caddy on an Azure VM · Render · GitHub Actions CI · remote MCP servers | StrataIQ, SELLABLE MCP, Abhed, ProctorIQ, the fraud API: seven apps live today |
+| **Deployed and kept running** | FastAPI · Next.js 15 / React · TypeScript · PostgreSQL + PostGIS · Docker Compose behind Caddy on an Azure VM · Render · GitHub Actions CI · remote MCP servers | StrataIQ, SELLABLE MCP, Abhed, ProctorIQ, the fraud API, RepoTale and Saakh: eight apps live today |
 | **Built and tested in projects** | Tool calling and agent guardrails · prompt-injection evaluation · RAG with hybrid retrieval (LanceDB, BM25, RRF) · LLM-as-judge · PyTorch · ONNX Runtime Web · MediaPipe · XGBoost · Circom / Groth16 / Solidity · Express + MongoDB · Supabase · Playwright | SELLABLE, Abhed, genai-rag-llm-judge, ProctorIQ, Saakh, fraud detection, ExpenseTracker |
 | **Research methods** | Preregistration · bootstrap CIs · conformal-style risk control (Learn-then-Test) · process reward models · batched inference with vLLM · benchmark construction | early-failure-detection-cot, ChokeBench |
 | **Still developing** | LLM fine-tuning beyond lab scale · Redis and caching · multi-node databases · Kubernetes | NLP labs only; not yet in a shipped project |
