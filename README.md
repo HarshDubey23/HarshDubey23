@@ -93,6 +93,7 @@ I'm a third-year B.Tech CSE (AI & ML) student at KIET. My work follows one loop:
 - **[abhed](https://github.com/HarshDubey23/abhed)** · [docs: autoplaying highlight loops at the top of the README](https://github.com/HarshDubey23/abhed/pull/9) · 14 Nov 2026
 - **[HarshDubey23](https://github.com/HarshDubey23/HarshDubey23)** · [Position the profile as full stack](https://github.com/HarshDubey23/HarshDubey23/pull/6) · 8 Nov 2026
 - **[StratIq](https://github.com/HarshDubey23/StratIq)** · [docs: live link now points to the Azure deployment](https://github.com/HarshDubey23/StratIq/pull/5) · 8 Nov 2026
+- **[StrataIQ](https://github.com/HarshDubey23/StrataIQ)** · [Production ready](https://github.com/HarshDubey23/StrataIQ/pull/5) · 7 Nov 2026
 <!-- recent:end -->
 
 <sub>Updated daily from GitHub by <a href="tools/recent.py"><code>tools/recent.py</code></a>.</sub>
