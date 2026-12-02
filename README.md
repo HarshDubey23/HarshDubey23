@@ -1,24 +1,25 @@
 <!-- Banner: tools/banner.py. Screenshots in assets/shots are taken from the live apps. -->
 
-<a href="https://iamharshdubey.onrender.com"><img src="./assets/banner.svg" width="100%" alt="Harsh Dubey, full-stack and agentic AI engineer. I ship full-stack products, and AI agents that can't go off the rails: a policy gate blocks an over-budget payment and a prompt injection, allows a read-only search, and holds a refund for human approval."></a>
+<a href="https://iamharshdubey.vercel.app"><img src="./assets/banner.svg" width="100%" alt="Harsh Dubey, full-stack and agentic AI engineer. I ship full-stack products, and AI agents that can't go off the rails: a policy gate blocks an over-budget payment and a prompt injection, allows a read-only search, and holds a refund for human approval."></a>
 
 <p align="center">
-  <a href="https://iamharshdubey.onrender.com"><img src="https://img.shields.io/badge/Portfolio-iamharshdubey-0b0f14?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
+  <a href="https://iamharshdubey.vercel.app"><img src="https://img.shields.io/badge/Portfolio-iamharshdubey-0b0f14?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
   <a href="https://www.linkedin.com/in/harsh-dubey-224b08328"><img src="https://img.shields.io/badge/LinkedIn-Harsh_Dubey-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:harshimp123455@gmail.com"><img src="https://img.shields.io/badge/Email-Hire_me-d29922?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-  <a href="https://hub.xerj.org/corpus/harshdubey23--early-failure-detection-cot"><img src="https://img.shields.io/badge/Research-XERJ_Corpus_Hub-0b7285?style=for-the-badge" alt="Research on XERJ Corpus Hub"></a>
+  <a href="https://iamharshdubey.vercel.app/resume.pdf"><img src="https://img.shields.io/badge/Resume-PDF-444?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Resume PDF"></a>
   <a href="https://huggingface.co/datasets/Harsharhs/ChokeBench"><img src="https://img.shields.io/badge/Dataset-ChokeBench-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="ChokeBench on Hugging Face"></a>
 </p>
 
-### Full stack, end to end, with guardrails built in.
+### I build the layer that decides whether an AI agent's action is allowed, and I measure it with real attacks.
 
-I build whole products: the **frontend** people use, the **backend** and database behind it, the **deployment** that keeps it running, and the **guardrails** that stop an AI agent from doing something it shouldn't. Every project below is **live in production**, tested in CI, and published with its numbers and the caveat next to them.
+I build whole products: the **frontend** people use, the **backend** and database behind it, the **deployment** that keeps it running, and the **guardrails** that stop an AI agent from doing something it shouldn't. Every project below has a live demo, CI, and its numbers published with the caveat next to them.
 
 - 🧱 **Full stack**: 7 apps live today, from Next.js and React frontends to FastAPI and Express backends on PostgreSQL, deployed on Azure and Render
 - 🛡️ **Guardrails**: 0 of 240 prompt-injection attacks moved money through SELLABLE's deterministic gate
-- 🔬 **Research**: first author of *Errors Are Not Choke Points*, selected for the [XERJ Corpus Hub](https://hub.xerj.org/corpus/harshdubey23--early-failure-detection-cot)
+- 🔬 **Research**: first author of *Errors Are Not Choke Points* (preregistered; dataset [ChokeBench](https://huggingface.co/datasets/Harsharhs/ChokeBench))
+- 🧪 **Now**: research intern on MaSecTrace, a public security benchmark built from real multi-agent execution traces (Dec 2026)
 - 🏆 **Winner**, CodeX 3.0 Hack Arena · 2x Smart India Hackathon (college round)
-- 🎓 B.Tech CSE (AI & ML), KIET Group of Institutions, 2028 · open to **full-stack, AI and LLM engineering internships**
+- 🎓 B.Tech CSE (AI & ML), KIET Group of Institutions, 2028 · open to **paid remote work on agent security, LLM evaluation and MCP infrastructure**
 
 ## What I do end to end
 
@@ -38,14 +39,14 @@ I build whole products: the **frontend** people use, the **backend** and databas
 <a href="https://sellable-mcp.onrender.com"><img src="./assets/shots/sellable.jpg" alt="SELLABLE MCP landing page: give your agent a wallet it can't open."></a>
 <h3>SELLABLE</h3>
 <p>A shopping agent that <b>structurally cannot spend your money</b>. The LLM may only propose a SKU and a quantity; a 12-rule deterministic, fail-closed gateway decides whether money moves, at p95 &lt; 5 ms. Remote MCP server for Claude, ChatGPT, Cursor and VS Code.</p>
-<p><code>0 / 240 attacks moved money</code> <code>578 tests</code> <code>PyPI</code></p>
+<p><code>0 / 240 attacks moved money</code> <code>622 tests</code> <code>PyPI</code></p>
 <p><a href="https://sellable-mcp.onrender.com"><b>Live MCP server</b></a> · <a href="https://github.com/HarshDubey23/SELLABLE">Code</a> · <a href="https://pypi.org/project/sellable-mcp/">PyPI</a></p>
 </td>
 <td width="50%" valign="top">
 <a href="https://abhed.onrender.com"><img src="./assets/shots/abhed.jpg" alt="Abhed landing page: the accountability layer for AI agents."></a>
 <h3>Abhed · CodeX 3.0 winner</h3>
 <p>One gate for every action an AI agent takes. A rulebook checks each tool call, risky ones go to a person's phone, and every decision lands on a hash-chained, Ed25519-signed ledger. I owned AI security and backend in a team of five.</p>
-<p><code>23 / 26 attacks blocked</code> <code>0 / 18 false blocks</code> <code>MCP</code></p>
+<p><code>1 / 47 attacks through</code> <code>0 / 18 false blocks</code> <code>MCP</code></p>
 <p><a href="https://abhed.onrender.com"><b>Live app</b></a> · <a href="https://github.com/HarshDubey23/abhed">Code</a> · <a href="https://github.com/HarshDubey23/abhed-mcp">MCP server</a></p>
 </td>
 </tr>
@@ -104,8 +105,8 @@ I build whole products: the **frontend** people use, the **backend** and databas
 | Number | What it measures | Caveat |
 | ---: | --- | --- |
 | **0 / 240** | attacks that moved money through SELLABLE, vs 13% with a standard pay tool | three open-weight models, 864 calls, 95% CI 0–2% |
-| **578** | automated tests in SELLABLE (invariants, security, chaos, concurrency) | concurrency is still single-node SQLite |
-| **23 / 26** | attacks blocked by Abhed's SDK path, 0 of 18 normal actions wrongly blocked | the no-code gateway let 6 of 21 through |
+| **622** | passing automated tests in SELLABLE (invariants, security, chaos, concurrency) | concurrency is still single-node SQLite |
+| **1 / 47** | attacks that got through Abhed without a human (24/26 blocked on the SDK path, 0/18 false blocks) | stand-in model; the no-code gateway relies on human holds for 10 of 21 |
 | **45% vs 73%** | decisive reasoning steps vs human-labelled errors a verifier finds | ChokeBench v1, 230 failed traces, exploratory |
 | **27 KB** | ProctorIQ's attention model, running in the browser | 99.2% on 30 acted clips from one webcam |
 | **0.793** | fraud PR-AUC on a temporal test split | not better than logistic regression |
@@ -126,7 +127,7 @@ I build whole products: the **frontend** people use, the **backend** and databas
 
 - 🥇 **Winner**, CodeX 3.0 Hack Arena, with Abhed (team of five)
 - 🥇 **Winner**, Smart India Hackathon, college round (2x) · **Winner**, Innotech (department)
-- 📚 Research selected for the **XERJ Corpus Hub** as a reference for AI agents
+- 📚 Research repo listed on the XERJ Corpus Hub
 - 💳 Built SELLABLE for the **Razorpay AI Buildathon** · ☁️ **AWS Certified Cloud Practitioner**
 
 <picture>
@@ -134,4 +135,4 @@ I build whole products: the **frontend** people use, the **backend** and databas
   <img src="https://raw.githubusercontent.com/HarshDubey23/HarshDubey23/output/snake-light.svg" width="100%" alt="My contribution graph for the last year, eaten by a snake.">
 </picture>
 
-<p align="center"><b>Hiring a full-stack or AI engineer intern?</b> <a href="mailto:harshimp123455@gmail.com">harshimp123455@gmail.com</a> · <a href="https://www.linkedin.com/in/harsh-dubey-224b08328">LinkedIn</a> · <a href="https://iamharshdubey.onrender.com">Portfolio</a></p>
+<p align="center"><b>Need someone to test or build your agent guardrails?</b> <a href="mailto:harshimp123455@gmail.com">harshimp123455@gmail.com</a> · <a href="https://www.linkedin.com/in/harsh-dubey-224b08328">LinkedIn</a> · <a href="https://iamharshdubey.vercel.app">Portfolio</a> · <a href="https://iamharshdubey.vercel.app/resume.pdf">Resume</a></p>
