@@ -18,6 +18,7 @@ from pathlib import Path
 USER = "HarshDubey23"
 README = Path(__file__).resolve().parent.parent / "README.md"
 MIN_STARS = 500  # keeps class-assignment and teammate repos out of "open source"
+SKIP = {USER, "StratIq"}  # the profile itself, and a superseded copy of StrataIQ
 
 
 def api(path):
@@ -43,9 +44,10 @@ def repo_of(item):
 
 def recent_lines():
     out, seen = [], set()
-    for it in search(f"is:pr is:merged author:{USER} user:{USER}", 30):
+    items = sorted(search(f"is:pr is:merged author:{USER} user:{USER}", 50), key=lambda i: i["closed_at"], reverse=True)
+    for it in items:
         repo = repo_of(it).split("/")[1]
-        if repo in seen or len(out) == 6:
+        if repo in seen or repo in SKIP or len(out) == 6:
             continue  # one line per repository: what shipped where
         seen.add(repo)
         out.append(f"- **[{repo}](https://github.com/{USER}/{repo})** · [{it['title']}]({it['html_url']}) · {day(it['closed_at'])}")
