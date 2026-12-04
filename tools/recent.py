@@ -44,7 +44,7 @@ def repo_of(item):
 
 def recent_lines():
     out, seen = [], set()
-    items = sorted(search(f"is:pr is:merged author:{USER} user:{USER}", 50), key=lambda i: i["closed_at"], reverse=True)
+    items = sorted(search(f"is:public is:pr is:merged author:{USER} user:{USER}", 50), key=lambda i: i["closed_at"], reverse=True)
     for it in items:
         repo = repo_of(it).split("/")[1]
         if repo in seen or repo in SKIP or len(out) == 6:
@@ -56,7 +56,7 @@ def recent_lines():
 
 def oss_lines():
     out, stars = [], {}
-    for it in search(f"is:pr author:{USER} -user:{USER}", 50):
+    for it in search(f"is:public is:pr author:{USER} -user:{USER}", 50):
         repo = repo_of(it)
         if repo not in stars:
             stars[repo] = api(f"/repos/{repo}")["stargazers_count"]
@@ -65,7 +65,7 @@ def oss_lines():
         merged = bool(it.get("pull_request", {}).get("merged_at"))
         if it["state"] == "closed" and not merged:
             continue  # declined or withdrawn: not a contribution
-        status = "merged" if merged else "open, in review"
+        status = "merged" if merged else "open"
         num = it["html_url"].rsplit("/", 1)[1]
         out.append(f"- **[{repo}#{num}]({it['html_url']})** ({status}): {it['title']}")
     return out or ["- None open right now."]
