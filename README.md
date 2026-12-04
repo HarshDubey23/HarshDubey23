@@ -88,12 +88,12 @@ I'm a third-year B.Tech CSE (AI & ML) student at KIET. My work follows one loop:
 ### Recently shipped
 
 <!-- recent:start -->
+- **[SELLABLE](https://github.com/HarshDubey23/SELLABLE)** · [README: headline result above the fold, real screenshots, install fix, fresh evidence](https://github.com/HarshDubey23/SELLABLE/pull/24) · 2 Dec 2026
 - **[ProctorIQ](https://github.com/HarshDubey23/ProctorIQ)** · [README: screenshot, design rationale, pipeline diagram, confusion matrix](https://github.com/HarshDubey23/ProctorIQ/pull/8) · 2 Dec 2026
 - **[abhed-mcp](https://github.com/HarshDubey23/abhed-mcp)** · [README: point the core link at abhed](https://github.com/HarshDubey23/abhed-mcp/pull/6) · 2 Dec 2026
 - **[early-failure-detection-cot](https://github.com/HarshDubey23/early-failure-detection-cot)** · [Feat/risk controlled restart app e9j5wt](https://github.com/HarshDubey23/early-failure-detection-cot/pull/21) · 2 Dec 2026
 - **[abhed](https://github.com/HarshDubey23/abhed)** · [docs: autoplaying highlight loops at the top of the README](https://github.com/HarshDubey23/abhed/pull/9) · 14 Nov 2026
 - **[StrataIQ](https://github.com/HarshDubey23/StrataIQ)** · [Production ready](https://github.com/HarshDubey23/StrataIQ/pull/5) · 7 Nov 2026
-- **[SELLABLE](https://github.com/HarshDubey23/SELLABLE)** · [Package for PyPI, add release automation, contributor docs and PR review](https://github.com/HarshDubey23/SELLABLE/pull/6) · 3 Nov 2026
 <!-- recent:end -->
 
 <sub>Updated daily from GitHub by <a href="tools/recent.py"><code>tools/recent.py</code></a>.</sub>
