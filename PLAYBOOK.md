@@ -18,5 +18,5 @@ The snake refreshes itself twice a day; run **Contribution snake** once from the
 No second accounts or spam PRs: recruiters click through, and fake activity breaks GitHub's terms.
 
 ## Housekeeping
-- `chandra` has a `.env` committed publicly. Rotate any keys in it and purge it from history.
+- The profile’s activity sections use public pull requests. Run `python tools/recent.py --selftest` to check the markers before refreshing them.
 - Turn on Settings, Public profile, "Include private contributions".
