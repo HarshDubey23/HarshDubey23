@@ -88,12 +88,12 @@ I'm a third-year B.Tech CSE (AI & ML) student at KIET. My work follows one loop:
 ### Recently shipped
 
 <!-- recent:start -->
+- **[abhed](https://github.com/HarshDubey23/abhed)** · [Align the gateway summary with the measured evaluation](https://github.com/HarshDubey23/abhed/pull/10) · 4 Dec 2026
+- **[nlp_labs](https://github.com/HarshDubey23/nlp_labs)** · [Make the first NLP lab runnable with sample reviews](https://github.com/HarshDubey23/nlp_labs/pull/1) · 4 Dec 2026
+- **[DecodeLabs_internship](https://github.com/HarshDubey23/DecodeLabs_internship)** · [Make the internship demos runnable from a fresh checkout](https://github.com/HarshDubey23/DecodeLabs_internship/pull/1) · 4 Dec 2026
+- **[genai-rag-llm-judge](https://github.com/HarshDubey23/genai-rag-llm-judge)** · [Reproduce the judge evaluation offline](https://github.com/HarshDubey23/genai-rag-llm-judge/pull/1) · 4 Dec 2026
+- **[Rag_Pipeline](https://github.com/HarshDubey23/Rag_Pipeline)** · [Fix local Gemini setup and document PDF retrieval](https://github.com/HarshDubey23/Rag_Pipeline/pull/1) · 4 Dec 2026
 - **[SELLABLE](https://github.com/HarshDubey23/SELLABLE)** · [README: headline result above the fold, real screenshots, install fix, fresh evidence](https://github.com/HarshDubey23/SELLABLE/pull/24) · 2 Dec 2026
-- **[ProctorIQ](https://github.com/HarshDubey23/ProctorIQ)** · [README: screenshot, design rationale, pipeline diagram, confusion matrix](https://github.com/HarshDubey23/ProctorIQ/pull/8) · 2 Dec 2026
-- **[abhed-mcp](https://github.com/HarshDubey23/abhed-mcp)** · [README: point the core link at abhed](https://github.com/HarshDubey23/abhed-mcp/pull/6) · 2 Dec 2026
-- **[early-failure-detection-cot](https://github.com/HarshDubey23/early-failure-detection-cot)** · [Feat/risk controlled restart app e9j5wt](https://github.com/HarshDubey23/early-failure-detection-cot/pull/21) · 2 Dec 2026
-- **[abhed](https://github.com/HarshDubey23/abhed)** · [docs: autoplaying highlight loops at the top of the README](https://github.com/HarshDubey23/abhed/pull/9) · 14 Nov 2026
-- **[StrataIQ](https://github.com/HarshDubey23/StrataIQ)** · [Production ready](https://github.com/HarshDubey23/StrataIQ/pull/5) · 7 Nov 2026
 <!-- recent:end -->
 
 <sub>Updated daily from GitHub by <a href="tools/recent.py"><code>tools/recent.py</code></a>.</sub>
@@ -183,8 +183,8 @@ Two studies on when you can trust an LLM's reasoning, with Harshit Saini, Prasha
 - 🧪 **Now:** research intern on MaSecTrace, a security benchmark built from real multi-agent execution traces (Dec 2026)
 - 🔧 **Open-source pull requests** (status refreshed daily from GitHub):
 <!-- oss:start -->
-- **[BerriAI/litellm#48368](https://github.com/BerriAI/litellm/pull/48368)** (open, in review): fix(hosted_vllm): forward provider-specific params in Responses API (closes #48362)
-- **[ethz-spylab/agentdojo#232](https://github.com/ethz-spylab/agentdojo/pull/232)** (open, in review): Fix --max-workers > 1 passing wrong arguments to benchmark_suite
+- **[BerriAI/litellm#48368](https://github.com/BerriAI/litellm/pull/48368)** (open): fix(hosted_vllm): forward provider-specific params in Responses API (closes #48362)
+- **[ethz-spylab/agentdojo#232](https://github.com/ethz-spylab/agentdojo/pull/232)** (open): Fix --max-workers > 1 passing wrong arguments to benchmark_suite
 <!-- oss:end -->
 - ☁️ **Certification:** AWS Certified Cloud Practitioner
 
