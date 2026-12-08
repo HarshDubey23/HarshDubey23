@@ -1,6 +1,6 @@
-<!-- Profile header: assets/profile-header-warm.svg. Screenshots in assets/shots come from the live apps or a keyless local run. -->
+<!-- Profile header: assets/profile-header.svg. Screenshots in assets/shots come from the live apps or a keyless local run. -->
 
-<img src="./assets/profile-header-warm.svg" width="100%" alt="Harsh Dubey: Applied AI and LLM evaluation">
+<img src="./assets/profile-header.svg" width="100%" alt="Harsh Dubey: Applied AI and LLM evaluation">
 
 **[Portfolio](https://iamharshdubey.vercel.app)** · [Résumé](https://iamharshdubey.vercel.app/resume.pdf) · [LinkedIn](https://www.linkedin.com/in/harsh-dubey-224b08328) · [Email](mailto:harshimp123455@gmail.com) · [ChokeBench](https://huggingface.co/datasets/Harsharhs/ChokeBench)
 
