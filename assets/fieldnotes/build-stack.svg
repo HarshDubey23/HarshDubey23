@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="540" viewBox="0 0 1160 540" role="img" aria-labelledby="title desc">
+  <title id="title">The engineering stack</title>
+  <desc id="desc">Build with web interfaces and APIs, model with retrieval and inference, and verify with tests and evaluations.</desc>
+  <rect width="1160" height="540" fill="#203a32"/>
+  <path d="M44 91H1116 M44 464H1116" stroke="#a8b8a8" opacity=".57"/>
+  <text x="44" y="64" fill="#e8dfca" font-family="DejaVu Sans Mono, monospace" font-size="24" font-weight="bold" letter-spacing="3">FIELD NOTES / ENGINEERING STACK</text>
+  <g fill="none" stroke="#79988b" stroke-width="1.4" opacity=".46">
+    <path d="M625 125H1113 M625 182H1113 M625 239H1113 M625 296H1113 M625 353H1113 M625 410H1113"/>
+    <path d="M629 122V432 M705 122V432 M781 122V432 M857 122V432 M933 122V432 M1009 122V432 M1085 122V432"/>
+  </g>
+  <g fill="#f1e7d1" font-family="Georgia, DejaVu Serif, serif" font-size="83">
+    <text x="43" y="198">Build.</text><text x="43" y="301">Model.</text><text x="43" y="404">Verify.</text>
+  </g>
+  <g fill="none" stroke="#c1cdb9" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M639 170h143c57 0 75 111 133 111h157"/>
+    <path d="M639 281h433"/>
+    <path d="M639 392h143c57 0 75 -111 133 -111"/>
+  </g>
+  <g stroke="#c1cdb9" stroke-width="3" fill="#203a32">
+    <circle cx="639" cy="170" r="10"/><circle cx="639" cy="281" r="10"/><circle cx="639" cy="392" r="10"/>
+  </g>
+  <circle cx="1074" cy="281" r="15" fill="#e08b65"/>
+  <text x="44" y="508" fill="#e8dfca" font-family="DejaVu Sans Mono, monospace" font-size="21" font-weight="bold" letter-spacing="2">WEB + APIs  /  AI + ML  /  TESTS + EVALS</text>
+</svg>
