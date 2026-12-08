@@ -1,16 +1,10 @@
-<!-- Banner: tools/banner.py. Screenshots in assets/shots come from the live apps or a keyless local run. -->
+<!-- Profile header: assets/profile-header.svg. Screenshots in assets/shots come from the live apps or a keyless local run. -->
 
-<a href="https://iamharshdubey.vercel.app"><img src="./assets/banner.svg" width="100%" alt="Harsh Dubey, AI engineer. I build AI systems, then measure whether they deserve to be trusted: a policy gate blocks an over-budget payment and a prompt injection, allows a read-only search, and holds a refund for human approval."></a>
+<img src="./assets/profile-header.svg" width="100%" alt="Harsh Dubey: Applied AI and LLM evaluation">
 
-<p align="center">
-  <a href="https://iamharshdubey.vercel.app"><img src="https://img.shields.io/badge/Portfolio-iamharshdubey-0b0f14?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
-  <a href="https://www.linkedin.com/in/harsh-dubey-224b08328"><img src="https://img.shields.io/badge/LinkedIn-Harsh_Dubey-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="mailto:harshimp123455@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-d29922?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-  <a href="https://iamharshdubey.vercel.app/resume.pdf"><img src="https://img.shields.io/badge/Resume-PDF-444?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Resume PDF"></a>
-  <a href="https://huggingface.co/datasets/Harsharhs/ChokeBench"><img src="https://img.shields.io/badge/Dataset-ChokeBench-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="ChokeBench on Hugging Face"></a>
-</p>
+**[Portfolio](https://iamharshdubey.vercel.app)** · [Résumé](https://iamharshdubey.vercel.app/resume.pdf) · [LinkedIn](https://www.linkedin.com/in/harsh-dubey-224b08328) · [Email](mailto:harshimp123455@gmail.com) · [ChokeBench](https://huggingface.co/datasets/Harsharhs/ChokeBench)
 
-### I take an AI problem from the question to the deployed product, and I measure it before I trust it.
+### I build AI systems and test where they fail.
 
 I'm a third-year B.Tech CSE (AI & ML) student at KIET. My work follows one loop: **investigate** where an AI system actually fails, **design** an architecture where the model can't cause that failure, **build** it end to end, **evaluate** it against real attacks or held-out data, and **ship** it with the caveats written next to the numbers. Eight of the projects below are live today, and every headline number links to the file that produced it.
 

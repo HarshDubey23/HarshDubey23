@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 244" role="img" aria-labelledby="title desc">
+  <title id="title">Harsh Dubey</title>
+  <desc id="desc">AI engineering and LLM evaluation. Warm grey with burgundy and brass details.</desc>
+  <defs>
+    <linearGradient id="stone" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0" stop-color="#f1eeea"/>
+      <stop offset="1" stop-color="#dfdbd5"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="1038" height="242" rx="19" fill="url(#stone)" stroke="#c9c3bc" stroke-width="2"/>
+  <path d="M57 43h33" stroke="#9b702a" stroke-width="3" stroke-linecap="round"/>
+  <text x="105" y="49" fill="#743838" font-family="Arial,Helvetica,sans-serif" font-weight="700" font-size="17" letter-spacing="3">ENGINEERING PORTFOLIO</text>
+  <text x="55" y="135" fill="#282423" font-family="Arial,Helvetica,sans-serif" font-weight="700" font-size="72" letter-spacing="-2.6">Harsh Dubey</text>
+  <text x="58" y="181" fill="#514843" font-family="Arial,Helvetica,sans-serif" font-size="29" letter-spacing=".1">Applied AI · LLM evaluation</text>
+  <path d="M689 37v170" stroke="#c7c0b7" stroke-width="1.5"/>
+  <g fill="none">
+    <circle cx="865" cy="122" r="84" stroke="#b7ada1" stroke-width="1.2"/>
+    <circle cx="865" cy="122" r="57" stroke="#b7ada1" stroke-width="1.2"/>
+    <path d="M809 59a84 84 0 0 1 121 10" stroke="#9b702a" stroke-width="3" stroke-linecap="round"/>
+    <path d="M749 157h51l65-35 70-43h42" stroke="#743838" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <circle cx="800" cy="157" r="5" fill="#f1eeea" stroke="#743838" stroke-width="2"/>
+  <circle cx="865" cy="122" r="8" fill="#743838" stroke="#f1eeea" stroke-width="3"/>
+  <circle cx="935" cy="79" r="5" fill="#f1eeea" stroke="#9b702a" stroke-width="2.5"/>
+</svg>
