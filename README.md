@@ -1,67 +1,109 @@
-<!-- Compact Field Notes. Full case studies and repository index are in PORTFOLIO.md. -->
-<picture>
-  <source media="(max-width: 600px)" srcset="./assets/fieldnotes/cover-mobile.jpg">
-  <img src="./assets/fieldnotes/cover.jpg" width="100%" alt="Harsh Dubey, Field Notes. Editorial illustration of a miniature city map.">
-</picture>
+<!-- Field Notes: each project image links to its own accessible case. Do not remove the two refresh marker pairs. -->
+<img src="./assets/gallery-index/masthead.jpg" width="100%" alt="Harsh Dubey · Field Notes project index. Editorial illustration, not a product screenshot.">
 
-# Full-stack AI engineering
+# Applied AI, with proof
 
-I build AI products from interface to deployment, then test the decisions they make. My work spans geospatial simulation, agent safeguards, and LLM evaluation.
+[Full Stack](#full-stack) · [AI &amp; ML](#ai-and-machine-learning) · [Research](#research) · [Full portfolio](./PORTFOLIO.md) · [LinkedIn](https://www.linkedin.com/in/harsh-dubey-224b08328/) · [Email](mailto:harshimp123455@gmail.com)
 
-**Harsh Dubey · CSE (AI & ML), KIET · 2028** · [LinkedIn](https://www.linkedin.com/in/harsh-dubey-224b08328/) · [Email](mailto:harshimp123455@gmail.com)
-
-[**Full portfolio**](./PORTFOLIO.md) · [Full Stack](./PORTFOLIO.md#full-stack) · [AI/ML](./PORTFOLIO.md#ai-and-machine-learning) · [Research](./PORTFOLIO.md#research)
+<sub>KIET · B.Tech CSE (AI &amp; ML) · 2028 · AWS Certified Cloud Practitioner</sub>
 
 <table width="100%">
 <tr>
 <td width="50%" valign="top">
-<h2>Selected work</h2>
-<a href="https://strataiq-app.centralindia.cloudapp.azure.com/"><img src="./assets/fieldnotes/strataiq.jpg" width="100%" alt="StrataIQ: actual Azure demo with a 3D view of Austin and 10,000 synthetic customers per scenario."></a>
-<h3>StrataIQ</h3>
-<p>Tests a business location with <strong>10,000 synthetic customers</strong> per scenario. Estimates, not observed sales.<br>
-<a href="https://strataiq-app.centralindia.cloudapp.azure.com/">Azure demo</a> · <a href="https://strataiq-app.centralindia.cloudapp.azure.com/sample-report">Sample report</a> · <a href="https://github.com/HarshDubey23/StrataIQ">Code</a></p>
-<h3>SELLABLE</h3>
-<p>Moves payment rules outside the model. <strong>0/240</strong> unauthorized simulated payments with the gateway vs. <strong>32/240</strong> with direct access. All 48 authorized controls passed in each setup.<br>
-<a href="https://sellable-mcp.onrender.com/#try">Sandbox</a> · <a href="https://github.com/HarshDubey23/SELLABLE/blob/main/eval/llm_injection/RESULTS.md">Benchmark</a></p>
-<h3>RepoTale</h3>
-<p>Turns real code imports into a map you can follow back to source.<br>
-<a href="https://harshdubey23.github.io/RepoTale/#demo">Try it</a> · <a href="https://github.com/HarshDubey23/RepoTale">Code</a></p>
-<h3>LLM research</h3>
-<p>On 230 failed traces in an exploratory analysis, one verifier found <strong>73%</strong> of first errors and <strong>45%</strong> of choke points. A separate preprint studies risk after retries.<br>
-<a href="https://huggingface.co/datasets/Harsharhs/ChokeBench">ChokeBench</a> · <a href="https://github.com/HarshDubey23/early-failure-detection-cot/blob/main/paper2/main.pdf">Retry paper</a></p>
+<p><strong>What I build</strong></p>
+<p>I build full-stack AI you can inspect, with rules for what a model can do.</p>
 </td>
 <td width="50%" valign="top">
-<h2>Tech stack</h2>
-<img src="./assets/fieldnotes/build-stack.svg" width="100%" alt="Engineering stack: build interfaces and APIs, model with AI and ML, verify with tests and evaluations.">
-<h3>Full stack</h3>
-<p>TypeScript · React · Next.js · Node.js · FastAPI<br>
-PostgreSQL/PostGIS · MongoDB · Supabase<br>
-<em>APIs, authentication, data modeling, and geospatial UI.</em></p>
-<h3>AI &amp; machine learning</h3>
-<p>Python · PyTorch · XGBoost · ONNX Runtime<br>
-<em>NLP, transformers, RAG, computer vision, and tool-using agents.</em></p>
-<h3>Delivery &amp; safety</h3>
-<p>Docker · GitHub Actions CI/CD · Azure · Render<br>
-<em>Policy gates, human approval, audit trails, and on-device inference.</em></p>
-<h3>Evaluation</h3>
-<p>Temporal holdouts, matched-budget tests, risk calibration, and reproducible experiments.</p>
-<p><strong>AWS Certified Cloud Practitioner</strong><br>
-Best Innovation with the <a href="https://github.com/HarshDubey23/abhed">Abhed team</a> · 2× SIH, KIET round</p>
+<p><strong>Tech stack</strong></p>
+<p><strong>Build:</strong> TypeScript, Next.js, FastAPI, PostGIS<br><strong>Model:</strong> Python, PyTorch, ONNX, RAG<br><strong>Ship:</strong> Docker, CI/CD, Azure</p>
+<p><a href="./PORTFOLIO.md#stack-and-subjects">Stack &amp; subjects →</a></p>
 </td>
 </tr>
 </table>
 
-**More to try:** [Saakh sample proof](https://harshdubey23.github.io/saakh/#demo) · [ProctorIQ Self-Test](https://proctoriq-exam.onrender.com/) · [Abhed walkthrough](https://github.com/HarshDubey23/abhed/blob/main/docs/video/abhed-demo.mp4)
+## Full Stack
+
+<p align="center">
+<a href="./PORTFOLIO.md#strataiq"><img src="./assets/gallery-index/strataiq.jpg" width="100%" alt="StrataIQ’s actual geospatial simulation interface for Connaught Place. Each scenario uses 10,000 synthetic customers, not observed store sales."></a>
+</p>
+
+<sub>Map imagery: <a href="https://openfreemap.org/">OpenFreeMap</a> · © <a href="https://openmaptiles.org/">OpenMapTiles</a> · © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a></sub>
+
+**StrataIQ:** 10,000 synthetic customers per scenario, not observed sales. [Azure demo](https://strataiq-app.centralindia.cloudapp.azure.com/) · [Sample report](https://strataiq-app.centralindia.cloudapp.azure.com/sample-report)
+
+<div align="center">
+<a href="./PORTFOLIO.md#repotale"><img src="./assets/gallery-index/repotale.jpg" width="48%" alt="RepoTale’s real static-analysis view shows a pull request’s impact through imports you can trace to source."></a>&nbsp;<a href="./PORTFOLIO.md#abhed"><img src="./assets/gallery-index/abhed.jpg" width="48%" alt="An authentic Abhed demo frame showing a reviewer voiding a simulated refund. No real payment was made."></a>
+</div>
+
+<div align="center">
+<a href="./PORTFOLIO.md#reporeel"><img src="./assets/gallery-index/reporeel.jpg" width="48%" alt="RepoReel’s own rendered storyboard shows the CLI output: a walkthrough assembled into a video, captions, and a GIF."></a>&nbsp;<a href="./PORTFOLIO.md#abhed-mcp"><img src="./assets/gallery-index/abhed-mcp.jpg" width="48%" alt="Architecture sketch: the Abhed MCP adapter routes a proposed tool call to allow, human review, or block."></a>
+</div>
+
+<div align="center">
+<a href="./PORTFOLIO.md#chandra-gram-sabha"><img src="./assets/gallery-index/chandra.jpg" width="48%" alt="Chandra Gram Sabha prototype schematic: turn a voice report into a trackable civic ticket, not an official reporting channel."></a>&nbsp;<a href="./PORTFOLIO.md#darshanease"><img src="./assets/gallery-index/darshanease.jpg" width="48%" alt="DarshanEase prototype workflow covers discovery, booking, and organizer updates."></a>
+</div>
+
+<div align="center">
+<a href="./PORTFOLIO.md#expensetracker"><img src="./assets/gallery-index/expense.jpg" width="48%" alt="ExpenseTracker diagram: an account’s expense records and category summaries stay scoped to that user."></a>&nbsp;<a href="./PORTFOLIO.md#jollyrx-storefront-prototype"><img src="./assets/gallery-index/jollyrx.jpg" width="48%" alt="JollyRx prototype diagram: a masked catalogue and request-for-quote workflow. The public preview is static, not a live pharma service."></a>
+</div>
+
+**Case studies:** [StrataIQ](./PORTFOLIO.md#strataiq) · [RepoTale](./PORTFOLIO.md#repotale) · [Abhed](./PORTFOLIO.md#abhed) · [RepoReel](./PORTFOLIO.md#reporeel) · [Abhed MCP](./PORTFOLIO.md#abhed-mcp) · [Chandra Gram Sabha](./PORTFOLIO.md#chandra-gram-sabha) · [DarshanEase](./PORTFOLIO.md#darshanease) · [ExpenseTracker](./PORTFOLIO.md#expensetracker) · [JollyRx storefront prototype](./PORTFOLIO.md#jollyrx-storefront-prototype)
+
+## AI and Machine Learning
+
+On-device inference, private proofs, evaluation, and policy gates for agents.
+
+<p align="center">
+<a href="./PORTFOLIO.md#sellable"><img src="./assets/gallery-index/sellable.jpg" width="100%" alt="SELLABLE simulated trials: a money-policy violation occurred in 32/240 direct-pay episodes, 36/240 prompt-filter episodes, and 0/240 gateway episodes. All 48 authorized controls succeeded for each setup."></a>
+</p>
+
+**SELLABLE:** 0/240 gateway episodes violated payment policy in the simulation, versus 32/240 with direct access and 36/240 with a prompt filter. [Sandbox](https://sellable-mcp.onrender.com/#try) · [Benchmark](https://github.com/HarshDubey23/SELLABLE/blob/83699ab7a428bc6b082228fbee2d38668934c1bf/eval/llm_injection/RESULTS.md#L13-L17)
+
+<div align="center">
+<a href="./PORTFOLIO.md#proctoriq"><img src="./assets/gallery-index/proctoriq.jpg" width="48%" alt="ProctorIQ public landing page. The quantized ONNX model file is approximately 27 KB; this is not the size of the whole pipeline. Self-Test needs camera permission."></a>&nbsp;<a href="./PORTFOLIO.md#saakh"><img src="./assets/gallery-index/saakh.jpg" width="48%" alt="Saakh’s public landing diagram shows the sample credit-tier flow. The sample browser demo makes a 256-byte Groth16 proof, not a lending decision."></a>
+</div>
+
+<div align="center">
+<a href="./PORTFOLIO.md#creator-outreach-engine"><img src="./assets/gallery-index/outreach.jpg" width="48%" alt="Public Creator Outreach results. The project discovered 2,629 distinct YouTube channels across one real brand brief and seven demo briefs. Contact details are masked."></a>&nbsp;<a href="./PORTFOLIO.md#credit-card-fraud-scoring"><img src="./assets/gallery-index/fraud.jpg" width="48%" alt="Fraud-scoring benchmark: XGBoost achieved 0.793 test PR-AUC, with a 95% interval of 0.702–0.875 on a temporal holdout."></a>
+</div>
+
+<div align="center">
+<a href="./PORTFOLIO.md#pdf-retrieval-assistant"><img src="./assets/gallery-index/rag.jpg" width="48%" alt="PDF retrieval assistant schematic: retrieve chunks from a technical document and show their source-page references."></a>&nbsp;<a href="./PORTFOLIO.md#decodelabs-ml-projects"><img src="./assets/gallery-index/decode.jpg" width="48%" alt="DecodeLabs ML projects: a schematic of rule-based chat, Iris classification, TF-IDF recommendation, and OCR."></a>
+</div>
+
+**Case studies:** [SELLABLE](./PORTFOLIO.md#sellable) · [ProctorIQ](./PORTFOLIO.md#proctoriq) · [Saakh](./PORTFOLIO.md#saakh) · [Creator Outreach Engine](./PORTFOLIO.md#creator-outreach-engine) · [Credit-card fraud scoring](./PORTFOLIO.md#credit-card-fraud-scoring) · [PDF retrieval assistant](./PORTFOLIO.md#pdf-retrieval-assistant) · [DecodeLabs ML projects](./PORTFOLIO.md#decodelabs-ml-projects)
+
+## Research
+
+Three studies with datasets, evaluation scope, and results you can inspect.
+
+<p align="center">
+<a href="./PORTFOLIO.md#errors-are-not-choke-points"><img src="./assets/gallery-index/chokebench.jpg" width="100%" alt="ChokeBench exploratory analysis on 230 failed traces: one verifier found 73% of first errors and 45% of estimated choke points."></a>
+</p>
+
+**ChokeBench:** one verifier found 73% of human-marked first errors and 45% of choke points in an exploratory analysis of 230 failed traces. [Dataset](https://huggingface.co/datasets/Harsharhs/ChokeBench)
+
+<div align="center">
+<a href="./PORTFOLIO.md#calibrate-the-loop-not-the-answer"><img src="./assets/gallery-index/retry.jpg" width="48%" alt="Calibrate the Loop: in a specified MATH-500 run with a 20% risk budget, the fraction of calibration draws exceeding the budget fell from 54% with first-answer calibration to 9% with loop-level calibration. Not error rates."></a>&nbsp;<a href="./PORTFOLIO.md#hybrid-retrieval--llm-as-judge"><img src="./assets/gallery-index/judge.jpg" width="48%" alt="On 23 answerable items, search found evidence in the top five for 15 with dense retrieval and 18 with hybrid retrieval. This is not answer accuracy."></a>
+</div>
+
+**Case studies:** [Errors Are Not Choke Points](./PORTFOLIO.md#errors-are-not-choke-points) · [Calibrate the Loop, Not the Answer](./PORTFOLIO.md#calibrate-the-loop-not-the-answer) · [Hybrid retrieval & LLM-as-judge](./PORTFOLIO.md#hybrid-retrieval--llm-as-judge)
+
+## See the work run
 
 <details>
 <summary><strong>Watch RepoTale map a codebase (4-second GIF)</strong></summary>
 
-<img src="./assets/fieldnotes/repotale-demo.gif" width="680" alt="Actual RepoTale recording showing the ky import graph and the referenced files.">
+<img src="./assets/fieldnotes/repotale-demo.gif" width="680" alt="Actual RepoTale recording showing the ky import graph and referenced source files.">
 
 </details>
 
+[RepoTale example](https://harshdubey23.github.io/RepoTale/#demo) · [Sample credit proof](https://harshdubey23.github.io/saakh/#demo) · [ProctorIQ Self-Test (camera needed)](https://proctoriq-exam.onrender.com/) · [Abhed recording (simulated refund)](https://github.com/HarshDubey23/abhed/blob/main/docs/video/abhed-demo.mp4)
+
+## Open source
+
 <details>
-<summary><strong>Open-source contributions and recent updates</strong></summary>
+<summary><strong>Upstream contributions and recent updates</strong></summary>
 
 ### Upstream contributions
 
@@ -83,4 +125,4 @@ Best Innovation with the <a href="https://github.com/HarshDubey23/abhed">Abhed t
 
 </details>
 
-[All 19 project and research entries](./PORTFOLIO.md) · [Index of 29 public repositories](./PORTFOLIO.md#repository-index)
+[**Browse all 29 public repositories**](./PORTFOLIO.md#repository-index) · [Full portfolio](./PORTFOLIO.md)

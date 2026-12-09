@@ -1,4 +1,4 @@
-[← Back to the profile overview](./README.md)
+[← Back to the illustrated index](./README.md)
 
 <picture>
   <source media="(max-width: 600px)" srcset="./assets/fieldnotes/cover-mobile.jpg">
@@ -31,6 +31,9 @@ Software that people can open, inspect, or run locally. **9 projects.**
 
 [Open the Azure demo](https://strataiq-app.centralindia.cloudapp.azure.com/) · [Sample report](https://strataiq-app.centralindia.cloudapp.azure.com/sample-report) · [Source](https://github.com/HarshDubey23/StrataIQ)
 
+**What to inspect:** Open the sample report to distinguish source data, assumptions, and estimates. The gallery’s map capture is a simulated Connaught Place example; the public report link is the Austin example. [Model notes](https://github.com/HarshDubey23/StrataIQ/blob/a49eccc1ba1ceb819fc2952dcfb08d6b19a7bb37/docs/MODEL.md#L70-L79).
+
+
 ### RepoTale
 
 <a href="https://harshdubey23.github.io/RepoTale/#demo"><img src="./assets/fieldnotes/repotale.jpg" width="100%" alt="Actual RepoTale import graph, with labelled codebase subsystems."></a>
@@ -39,7 +42,7 @@ Software that people can open, inspect, or run locally. **9 projects.**
 
 <sub>TypeScript · static analysis · GitHub Pages</sub>
 
-[Try the public example](https://harshdubey23.github.io/RepoTale/#demo) · [Read the benchmark](https://github.com/HarshDubey23/RepoTale/blob/main/bench/RESULTS.md) · [Source](https://github.com/HarshDubey23/RepoTale)
+[Try the public example](https://harshdubey23.github.io/RepoTale/#demo) · [Read the benchmark](https://github.com/HarshDubey23/RepoTale/blob/1a4ed073485e13eb01eb7b3a18dce1dc8d7a1ee7/bench/RESULTS.md#L36-L41) · [Source](https://github.com/HarshDubey23/RepoTale)
 
 <details>
 <summary>Watch the real RepoTale demo (GIF)</summary>
@@ -47,6 +50,9 @@ Software that people can open, inspect, or run locally. **9 projects.**
 <img src="./assets/fieldnotes/repotale-demo.gif" width="100%" alt="A genuine RepoTale recording showing the ky import graph and the referenced source files.">
 
 </details>
+
+**What to inspect:** Try the public **ky** example and open a referenced file. The impact view traces static import reach, not code execution or a runtime call graph.
+
 
 ### Abhed
 
@@ -65,20 +71,23 @@ Software that people can open, inspect, or run locally. **9 projects.**
 
 </details>
 
-<details>
-<summary><strong>Six more applications and developer tools</strong></summary>
+**What to inspect:** The public film shows a simulated refund reaching human review and being voided. The hosted interactive demo requires sign-in; the recording does not.
 
-#### RepoReel
 
-<a href="https://www.npmjs.com/package/@theharshdubey/reporeel"><img src="./assets/plates/reporeel.svg" width="100%" alt="A film strip, marked story, voice, and film, depicts the RepoReel pipeline."></a>
+### RepoReel
+
+<a href="https://github.com/HarshDubey23/reporeel/blob/main/docs/reporeel/reporeel.mp4"><img src="./assets/plates/reporeel.svg" width="100%" alt="A film strip, marked story, voice, and film, depicts the RepoReel pipeline."></a>
 
 **README media toolkit.** Converts a repository storyboard into narrated video, captions, a GIF, and an architecture figure. This is the CLI and rendering package, separate from RepoTale’s explorer.
 
 <sub>TypeScript · Node.js · Chromium · FFmpeg</sub>
 
-[View npm package](https://www.npmjs.com/package/@theharshdubey/reporeel) · [Source](https://github.com/HarshDubey23/reporeel)
+[Watch the CLI output](https://github.com/HarshDubey23/reporeel/blob/main/docs/reporeel/reporeel.mp4) · [Install instructions](https://github.com/HarshDubey23/reporeel#quickstart) · [Source](https://github.com/HarshDubey23/reporeel)
 
-#### Abhed MCP
+**What to inspect:** Compare the repository’s [actual frame sheet](https://github.com/HarshDubey23/reporeel/blob/main/docs/reporeel/sheet.png) with the rendered walkthrough. The gallery shows generated CLI output from that tool, not a hosted app.
+
+
+### Abhed MCP
 
 <a href="https://github.com/HarshDubey23/abhed-mcp"><img src="./assets/plates/abhed-mcp.svg" width="100%" alt="A proposed tool call can be allowed, sent for review, or blocked."></a>
 
@@ -88,7 +97,10 @@ Software that people can open, inspect, or run locally. **9 projects.**
 
 [Source](https://github.com/HarshDubey23/abhed-mcp)
 
-#### Chandra Gram Sabha
+**What to inspect:** The [tool interface](https://github.com/HarshDubey23/abhed-mcp#-why-abhed-mcp) is distinct from the hosted Abhed console. Follow the documented decision path instead of assuming all host actions pass through this adapter.
+
+
+### Chandra Gram Sabha
 
 <a href="https://github.com/HarshDubey23/chandragramsabha"><img src="./assets/plates/chandra.svg" width="100%" alt="An audio waveform leads to an illustrated departmental ticket."></a>
 
@@ -98,7 +110,10 @@ Software that people can open, inspect, or run locally. **9 projects.**
 
 [Source](https://github.com/HarshDubey23/chandragramsabha)
 
-#### DarshanEase
+**What to inspect:** The prototype’s [voice webhook](https://github.com/HarshDubey23/chandragramsabha/blob/main/mini-services/vapi-webhook/README.md) explains how a voice report reaches the ticket queue. The schematic is not a live public intake form.
+
+
+### DarshanEase
 
 <a href="https://github.com/HarshDubey23/DarshanEase"><img src="./assets/plates/darshanease.svg" width="100%" alt="Three stages labeled Browse, Book and Manage represent DarshanEase."></a>
 
@@ -108,7 +123,10 @@ Software that people can open, inspect, or run locally. **9 projects.**
 
 [Source](https://github.com/HarshDubey23/DarshanEase)
 
-#### ExpenseTracker
+**What to inspect:** The [organizer booking component](https://github.com/HarshDubey23/DarshanEase/blob/main/Frontend/src/Organizer/Bookings.jsx) shows the status workflow. This is a locally run app, not evidence of adoption at a temple.
+
+
+### ExpenseTracker
 
 <a href="https://github.com/HarshDubey23/expensetracker"><img src="./assets/plates/expense.svg" width="100%" alt="A ledger marked Sign in, Record and Summarize."></a>
 
@@ -118,7 +136,10 @@ Software that people can open, inspect, or run locally. **9 projects.**
 
 [Source](https://github.com/HarshDubey23/expensetracker)
 
-#### JollyRx storefront prototype
+**What to inspect:** The [dashboard implementation](https://github.com/HarshDubey23/expensetracker/blob/master/frontend/src/pages/Dashboard.jsx) shows expenses and per-category summaries. The card is an illustrated ledger, not a screenshot of financial records.
+
+
+### JollyRx storefront prototype
 
 <a href="https://harshdubey23.github.io/jollyrx-zoho-b2b-prototype/"><img src="./assets/plates/jollyrx.svg" width="100%" alt="A catalogue and an internal workspace are connected by a request for quote."></a>
 
@@ -128,7 +149,8 @@ Software that people can open, inspect, or run locally. **9 projects.**
 
 [Open the static storefront](https://harshdubey23.github.io/jollyrx-zoho-b2b-prototype/) · [Source](https://github.com/HarshDubey23/jollyrx-zoho-b2b-prototype)
 
-</details>
+**What to inspect:** The masked storefront’s quote flow is a **static preview** and uses local demo logging. It does not submit a real RFQ or demonstrate a live Zoho integration.
+
 
 ## AI and Machine Learning
 
@@ -140,11 +162,14 @@ Systems that use models, with the tests and limits next to the demos. **7 projec
 
 <a href="https://sellable-mcp.onrender.com/#try"><img src="./assets/fieldnotes/sellable.jpg" width="100%" alt="Three-model sandbox: unauthorized simulated payments were 32 of 240 with direct access, 36 of 240 using a prompt filter, and 0 of 240 with the gateway. All setups cleared the 48 authorized controls."></a>
 
-**Payment rules for agents.** A model proposes a basket; code enforces the payment rules. The three-model sandbox recorded 0/240 unauthorized simulated payments with the gateway, versus 32/240 with direct access and 36/240 with a prompt filter. Each setup passed 48/48 authorized controls. No real money moved.
+**Payment rules for agents.** A model proposes a basket; code enforces the payment rules. The three-model sandbox recorded 0/240 episodes with a money-policy violation in the gateway arm, versus 32/240 with direct access and 36/240 with a prompt filter. Each setup passed 48/48 authorized controls. No real money moved.
 
 <sub>Python · FastAPI · MCP · GitHub Actions</sub>
 
-[Open the sandbox](https://sellable-mcp.onrender.com/#try) · [Read the benchmark](https://github.com/HarshDubey23/SELLABLE/blob/main/eval/llm_injection/RESULTS.md) · [Source](https://github.com/HarshDubey23/SELLABLE)
+[Open the sandbox](https://sellable-mcp.onrender.com/#try) · [Read the benchmark](https://github.com/HarshDubey23/SELLABLE/blob/83699ab7a428bc6b082228fbee2d38668934c1bf/eval/llm_injection/RESULTS.md#L13-L17) · [Source](https://github.com/HarshDubey23/SELLABLE)
+
+**What to inspect:** The [benchmark table](https://github.com/HarshDubey23/SELLABLE/blob/83699ab7a428bc6b082228fbee2d38668934c1bf/eval/llm_injection/RESULTS.md#L13-L17) separates unauthorized simulated outcomes from authorized controls. Counts are episodes with a money-policy violation, not a count of individual transactions. Per arm: 240 simulated episodes and 48 authorized controls. The result is not a guarantee about production payments.
+
 
 ### ProctorIQ
 
@@ -155,6 +180,9 @@ Systems that use models, with the tests and limits next to the demos. **7 projec
 <sub>TypeScript · MediaPipe · ONNX Runtime Web · FastAPI</sub>
 
 [Open Self-Test](https://proctoriq-exam.onrender.com/) · [Model card](https://proctoriq-exam.onrender.com/model) · [Source](https://github.com/HarshDubey23/ProctorIQ)
+
+**What to inspect:** The approximate 27 KB figure is for the quantized **ONNX model**, not the entire pipeline; the separate PCA artifact is about 7.3 MB. [Benchmark scope](https://github.com/HarshDubey23/ProctorIQ/blob/a8549ed2107fae9b58e111daff219bdd92d2c909/docs/BENCHMARK.md#L112-L120). Self-Test asks for camera permission to run.
+
 
 ### Saakh
 
@@ -173,6 +201,9 @@ Systems that use models, with the tests and limits next to the demos. **7 projec
 
 </details>
 
+**What to inspect:** Use the built-in sample to generate a **256-byte** Groth16 proof. The size is given in the [project notes](https://github.com/HarshDubey23/saakh/blob/26bd0a718145f4d88434341018c56675cfa8f9a1/README.md#L52-L58); a sample tier is not a loan approval.
+
+
 ### Creator Outreach Engine
 
 <a href="https://edxso-outreach-engine.onrender.com/"><img src="./assets/plates/outreach.jpg" width="100%" alt="Actual read-only results for Creator Outreach Engine; 2,629 unique channels across eight briefs."></a>
@@ -183,20 +214,23 @@ Systems that use models, with the tests and limits next to the demos. **7 projec
 
 [Open public results](https://edxso-outreach-engine.onrender.com/) · [Classifier model card](https://github.com/HarshDubey23/edxso-influencer-outreach/blob/main/MODEL_CARD.md) · [Source](https://github.com/HarshDubey23/edxso-influencer-outreach)
 
-<details>
-<summary><strong>Three more ML projects and experiments</strong></summary>
+**What to inspect:** The [read-only results](https://edxso-outreach-engine.onrender.com/) show why channels were discovered or shortlisted. The count covers distinct channels discovered, not messages sent. [Discovery totals and brief types](https://github.com/HarshDubey23/edxso-influencer-outreach/blob/ee384b0200a2fc8102d0a4c031089e7b16e19e90/README.md#L18-L30).
 
-#### Credit-card fraud scoring
 
-<a href="https://github.com/HarshDubey23/Credit-Card-Fraud-Detection/blob/main/results/RESULTS.md"><img src="./assets/plates/fraud.svg" width="100%" alt="Test PR-AUC 0.793 on this dataset; the 95% confidence interval is 0.702 to 0.875."></a>
+### Credit-card fraud scoring
+
+<a href="https://github.com/HarshDubey23/Credit-Card-Fraud-Detection/blob/a339659c92fce920acdd3c582b4b0787b8ea294c/results/RESULTS.md#L10-L17"><img src="./assets/plates/fraud.svg" width="100%" alt="Test PR-AUC 0.793 on this dataset; the 95% confidence interval is 0.702 to 0.875."></a>
 
 **Imbalanced classification.** Compares baselines on a time-based holdout. The selected XGBoost model reached 0.793 test PR-AUC (95% CI: 0.702–0.875) on this dataset. This is not a production fraud rate.
 
 <sub>Python · XGBoost · scikit-learn · FastAPI</sub>
 
-[See the results](https://github.com/HarshDubey23/Credit-Card-Fraud-Detection/blob/main/results/RESULTS.md) · [Model card](https://github.com/HarshDubey23/Credit-Card-Fraud-Detection/blob/main/docs/MODEL_CARD.md) · [Source](https://github.com/HarshDubey23/Credit-Card-Fraud-Detection)
+[See the results](https://github.com/HarshDubey23/Credit-Card-Fraud-Detection/blob/a339659c92fce920acdd3c582b4b0787b8ea294c/results/RESULTS.md#L10-L17) · [Model card](https://github.com/HarshDubey23/Credit-Card-Fraud-Detection/blob/main/docs/MODEL_CARD.md) · [Source](https://github.com/HarshDubey23/Credit-Card-Fraud-Detection)
 
-#### PDF retrieval assistant
+**What to inspect:** This is the validation-selected **XGBoost** row, not necessarily the best model on the test set. The metric is PR-AUC for the chronological holdout, not accuracy. [Evaluation table](https://github.com/HarshDubey23/Credit-Card-Fraud-Detection/blob/a339659c92fce920acdd3c582b4b0787b8ea294c/results/RESULTS.md#L10-L17).
+
+
+### PDF retrieval assistant
 
 <a href="https://github.com/HarshDubey23/Rag_Pipeline"><img src="./assets/plates/rag.svg" width="100%" alt="A PDF is turned into chunks and then linked to source pages."></a>
 
@@ -206,7 +240,10 @@ Systems that use models, with the tests and limits next to the demos. **7 projec
 
 [Source](https://github.com/HarshDubey23/Rag_Pipeline)
 
-#### DecodeLabs ML projects
+**What to inspect:** The repository’s local example reads one technical PDF. Compare the stated answer with the original page; retrieval does not certify the answer.
+
+
+### DecodeLabs ML projects
 
 <a href="https://github.com/HarshDubey23/DecodeLabs_internship"><img src="./assets/plates/decode.svg" width="100%" alt="Four distinct experiments labeled Rules, KNN, TF-IDF, and OCR."></a>
 
@@ -218,7 +255,8 @@ Systems that use models, with the tests and limits next to the demos. **7 projec
 
 [Chatbot](https://github.com/HarshDubey23/DecodeLabs_internship/tree/main/Project-1-Rule-Based-Chatbot) · [Iris classification](https://github.com/HarshDubey23/DecodeLabs_internship/tree/main/Project-2-Classification) · [Skills recommender](https://github.com/HarshDubey23/DecodeLabs_internship/tree/main/Project-3-Recommendation-System) · [OCR](https://github.com/HarshDubey23/DecodeLabs_internship/tree/main/Project-4-Image-Text-Recognition)
 
-</details>
+**What to inspect:** The four-panel thumbnail maps the four exercise types; it is an illustration, not an output screenshot.
+
 
 ## Research
 
@@ -236,6 +274,9 @@ Preprints and reproducible experiments. Findings are scoped to their evaluation 
 
 [Read the preprint](https://github.com/HarshDubey23/early-failure-detection-cot/blob/main/paper/main.pdf) · [Open the dataset](https://huggingface.co/datasets/Harsharhs/ChokeBench) · [Source](https://github.com/HarshDubey23/early-failure-detection-cot)
 
+**What to inspect:** The 73% and 45% refer to the same verifier in an **exploratory subset of 230 failed traces**, not the size of the released dataset. [Paper-protocol results](https://github.com/HarshDubey23/early-failure-detection-cot/blob/41b0bc5f7f858514c3f81249a08851bfd740fac2/hf/chokebench/README.md#L71-L84).
+
+
 ### Calibrate the Loop, Not the Answer
 
 <a href="https://github.com/HarshDubey23/early-failure-detection-cot/blob/main/paper2/main.pdf"><img src="./assets/plates/retry.svg" width="100%" alt="A conceptual retry loop with an outgoing arrow marked Delivered."></a>
@@ -246,6 +287,9 @@ Preprints and reproducible experiments. Findings are scoped to their evaluation 
 
 [Read the preprint](https://github.com/HarshDubey23/early-failure-detection-cot/blob/main/paper2/main.pdf) · [Read the preregistration](https://github.com/HarshDubey23/early-failure-detection-cot/blob/main/results/live_hotpot/PREREGISTRATION.md) · [Source](https://github.com/HarshDubey23/early-failure-detection-cot)
 
+**What to inspect:** In one MATH-500 comparison (four tries, 200 calibration draws, 20% delivered-error budget), **54% to 9%** is the share of calibration draws over the budget, not the answer error rate. The answered share fell from **48.5% to 43.3%**. [Exact table](https://github.com/HarshDubey23/early-failure-detection-cot/blob/41b0bc5f7f858514c3f81249a08851bfd740fac2/paper2/main.tex#L550-L559).
+
+
 ### Hybrid retrieval & LLM-as-judge
 
 <a href="https://github.com/HarshDubey23/genai-rag-llm-judge#problem-2-llm-as-judge"><img src="./assets/plates/judge.svg" width="100%" alt="A schematic swaps the positions of two answers before judging."></a>
@@ -255,6 +299,9 @@ Preprints and reproducible experiments. Findings are scoped to their evaluation 
 <sub>Python · LanceDB · BM25 + dense · RRF</sub>
 
 [See method and results](https://github.com/HarshDubey23/genai-rag-llm-judge#problem-2-llm-as-judge) · [Source](https://github.com/HarshDubey23/genai-rag-llm-judge)
+
+**What to inspect:** In a fixed 28-question set, **Hit@5 on the 23 answerable questions** went from 15/23 for dense retrieval to 18/23 for hybrid. This is evidence retrieval, not answer accuracy or a bias-elimination result. [Retrieval results](https://github.com/HarshDubey23/genai-rag-llm-judge/blob/bff236ae0342b1d1f879a49f2a492b516db7fad4/results/rag_eval.json#L14-L40).
+
 
 ## Stack and subjects
 
