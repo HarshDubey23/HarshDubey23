@@ -14,7 +14,7 @@ from kit import t as _t
 
 OUT = pathlib.Path(__file__).parent.parent / "assets" / "sheets"
 OUT.mkdir(parents=True, exist_ok=True)
-THEMES = {"": ("#f3ecdc", "#1f1b16"), "-dark": ("#1a1815", "#f2ead8")}  # cream stock / warm black, like a riso zine
+THEMES = {"": ("#f3ecdc", "#1f1b16")}  # cream stock / warm black, like a riso zine. Light only, by choice.
 DASH, CHAIN = 'stroke-dasharray="7 6"', 'stroke-dasharray="14 4 2 4"'
 TOTAL = 13
 # two risograph inks per sheet (main, second). The second prints a little off-register, as on a real riso.
@@ -137,9 +137,9 @@ class Sheet:
         self.b[0:0] = [
             f'<rect width="{w}" height="{h}" fill="{self.paper}"/>',
             # hard offset shadow in the second ink: a printed plate lifted off the page
-            f'<rect x="{o + 7}" y="{o + 7}" width="{w - 2 * o - 7}" height="{h - 2 * o - 7}" rx="4" fill="{self.acc2}"/>',
-            f'<rect x="{o}" y="{o}" width="{w - 2 * o - 7}" height="{h - 2 * o - 7}" rx="4" fill="{self.paper}" stroke="{self.ink}" stroke-width="2.6"/>']
-        w, h = w - 7, h - 7
+            f'<rect x="{o + 12}" y="{o + 12}" width="{w - 2 * o - 14}" height="{h - 2 * o - 14}" rx="6" fill="{self.acc2}" stroke="{self.ink}" stroke-width="3.4"/>',
+            f'<rect x="{o}" y="{o}" width="{w - 2 * o - 14}" height="{h - 2 * o - 14}" rx="6" fill="{self.paper}" stroke="{self.ink}" stroke-width="3.4"/>']
+        w, h = w - 14, h - 14
         self.rect(i, i, w - 2 * i, h - 2 * i, 1.0)
         nx, ny = max(2, round((w - 2 * i) / 160)), max(2, round((h - 2 * i) / 160))
         for k in range(nx):
