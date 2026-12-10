@@ -62,7 +62,7 @@ Software that people can open, inspect, or run locally. **9 projects.**
 
 <sub>TypeScript · Next.js · Supabase</sub>
 
-[Watch without an account](https://github.com/HarshDubey23/abhed/blob/main/docs/video/abhed-demo.mp4) · [Interactive demo (email signup)](https://abhed.onrender.com/signup?next=%2Fdemo) · [Source](https://github.com/HarshDubey23/abhed)
+[Watch without an account](https://github.com/HarshDubey23/abhed/blob/main/docs/video/abhed-demo.mp4) · [Source](https://github.com/HarshDubey23/abhed)
 
 <details>
 <summary>Watch a simulated refund get held and cancelled (GIF)</summary>
@@ -160,13 +160,13 @@ Systems that use models, with the tests and limits next to the demos. **7 projec
 
 ### SELLABLE
 
-<a href="https://sellable-mcp.onrender.com/#try"><img src="./assets/fieldnotes/sellable.jpg" width="100%" alt="Three-model sandbox: unauthorized simulated payments were 32 of 240 with direct access, 36 of 240 using a prompt filter, and 0 of 240 with the gateway. All setups cleared the 48 authorized controls."></a>
+<a href="https://github.com/HarshDubey23/SELLABLE"><img src="./assets/fieldnotes/sellable.jpg" width="100%" alt="Three-model sandbox: unauthorized simulated payments were 32 of 240 with direct access, 36 of 240 using a prompt filter, and 0 of 240 with the gateway. All setups cleared the 48 authorized controls."></a>
 
 **Payment rules for agents.** A model proposes a basket; code enforces the payment rules. The three-model sandbox recorded 0/240 episodes with a money-policy violation in the gateway arm, versus 32/240 with direct access and 36/240 with a prompt filter. Each setup passed 48/48 authorized controls. No real money moved.
 
 <sub>Python · FastAPI · MCP · GitHub Actions</sub>
 
-[Open the sandbox](https://sellable-mcp.onrender.com/#try) · [Read the benchmark](https://github.com/HarshDubey23/SELLABLE/blob/83699ab7a428bc6b082228fbee2d38668934c1bf/eval/llm_injection/RESULTS.md#L13-L17) · [Source](https://github.com/HarshDubey23/SELLABLE)
+[Read the benchmark](https://github.com/HarshDubey23/SELLABLE/blob/83699ab7a428bc6b082228fbee2d38668934c1bf/eval/llm_injection/RESULTS.md#L13-L17) · [Source](https://github.com/HarshDubey23/SELLABLE)
 
 **What to inspect:** The [benchmark table](https://github.com/HarshDubey23/SELLABLE/blob/83699ab7a428bc6b082228fbee2d38668934c1bf/eval/llm_injection/RESULTS.md#L13-L17) separates unauthorized simulated outcomes from authorized controls. Counts are episodes with a money-policy violation, not a count of individual transactions. Per arm: 240 simulated episodes and 48 authorized controls. The result is not a guarantee about production payments.
 
