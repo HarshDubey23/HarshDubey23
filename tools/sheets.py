@@ -7,6 +7,7 @@ assets/sheets/<name>[-narrow][-dark].svg. Run: python tools/sheets.py
 """
 import math
 import pathlib
+import colorsys
 import random
 
 from kit import MED, REG, SEMI, svg, wrap
@@ -14,7 +15,7 @@ from kit import t as _t
 
 OUT = pathlib.Path(__file__).parent.parent / "assets" / "sheets"
 OUT.mkdir(parents=True, exist_ok=True)
-THEMES = {"": ("#ffffff", "#111111"), "-dark": ("#0f141a", "#e8e4da")}
+THEMES = {"": ("#ffffff", "#141a2e"), "-dark": ("#0a0e1c", "#e9e6f2")}
 DASH, CHAIN = 'stroke-dasharray="7 6"', 'stroke-dasharray="14 4 2 4"'
 TOTAL = 13
 # one accent per sheet: (light paper, dark paper). Line work stays in ink; colour marks hatching, numerals and shaded faces.
@@ -34,6 +35,14 @@ def mix(a, b, t):
     """t of colour a over colour b."""
     ca, cb = (int(a[i:i + 2], 16) for i in (1, 3, 5)), (int(b[i:i + 2], 16) for i in (1, 3, 5))
     return "#" + "".join(f"{round(x * t + y * (1 - t)):02x}" for x, y in zip(ca, cb))
+
+
+def shift(c, deg):
+    """Hue-rotate a hex colour: each sheet's gradient runs from its accent to a neighbouring hue."""
+    h, l, sat = colorsys.rgb_to_hls(*(int(c[i:i + 2], 16) / 255 for i in (1, 3, 5)))
+    return "#" + "".join(f"{round(v * 255):02x}" for v in colorsys.hls_to_rgb((h + deg / 360) % 1, l, sat))
+
+
 DRAW_CSS = ("<style>.d{stroke-dasharray:1;animation:d 1.4s cubic-bezier(.16,1,.3,1) both}"
             "@keyframes d{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}"
             "@media (prefers-reduced-motion:reduce){.d{animation:none}}</style>")
@@ -42,7 +51,10 @@ DRAW_CSS = ("<style>.d{stroke-dasharray:1;animation:d 1.4s cubic-bezier(.16,1,.3
 class Sheet:
     def __init__(self, w, h, ink, paper, acc="#2b5cff"):
         self.w, self.h, self.ink, self.paper, self.b = w, h, ink, paper, []
-        self.acc, self.tint, self.tint2 = acc, mix(acc, paper, 0.16), mix(acc, paper, 0.32)
+        hue = colorsys.rgb_to_hls(*(int(acc[i:i + 2], 16) / 255 for i in (1, 3, 5)))[0] * 360
+        # warm accents turn toward magenta; cool ones toward violet. Keeps every gradient clear of muddy yellow-green
+        self.acc, self.acc2, self.g = acc, shift(acc, -45 if hue < 70 or hue > 300 else 55), "url(#g)"
+        self.tint, self.tint2 = "url(#t1)", "url(#t2)"  # gradient-shaded faces read as lit 3D solids
 
     def add(self, s):
         self.b.append(s)
@@ -88,7 +100,7 @@ class Sheet:
         cid = f"c{len(self.b)}"
         poly = " ".join(f"{x:.1f},{y:.1f}" for x, y in pts)
         lines = "".join(f'<line x1="{x0 + i:.1f}" y1="{y0 + h:.1f}" x2="{x0 + i + h:.1f}" y2="{y0:.1f}"/>' for i in range(-int(h), int(w) + 1, gap))
-        self.add(f'<clipPath id="{cid}"><polygon points="{poly}"/></clipPath><g clip-path="url(#{cid})" stroke="{self.acc}" stroke-width="1.2">{lines}</g>')
+        self.add(f'<clipPath id="{cid}"><polygon points="{poly}"/></clipPath><g clip-path="url(#{cid})" stroke="{self.g}" stroke-width="1.3">{lines}</g>')
 
     def arrow(self, x1, y1, x2, y2, w=2.0, dash=False):
         self.line(x1, y1, x2, y2, w, dash)
@@ -100,13 +112,13 @@ class Sheet:
 
     def num(self, n, x, y, tx, ty, label=None):
         """Reference numeral at (x, y) with a curved leader to (tx, ty), as on a patent drawing."""
-        self.text(SEMI, str(n), 15, x, y, "middle", color=self.acc)
+        self.text(SEMI, str(n), 15, x, y, "middle", color=self.g)
         if label:
             self.caps(label, x + 14, y, 11)
         sx, sy = x, y + (6 if ty > y else -16)
         mx, my = (sx + tx) / 2 + (ty - sy) * 0.25, (sy + ty) / 2 - (tx - sx) * 0.25
-        self.path(f"M{sx:.1f} {sy:.1f}Q{mx:.1f} {my:.1f} {tx:.1f} {ty:.1f}", 1.0, color=self.acc)
-        self.add(f'<circle cx="{tx:.1f}" cy="{ty:.1f}" r="2.6" fill="{self.acc}"/>')
+        self.path(f"M{sx:.1f} {sy:.1f}Q{mx:.1f} {my:.1f} {tx:.1f} {ty:.1f}", 1.2, color=self.g)
+        self.add(f'<circle cx="{tx:.1f}" cy="{ty:.1f}" r="3.2" fill="{self.g}" stroke="{self.paper}" stroke-width="1.5"/>')
 
     def legend(self, x, y, size=11):
         self.line(x, y - 4, x + 34, y - 4, 2.6, color=self.acc)
@@ -125,12 +137,19 @@ class Sheet:
 
     def frame(self, sheet_no, fig, capsz=11):
         w, h = self.w, self.h
-        self.b.insert(0, f'<rect width="{w}" height="{h}" fill="{self.paper}"/>')
         o, i = 10, 28
-        self.b.insert(1, f'<rect x="{o}" y="{o}" width="{w - 2 * o}" height="{h - 2 * o}" fill="{self.tint}"/>'
-                 f'<rect x="{i}" y="{i}" width="{w - 2 * i}" height="{h - 2 * i}" fill="{self.paper}"/>')
-        self.rect(o, o, w - 2 * o, h - 2 * o, 2.6, color=self.acc)
-        self.rect(i, i, w - 2 * i, h - 2 * i, 1.0)
+        self.b[0:0] = [
+            f'<rect width="{w}" height="{h}" fill="{self.paper}"/>',
+            # raised plate: an extruded gradient slab under the sheet, then a soft coloured shadow
+            f'<rect x="{o + 5}" y="{o + 6}" width="{w - 2 * o - 4}" height="{h - 2 * o - 6}" rx="6" fill="{self.g}" opacity=".55"/>',
+            f'<rect x="{o}" y="{o}" width="{w - 2 * o - 6}" height="{h - 2 * o - 7}" rx="6" fill="url(#zb)" filter="url(#sh)"/>',
+            f'<rect x="{i}" y="{i}" width="{w - 2 * i - 6}" height="{h - 2 * i - 7}" fill="{self.paper}"/>',
+            f'<rect x="{i}" y="{i}" width="{w - 2 * i - 6}" height="{h - 2 * i - 7}" fill="url(#dots)"/>',
+            f'<rect x="{i}" y="{i}" width="{w - 2 * i - 6}" height="{h - 2 * i - 7}" fill="url(#a1)"/>',
+            f'<rect x="{i}" y="{i}" width="{w - 2 * i - 6}" height="{h - 2 * i - 7}" fill="url(#a2)"/>']
+        w, h = w - 6, h - 7  # the slab takes the last few pixels
+        self.rect(o, o, w - 2 * o, h - 2 * o, 3, color=self.g, rx=6)
+        self.rect(i, i, w - 2 * i, h - 2 * i, 1.2, color=self.g)
         nx, ny = max(2, round((w - 2 * i) / 160)), max(2, round((h - 2 * i) / 160))
         for k in range(nx):
             x0, x1 = i + (w - 2 * i) * k / nx, i + (w - 2 * i) * (k + 1) / nx
@@ -145,18 +164,32 @@ class Sheet:
                     self.line(xb, y0, xb + i - o, y0, 1.0, color=self.acc)
                 self.text(SEMI, "ABCDEFGHJK"[k], 10, xb + (i - o) / 2, (y0 + y1) / 2 + 4, "middle", color=self.acc)
         for cx, cy in ((o, o), (w - i, o), (o, h - i), (w - i, h - i)):
-            self.add(f'<rect x="{cx}" y="{cy}" width="{i - o}" height="{i - o}" fill="{self.acc}"/>')
+            self.add(f'<rect x="{cx + 3}" y="{cy + 3}" width="{i - o - 6}" height="{i - o - 6}" fill="{self.g}" transform="rotate(45 {cx + (i - o) / 2} {cy + (i - o) / 2})"/>')
         self.caps(f"Sheet {sheet_no} of {TOTAL}", w / 2, 52, capsz, "middle", 0.75)
         if fig:
-            self.text(SEMI, fig, 18 * capsz / 11, 52, h - 48, track=0.08, color=self.acc)
+            self.text(SEMI, fig, 18 * capsz / 11, 52, h - 48, track=0.08, color=self.g)
 
     def group(self, tx, ty, k, fn):
         self.add(f'<g transform="translate({tx:.1f} {ty:.1f}) scale({k:.3f})">')
         fn(self)
         self.add("</g>")
 
+    def defs(self):
+        a, b, p, w, h = self.acc, self.acc2, self.paper, self.w, self.h
+        dark = p != "#ffffff"
+        glow = ".30" if dark else ".16"
+        return (f'<defs><linearGradient id="g" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="{w}" y2="{h}">'
+                f'<stop offset="0" stop-color="{a}"/><stop offset="1" stop-color="{b}"/></linearGradient>'
+                f'<linearGradient id="t1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="{mix(a, p, .30)}"/><stop offset="1" stop-color="{mix(b, p, .12)}"/></linearGradient>'
+                f'<linearGradient id="t2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="{mix(b, p, .55)}"/><stop offset="1" stop-color="{mix(a, p, .30)}"/></linearGradient>'
+                f'<linearGradient id="zb" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="{w}" y2="0"><stop offset="0" stop-color="{mix(a, p, .22)}"/><stop offset="1" stop-color="{mix(b, p, .22)}"/></linearGradient>'
+                f'<radialGradient id="a1" cx=".18" cy=".2" r=".6"><stop offset="0" stop-color="{a}" stop-opacity="{glow}"/><stop offset="1" stop-color="{a}" stop-opacity="0"/></radialGradient>'
+                f'<radialGradient id="a2" cx=".85" cy=".85" r=".6"><stop offset="0" stop-color="{b}" stop-opacity="{glow}"/><stop offset="1" stop-color="{b}" stop-opacity="0"/></radialGradient>'
+                f'<pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="1.5" cy="1.5" r="1.1" fill="{a}" opacity="{".22" if dark else ".14"}"/></pattern>'
+                f'<filter id="sh" x="-5%" y="-5%" width="110%" height="115%"><feDropShadow dx="0" dy="6" stdDeviation="7" flood-color="{a}" flood-opacity="{".45" if dark else ".28"}"/></filter></defs>')
+
     def save(self, name, title, css=False):
-        body = (DRAW_CSS if css else "") + "".join(self.b)
+        body = (DRAW_CSS if css else "") + self.defs() + "".join(self.b)
         (OUT / f"{name}.svg").write_text(svg(self.w, self.h, body, title), encoding="utf8")
 
 
@@ -198,8 +231,9 @@ def fig1(s):
     s.caps("tool", *iso(500, 86, -22), 12, "middle")
     lx, ly = iso(236, 80, -212)
     s.caps("signed ledger", lx - 16, ly + 4, 12, "end")
-    s.caps("gate", *iso(262, -40, 118), 12, "middle")
-    s.caps("allow", 958, 358, 11, "middle")  # above the projection line, below leader 22
+    gx, gy = iso(262, -40, 118)
+    s.caps("gate", gx - 52, gy, 12, "middle")  # left of leader 20
+    s.caps("allow", 892, 408, 11, "middle")  # below the projection line, clear of leader 22
     # review branches up to a person; block ends at a bar above the last plate
     hx, hy = 1170, 236
     rx, ry = iso(346, -6, 40)
@@ -216,9 +250,9 @@ def fig1(s):
     s.caps("block", bx + 54, by - 42, 11)
     s.num(10, X0 - 20, Y0 - 86, *iso(30, 0, 56))
     s.num(20, *iso(250, -60, 160), *iso(256, -6, 78))
-    s.num(22, *iso(440, -40, 20), *iso(346, -6, 26))
+    s.num(22, 992, 332, *iso(346, -6, 26))  # sits between the review arrow and the ALLOW label
     s.num(30, *iso(580, -10, 100), *iso(542, 6, 50))
-    s.num(40, hx + 56, hy - 30, hx + 28, hy - 12)
+    s.num(40, hx - 6, hy - 68, hx + 14, hy - 26)  # above the figure, inside narrow frames too
     s.num(50, *iso(410, 40, -150), *iso(346, 40, -116))
 
 
@@ -489,7 +523,7 @@ P = [
 
 
 def words(s, p, x, y, maxw, k, capsz):
-    s.text(SEMI, p["title"].upper(), 34 * k, x, y, track=0.04, color=s.acc)
+    s.text(SEMI, p["title"].upper(), 34 * k, x, y, track=0.04, color=s.g)
     y = s.para(REG, p["desc"], 18 * k, x, y + 40 * k, maxw)
     y = s.evidence(x, y + 44 * k, maxw, p["checked"], p["notyet"], 17 * k, capsz)
     if p.get("credit"):
@@ -530,7 +564,7 @@ HEADER_ALT = ("Harsh Dubey. " + CLAIM + " B.Tech CSE (AI and ML), KIET, class of
 def header(ink, paper, narrow):
     if not narrow:
         s = Sheet(1280, 660, ink, paper, A("header"))
-        s.text(SEMI, "HARSH DUBEY", 64, 52, 150, track=0.03)
+        s.text(SEMI, "HARSH DUBEY", 64, 52, 150, track=0.03, color=s.g)
         y = s.para(REG, CLAIM, 21, 56, 200, 470)
         s.caps("B.Tech CSE (AI & ML), KIET  /  Class of 2028", 56, y + 60, 12, op=0.8)
         s.caps("AWS Certified Cloud Practitioner", 56, y + 82, 12, op=0.8)
@@ -539,7 +573,7 @@ def header(ink, paper, narrow):
         s.frame(1, "FIG. 1")
     else:
         s = Sheet(640, 0, ink, paper, A("header"))
-        s.text(SEMI, "HARSH DUBEY", 54, 36, 130, track=0.03)
+        s.text(SEMI, "HARSH DUBEY", 54, 36, 130, track=0.03, color=s.g)
         y = s.para(REG, CLAIM, 26, 36, 186, 568)
         s.caps("B.Tech CSE (AI & ML), KIET", 36, y + 56, 19, op=0.8)
         s.caps("Class of 2028  /  AWS Certified", 36, y + 84, 19, op=0.8)
