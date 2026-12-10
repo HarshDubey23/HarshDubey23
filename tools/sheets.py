@@ -46,6 +46,7 @@ class Sheet:
     def __init__(self, w, h, ink, paper, acc=(PINK, BLUE)):
         self.w, self.h, self.ink, self.paper, self.b = w, h, ink, paper, []
         self.acc, self.acc2 = acc
+        self.top, self.tf = [], ""  # moving parts sit above the wobble filter so it is not re-run every frame
         self.g = self.acc  # flat ink, no gradients
         # side faces: a flat tint; top faces: halftone dots of the second ink, so solids read as printed 3D
         self.tint, self.tint2 = mix(self.acc, paper, 0.30), "url(#ht)"
@@ -162,9 +163,11 @@ class Sheet:
             self.text(SEMI, fig, 18 * capsz / 11, 52, h - 48, track=0.08, color=self.acc)
 
     def group(self, tx, ty, k, fn):
-        self.add(f'<g transform="translate({tx:.1f} {ty:.1f}) scale({k:.3f})">')
+        self.tf = f"translate({tx:.1f} {ty:.1f}) scale({k:.3f})"
+        self.add(f'<g transform="{self.tf}">')
         fn(self)
         self.add("</g>")
+        self.tf = ""
 
     def defs(self):
         dark = self.paper != "#f3ecdc"
@@ -177,7 +180,7 @@ class Sheet:
                 f'<feColorMatrix values="0 0 0 0 {1 if dark else 0} 0 0 0 0 {1 if dark else 0} 0 0 0 0 {1 if dark else 0} 0 0 0 {".07" if dark else ".11"} 0"/></filter></defs>')
 
     def save(self, name, title, css=False):
-        body = ((DRAW_CSS if css else "") + self.defs() + f'<g filter="url(#wob)">{"".join(self.b)}</g>'
+        body = ((DRAW_CSS if css else "") + self.defs() + f'<g filter="url(#wob)">{"".join(self.b)}</g>' + "".join(self.top)
                 + f'<rect width="{self.w}" height="{self.h}" filter="url(#grain)"/>')
         (OUT / f"{name}.svg").write_text(svg(self.w, self.h, body, title), encoding="utf8")
 
@@ -243,6 +246,38 @@ def fig1(s):
     s.num(30, *iso(580, -10, 100), *iso(542, 6, 50))
     s.num(40, hx - 6, hy - 68, hx + 14, hy - 26)  # above the figure, inside narrow frames too
     s.num(50, *iso(410, 40, -150), *iso(346, 40, -116))
+    packets(s, hx, hy, bx, by)
+
+
+def cube(top, side, s):
+    """A small isometric block: one tool call in flight."""
+    return (f'<path d="M0 -15L13 -7.5L0 0L-13 -7.5Z" fill="{top}"/><path d="M-13 -7.5L0 0L0 13L-13 5.5Z" fill="{side}"/>'
+            f'<path d="M13 -7.5L0 0L0 13L13 5.5Z" fill="{s.paper}"/>'
+            f'<path d="M0 -15L13 -7.5V5.5L0 13L-13 5.5V-7.5ZM-13 -7.5L0 0L13 -7.5M0 0V13" fill="none" stroke="{s.ink}" stroke-width="1.8" stroke-linejoin="round"/>')
+
+
+def packets(s, hx, hy, bx, by):
+    """FIG. 1 runs: every 3 s a tool call leaves the model, crosses the five plates and is allowed, sent to a
+    human, or blocked; each decision then drops onto the signed ledger. SMIL, so it plays inside an <img>."""
+    (ax, ay), (gx, gy), (tx, ty) = iso(110, 40, 28), iso(346, 40, 28), iso(468, 40, 28)
+    rx, ry = iso(346, -6, 40)
+    routes = [  # colour, path, start
+        (GREEN, f"M{ax:.1f} {ay:.1f}L{gx:.1f} {gy:.1f}L{tx:.1f} {ty:.1f}", 0),
+        (BLUE, f"M{ax:.1f} {ay:.1f}L{gx:.1f} {gy:.1f}L{rx:.1f} {ry:.1f}C{rx + 90:.1f} {ry:.1f} {hx - 110} {hy + 10} {hx - 44} {hy + 4}", 3),
+        (RED, f"M{ax:.1f} {ay:.1f}L{gx:.1f} {gy:.1f}L{bx + 22:.1f} {by - 30:.1f}", 6),
+    ]
+    out = []
+    for colour, path, t0 in routes:
+        out.append(f'<g opacity="0">{cube(colour, mix(colour, s.ink, .7), s)}'
+                   f'<animateMotion path="{path}" dur="9s" begin="{t0}s" repeatCount="indefinite" calcMode="spline" '
+                   'keyPoints="0;1;1" keyTimes="0;.28;1" keySplines=".45 0 .25 1;0 0 1 1"/>'
+                   f'<animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;.03;.3;.34;1" dur="9s" begin="{t0}s" repeatCount="indefinite"/></g>')
+    (lx, ly), (mx, my) = iso(270, 40, -6), iso(270, 40, -100)
+    out.append(f'<g opacity="0">{cube(s.acc, mix(s.acc, s.ink, .7), s)}'  # each decision is written to the ledger
+               f'<animateMotion path="M{lx:.1f} {ly:.1f}L{mx:.1f} {my:.1f}" dur="3s" repeatCount="indefinite" calcMode="spline" '
+               'keyPoints="0;0;1;1" keyTimes="0;.3;.55;1" keySplines="0 0 1 1;.6 0 .9 .6;0 0 1 1"/>'
+               '<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;.3;.33;.55;.6;1" dur="3s" repeatCount="indefinite"/></g>')
+    s.top.append(f'<g transform="{s.tf}">{"".join(out)}</g>' if s.tf else "".join(out))
 
 
 def fig_sellable(s):
@@ -548,7 +583,7 @@ def project(p, ink, paper, narrow):
 CLAIM = "I build AI systems that can be checked: deterministic gates around agents, models that run on the device, and evaluations that state their limits."
 HEADER_ALT = ("Harsh Dubey. " + CLAIM + " B.Tech CSE (AI and ML), KIET, class of 2028. AWS Certified Cloud Practitioner. "
               "FIG. 1, exploded view: a model proposes a tool call; five rule plates of a deterministic gate allow it, send it to a human, or block it; "
-              "every decision is written to signed ledger blocks. Solid lines are checked, dashed lines are not yet.")
+              "every decision is written to signed ledger blocks. Animated: every three seconds a tool call crosses the gate and is allowed to the tool, sent to the human or blocked, then drops onto the ledger. Solid lines are checked, dashed lines are not yet.")
 
 
 def header(ink, paper, narrow):
