@@ -3,9 +3,12 @@
 
 # Applied AI, with proof
 
-[Full Stack](#full-stack) · [AI &amp; ML](#ai-and-machine-learning) · [Research](#research) · [Full portfolio](./PORTFOLIO.md) · [LinkedIn](https://www.linkedin.com/in/harsh-dubey-224b08328/) · [Email](mailto:harshimp123455@gmail.com)
+I build full-stack AI you can inspect, with code-enforced rules for what a model is allowed to do. Every project below says what has been checked and what has not yet.
 
-<sub>KIET · B.Tech CSE (AI &amp; ML) · 2028 · AWS Certified Cloud Practitioner</sub>
+**[Portfolio](https://iamharshdubey.onrender.com)** · **[LinkedIn](https://www.linkedin.com/in/harsh-dubey-224b08328/)** · **[Email](mailto:harshimp123455@gmail.com)** · **[All projects](./PORTFOLIO.md)**
+
+<sub>B.Tech CSE (AI &amp; ML), KIET · Class of 2028 · AWS Certified Cloud Practitioner</sub><br>
+<sub><b>Build</b> TypeScript, Next.js, FastAPI, PostGIS · <b>Model</b> Python, PyTorch, ONNX, RAG · <b>Ship</b> Docker, CI/CD, Azure</sub>
 
 <a href="https://strataiq-app.centralindia.cloudapp.azure.com/"><img src="./assets/fieldnotes/strataiq-live.gif" width="100%" alt="Screen recording of the live StrataIQ app: typing a US address for a gym, then 75 gyms nearby from Foursquare Places, the 10,000-customer simulation view, and the members needed to break even."></a>
 
@@ -39,7 +42,7 @@ Test a shop location before you sign the lease: real rivals and census data, 10,
 Exam-integrity signals computed in the browser; only structured events reach the server, never video.
 
 ✅ The quantized attention classifier is about 27 KB<br>
-⏳ The live site currently falls back to rule-based scoring; ONNX Runtime fails to load (version mismatch, fix pending)
+⏳ The live site runs rule-based scoring only for now; the classifier does not load there yet
 </td>
 <td width="50%" valign="top">
 
@@ -54,19 +57,7 @@ Where does an LLM's reasoning actually go wrong? Human-marked first errors and c
 
 <sub>Demo links checked 10 Dec 2026. A claim I can no longer verify is removed, not softened.</sub>
 
-<table width="100%">
-<tr>
-<td width="50%" valign="top">
-<p><strong>What I build</strong></p>
-<p>I build full-stack AI you can inspect, with rules for what a model can do.</p>
-</td>
-<td width="50%" valign="top">
-<p><strong>Tech stack</strong></p>
-<p><strong>Build:</strong> TypeScript, Next.js, FastAPI, PostGIS<br><strong>Model:</strong> Python, PyTorch, ONNX, RAG<br><strong>Ship:</strong> Docker, CI/CD, Azure</p>
-<p><a href="./PORTFOLIO.md#stack-and-subjects">Stack &amp; subjects →</a></p>
-</td>
-</tr>
-</table>
+**More work:** [Full stack](#full-stack) · [AI &amp; ML](#ai-and-machine-learning) · [Research](#research) · [Stack &amp; subjects](./PORTFOLIO.md#stack-and-subjects)
 
 ## Full Stack
 
