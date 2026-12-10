@@ -73,6 +73,8 @@
 ### Upstream contributions
 
 <!-- oss:start -->
+- **[graphistry/pygraphistry#2618](https://github.com/graphistry/pygraphistry/pull/2618)** (open): fix(gfql): reject fixed-length named path alias references at validation (#2616)
+- **[graphistry/pygraphistry#2619](https://github.com/graphistry/pygraphistry/pull/2619)** (open): fix(gfql): keep parallel edges apart in relationship WHERE pruning (#2615)
 - **[BerriAI/litellm#48368](https://github.com/BerriAI/litellm/pull/48368)** (open): fix(hosted_vllm): forward provider-specific params in Responses API (closes #48362)
 - **[ethz-spylab/agentdojo#232](https://github.com/ethz-spylab/agentdojo/pull/232)** (open): Fix --max-workers > 1 passing wrong arguments to benchmark_suite
 <!-- oss:end -->
