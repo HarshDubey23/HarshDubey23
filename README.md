@@ -3,23 +3,61 @@
 
 # Applied AI, with proof
 
-[Full Stack](#full-stack) · [AI &amp; ML](#ai-and-machine-learning) · [Research](#research) · [Full portfolio](./PORTFOLIO.md) · [LinkedIn](https://www.linkedin.com/in/harsh-dubey-224b08328/) · [Email](mailto:harshimp123455@gmail.com)
+I build full-stack AI you can inspect, with code-enforced rules for what a model is allowed to do. Every project below says what has been checked and what has not yet.
 
-<sub>KIET · B.Tech CSE (AI &amp; ML) · 2028 · AWS Certified Cloud Practitioner</sub>
+**[Portfolio](https://iamharshdubey.onrender.com)** · **[LinkedIn](https://www.linkedin.com/in/harsh-dubey-224b08328/)** · **[Email](mailto:harshimp123455@gmail.com)** · **[All projects](./PORTFOLIO.md)**
 
-<table width="100%">
+<sub>B.Tech CSE (AI &amp; ML), KIET · Class of 2028 · AWS Certified Cloud Practitioner</sub><br>
+<sub><b>Build</b> TypeScript, Next.js, FastAPI, PostGIS · <b>Model</b> Python, PyTorch, ONNX, RAG · <b>Ship</b> Docker, CI/CD, Azure</sub>
+
+<a href="https://strataiq-app.centralindia.cloudapp.azure.com/"><img src="./assets/fieldnotes/strataiq-live.gif" width="100%" alt="Screen recording of the live StrataIQ app: typing a US address for a gym, then 75 gyms nearby from Foursquare Places, the 10,000-customer simulation view, and the members needed to break even."></a>
+
+<sub>Recorded 10 Dec 2026 from the <a href="https://strataiq-app.centralindia.cloudapp.azure.com/">live StrataIQ app</a>, not a mock-up. The rival count is live Foursquare data; the day-by-day dots are the page's own illustration of the simulation.</sub>
+
+### What is checked, and what is not yet
+
+<table>
 <tr>
 <td width="50%" valign="top">
-<p><strong>What I build</strong></p>
-<p>I build full-stack AI you can inspect, with rules for what a model can do.</p>
+
+**[SELLABLE](https://github.com/HarshDubey23/SELLABLE)** · Python, MCP<br>
+A gateway between an AI agent and a payment tool. The model proposes a basket; code enforces the payment rules.
+
+✅ [0/240](https://github.com/HarshDubey23/SELLABLE/blob/83699ab7a428bc6b082228fbee2d38668934c1bf/eval/llm_injection/RESULTS.md#L13-L17) prompt-injected episodes broke payment policy through the gateway, vs 32/240 with direct access<br>
+⏳ Simulated episodes, not real payments; the hosted sandbox is offline
 </td>
 <td width="50%" valign="top">
-<p><strong>Tech stack</strong></p>
-<p><strong>Build:</strong> TypeScript, Next.js, FastAPI, PostGIS<br><strong>Model:</strong> Python, PyTorch, ONNX, RAG<br><strong>Ship:</strong> Docker, CI/CD, Azure</p>
-<p><a href="./PORTFOLIO.md#stack-and-subjects">Stack &amp; subjects →</a></p>
+
+**[StrataIQ](https://github.com/HarshDubey23/StrataIQ)** · Next.js, FastAPI, PostGIS<br>
+Test a shop location before you sign the lease: real rivals and census data, 10,000 simulated customers.
+
+✅ Live on Azure; the recording above is from it<br>
+⏳ The customers are synthetic agents, not observed sales
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**[ProctorIQ](https://github.com/HarshDubey23/ProctorIQ)** · TypeScript, ONNX, WebAssembly<br>
+Exam-integrity signals computed in the browser; only structured events reach the server, never video.
+
+✅ The quantized attention classifier is about 27 KB<br>
+⏳ The live site runs rule-based scoring only for now; the classifier does not load there yet
+</td>
+<td width="50%" valign="top">
+
+**[ChokeBench](https://huggingface.co/datasets/Harsharhs/ChokeBench)** · Research, PyTorch<br>
+Where does an LLM's reasoning actually go wrong? Human-marked first errors and choke points on failed traces.
+
+✅ One verifier found 73% of first errors and 45% of choke points across 230 failed traces; dataset is public<br>
+⏳ Exploratory analysis with a single verifier
 </td>
 </tr>
 </table>
+
+<sub>Demo links checked 10 Dec 2026. A claim I can no longer verify is removed, not softened.</sub>
+
+**More work:** [Full stack](#full-stack) · [AI &amp; ML](#ai-and-machine-learning) · [Research](#research) · [Stack &amp; subjects](./PORTFOLIO.md#stack-and-subjects)
 
 ## Full Stack
 
@@ -57,7 +95,7 @@ On-device inference, private proofs, evaluation, and policy gates for agents.
 <a href="./PORTFOLIO.md#sellable"><img src="./assets/gallery-index/sellable.jpg" width="100%" alt="SELLABLE simulated trials: a money-policy violation occurred in 32/240 direct-pay episodes, 36/240 prompt-filter episodes, and 0/240 gateway episodes. All 48 authorized controls succeeded for each setup."></a>
 </p>
 
-**SELLABLE:** 0/240 gateway episodes violated payment policy in the simulation, versus 32/240 with direct access and 36/240 with a prompt filter. [Sandbox](https://sellable-mcp.onrender.com/#try) · [Benchmark](https://github.com/HarshDubey23/SELLABLE/blob/83699ab7a428bc6b082228fbee2d38668934c1bf/eval/llm_injection/RESULTS.md#L13-L17)
+**SELLABLE:** 0/240 gateway episodes violated payment policy in the simulation, versus 32/240 with direct access and 36/240 with a prompt filter. [Benchmark](https://github.com/HarshDubey23/SELLABLE/blob/83699ab7a428bc6b082228fbee2d38668934c1bf/eval/llm_injection/RESULTS.md#L13-L17)
 
 <div align="center">
 <a href="./PORTFOLIO.md#proctoriq"><img src="./assets/gallery-index/proctoriq.jpg" width="48%" alt="ProctorIQ public landing page. The quantized ONNX model file is approximately 27 KB; this is not the size of the whole pipeline. Self-Test needs camera permission."></a>&nbsp;<a href="./PORTFOLIO.md#saakh"><img src="./assets/gallery-index/saakh.jpg" width="48%" alt="Saakh’s public landing diagram shows the sample credit-tier flow. The sample browser demo makes a 256-byte Groth16 proof, not a lending decision."></a>
