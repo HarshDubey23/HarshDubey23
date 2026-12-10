@@ -137,7 +137,9 @@ class Sheet:
         self.b[0:0] = [
             f'<rect width="{w}" height="{h}" fill="{self.paper}"/>',
             # hard offset shadow in the second ink: a printed plate lifted off the page
-            f'<rect x="{o + 12}" y="{o + 12}" width="{w - 2 * o - 14}" height="{h - 2 * o - 14}" rx="6" fill="{self.acc2}" stroke="{self.ink}" stroke-width="3.4"/>',
+            # extruded block: a lit right wall and a shaded bottom wall in the second ink
+            f'<polygon points="{w - o - 14},{o + 8} {w - o},{o + 22} {w - o},{h - o} {w - o - 14},{h - o - 14}" fill="{self.acc2}" stroke="{self.ink}" stroke-width="3" stroke-linejoin="round"/>'
+            f'<polygon points="{o + 8},{h - o - 14} {w - o - 14},{h - o - 14} {w - o},{h - o} {o + 22},{h - o}" fill="{mix(self.acc2, self.ink, .72)}" stroke="{self.ink}" stroke-width="3" stroke-linejoin="round"/>',
             f'<rect x="{o}" y="{o}" width="{w - 2 * o - 14}" height="{h - 2 * o - 14}" rx="6" fill="{self.paper}" stroke="{self.ink}" stroke-width="3.4"/>']
         w, h = w - 14, h - 14
         self.rect(i, i, w - 2 * i, h - 2 * i, 1.0)
