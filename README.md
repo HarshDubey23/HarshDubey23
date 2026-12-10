@@ -9,12 +9,15 @@
 <a href="https://strataiq-app.centralindia.cloudapp.azure.com/"><img src="./assets/cards/strataiq.gif" width="32%" alt="StrataIQ, the live app: an Austin address, 75 real rival gyms from Foursquare, then the 10,000-customer simulation."></a>
 <a href="https://github.com/HarshDubey23/ProctorIQ"><img src="./assets/cards/proctoriq.gif" width="32%" alt="ProctorIQ, running locally: the landing page of the in-browser exam-integrity app."></a>
 <br>
+<a href="https://huggingface.co/datasets/Harsharhs/ChokeBench"><img src="./assets/cards/chokebench.gif" width="32%" alt="ChokeBench, from the paper: across 230 failed traces, verifiers find 73% of first errors but only 45% of choke points."></a>
+<a href="https://github.com/HarshDubey23/reporeel"><img src="./assets/cards/reporeel.gif" width="32%" alt="RepoReel, the narrated film it made of its own repository: one command turns a repo into a video, a diagram and a README."></a>
 <a href="https://github.com/HarshDubey23/abhed"><img src="./assets/cards/abhed.gif" width="32%" alt="abhed, recorded demo: a reviewer cancels a simulated refund and nothing moves."></a>
+<br>
 <a href="https://harshdubey23.github.io/RepoTale/"><img src="./assets/cards/repotale.gif" width="32%" alt="RepoTale, live demo: a repository drawn as five subsystems from its real imports."></a>
 <a href="https://harshdubey23.github.io/saakh/#demo"><img src="./assets/cards/saakh.gif" width="32%" alt="Saakh, live demo: a 256-byte Groth16 proof made in the browser, then sent to the lending pool."></a>
 </p>
 
-<p align="center"><sub>Every card is a screen recording of the running project, not a mock-up. Recorded 10 Dec 2026. Payments in SELLABLE are simulated.</sub></p>
+<p align="center"><sub>Every card is the real project: screen recordings of the running apps, RepoReel's own generated film, and ChokeBench's published figures. Recorded 10 Dec 2026. Payments in SELLABLE are simulated.</sub></p>
 
 <a href="https://github.com/HarshDubey23/SELLABLE"><picture><source media="(max-width: 600px)" srcset="./assets/sheets/sellable-narrow.svg"><img src="./assets/sheets/sellable.svg" width="100%" alt="FIG. 2, SELLABLE. 240 prompt-injected episodes per arm, one square each, filled when money moved: direct tool access 32 of 240, prompt filter 36 of 240, deterministic gateway 0 of 240. A gateway between an AI agent and a payment tool. The model proposes a basket; twelve fail-closed rules in code decide what is paid. Checked: 0 of 240 injected episodes moved money through the gateway; 48 of 48 authorized purchases still went through. Not yet: Simulated episodes, not real payments. The hosted sandbox is offline. Source: eval/llm_injection/RESULTS.md."></picture></a>
 
