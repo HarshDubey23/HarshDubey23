@@ -75,10 +75,12 @@
 ### Upstream contributions
 
 <!-- oss:start -->
+- **[aboutcode-org/scancode-toolkit#5622](https://github.com/aboutcode-org/scancode-toolkit/pull/5622)** (open): Do not report ==X.* PyPI requirements as pinned #5621
+- **[graphistry/pygraphistry#2635](https://github.com/graphistry/pygraphistry/pull/2635)** (open): fix(gfql): compare temporal columns with date() literals on Polars (#2631)
+- **[graphistry/pygraphistry#2634](https://github.com/graphistry/pygraphistry/pull/2634)** (open): docs(gfql): full-length underline for the Cypher guide heading (#2504)
 - **[graphistry/pygraphistry#2619](https://github.com/graphistry/pygraphistry/pull/2619)** (open): fix(gfql): keep parallel edges apart in relationship WHERE pruning (#2615)
 - **[graphistry/pygraphistry#2618](https://github.com/graphistry/pygraphistry/pull/2618)** (merged): fix(gfql): reject fixed-length named path alias references at validation (#2616)
 - **[BerriAI/litellm#48368](https://github.com/BerriAI/litellm/pull/48368)** (open): fix(hosted_vllm): forward provider-specific params in Responses API (closes #48362)
-- **[ethz-spylab/agentdojo#232](https://github.com/ethz-spylab/agentdojo/pull/232)** (open): Fix --max-workers > 1 passing wrong arguments to benchmark_suite
 <!-- oss:end -->
 
 ### Recent updates
