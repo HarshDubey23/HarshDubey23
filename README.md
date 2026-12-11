@@ -4,6 +4,8 @@
 
 <p align="center"><a href="https://iamharshdubey.onrender.com"><picture><img src="./assets/sheets/key-portfolio.svg" height="44" alt="Portfolio"></picture></a> <a href="https://www.linkedin.com/in/harsh-dubey-224b08328/"><picture><img src="./assets/sheets/key-linkedin.svg" height="44" alt="LinkedIn"></picture></a> <a href="mailto:harshimp123455@gmail.com"><picture><img src="./assets/sheets/key-email.svg" height="44" alt="Email"></picture></a> <a href="./PORTFOLIO.md"><picture><img src="./assets/sheets/key-projects.svg" height="44" alt="All projects"></picture></a></p>
 
+<p align="center"><a href="./assets/Harsh_Dubey_Resume.pdf"><strong>Resume (PDF)</strong></a> · updated 11 Dec 2026</p>
+
 <p align="center">
 <a href="https://github.com/HarshDubey23/SELLABLE"><img src="./assets/cards/sellable.gif" width="32%" alt="SELLABLE, recorded running locally: the gauntlet fires eight known attacks at the payment gateway; 8 of 8 blocked, 0 money API calls."></a>
 <a href="https://strataiq-app.centralindia.cloudapp.azure.com/"><img src="./assets/cards/strataiq.gif" width="32%" alt="StrataIQ, the live app: an Austin address, 75 real rival gyms from Foursquare, then the 10,000-customer simulation."></a>
