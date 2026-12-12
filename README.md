@@ -75,10 +75,13 @@
 ### Upstream contributions
 
 <!-- oss:start -->
+- **[openvinotoolkit/openvino.genai#5257](https://github.com/openvinotoolkit/openvino.genai/pull/5257)** (open): Size the stop string window by bytes, not standalone tokens
+- **[graphistry/pygraphistry#2652](https://github.com/graphistry/pygraphistry/pull/2652)** (open): fix(gfql): keep each alias's edges when an edge id is bound in relationship WHERE (#2648)
 - **[aboutcode-org/scancode-toolkit#5622](https://github.com/aboutcode-org/scancode-toolkit/pull/5622)** (open): Do not report ==X.* PyPI requirements as pinned #5621
-- **[graphistry/pygraphistry#2635](https://github.com/graphistry/pygraphistry/pull/2635)** (open): fix(gfql): compare temporal columns with date() literals on Polars (#2631)
-- **[graphistry/pygraphistry#2634](https://github.com/graphistry/pygraphistry/pull/2634)** (open): docs(gfql): full-length underline for the Cypher guide heading (#2504)
-- **[graphistry/pygraphistry#2619](https://github.com/graphistry/pygraphistry/pull/2619)** (open): fix(gfql): keep parallel edges apart in relationship WHERE pruning (#2615)
+- **[aboutcode-org/scancode-toolkit#5628](https://github.com/aboutcode-org/scancode-toolkit/pull/5628)** (open): Add buildpack_toml to the expected --list-packages output
+- **[graphistry/pygraphistry#2635](https://github.com/graphistry/pygraphistry/pull/2635)** (merged): fix(gfql): compare temporal columns with date() literals on Polars (#2631)
+- **[graphistry/pygraphistry#2619](https://github.com/graphistry/pygraphistry/pull/2619)** (merged): fix(gfql): keep parallel edges apart in relationship WHERE pruning (#2615)
+- **[graphistry/pygraphistry#2634](https://github.com/graphistry/pygraphistry/pull/2634)** (merged): docs(gfql): full-length underline for the Cypher guide heading (#2504)
 - **[graphistry/pygraphistry#2618](https://github.com/graphistry/pygraphistry/pull/2618)** (merged): fix(gfql): reject fixed-length named path alias references at validation (#2616)
 - **[BerriAI/litellm#48368](https://github.com/BerriAI/litellm/pull/48368)** (open): fix(hosted_vllm): forward provider-specific params in Responses API (closes #48362)
 <!-- oss:end -->
