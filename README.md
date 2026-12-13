@@ -75,9 +75,12 @@
 ### Upstream contributions
 
 <!-- oss:start -->
-- **[openvinotoolkit/openvino.genai#5257](https://github.com/openvinotoolkit/openvino.genai/pull/5257)** (open): Size the stop string window by bytes, not standalone tokens
+- **[mesa/mesa#4587](https://github.com/mesa/mesa/pull/4587)** (open): Score the starting moves in the Prisoner's Dilemma example
 - **[graphistry/pygraphistry#2652](https://github.com/graphistry/pygraphistry/pull/2652)** (open): fix(gfql): keep each alias's edges when an edge id is bound in relationship WHERE (#2648)
+- **[openvinotoolkit/openvino.genai#5267](https://github.com/openvinotoolkit/openvino.genai/pull/5267)** (open): Reject an empty stop string in GenerationConfig::validate
+- **[punkpeye/awesome-mcp-servers#22846](https://github.com/punkpeye/awesome-mcp-servers/pull/22846)** (open): Add SELLABLE to E-Commerce
 - **[aboutcode-org/scancode-toolkit#5622](https://github.com/aboutcode-org/scancode-toolkit/pull/5622)** (open): Do not report ==X.* PyPI requirements as pinned #5621
+- **[openvinotoolkit/openvino.genai#5257](https://github.com/openvinotoolkit/openvino.genai/pull/5257)** (open): Size the stop string window by bytes, not standalone tokens
 - **[aboutcode-org/scancode-toolkit#5628](https://github.com/aboutcode-org/scancode-toolkit/pull/5628)** (open): Add buildpack_toml to the expected --list-packages output
 - **[graphistry/pygraphistry#2635](https://github.com/graphistry/pygraphistry/pull/2635)** (merged): fix(gfql): compare temporal columns with date() literals on Polars (#2631)
 - **[graphistry/pygraphistry#2619](https://github.com/graphistry/pygraphistry/pull/2619)** (merged): fix(gfql): keep parallel edges apart in relationship WHERE pruning (#2615)
@@ -89,12 +92,12 @@
 ### Recent updates
 
 <!-- recent:start -->
+- **[TripMate-AI](https://github.com/HarshDubey23/TripMate-AI)** · [Redesign TripMate with an illustrated responsive planner and recovera…](https://github.com/HarshDubey23/TripMate-AI/pull/1) · 13 Dec 2026
+- **[SELLABLE](https://github.com/HarshDubey23/SELLABLE)** · [Release 2.1.0](https://github.com/HarshDubey23/SELLABLE/pull/67) · 12 Dec 2026
 - **[abhed](https://github.com/HarshDubey23/abhed)** · [Align the gateway summary with the measured evaluation](https://github.com/HarshDubey23/abhed/pull/10) · 4 Dec 2026
 - **[nlp_labs](https://github.com/HarshDubey23/nlp_labs)** · [Make the first NLP lab runnable with sample reviews](https://github.com/HarshDubey23/nlp_labs/pull/1) · 4 Dec 2026
 - **[DecodeLabs_internship](https://github.com/HarshDubey23/DecodeLabs_internship)** · [Make the internship demos runnable from a fresh checkout](https://github.com/HarshDubey23/DecodeLabs_internship/pull/1) · 4 Dec 2026
 - **[genai-rag-llm-judge](https://github.com/HarshDubey23/genai-rag-llm-judge)** · [Reproduce the judge evaluation offline](https://github.com/HarshDubey23/genai-rag-llm-judge/pull/1) · 4 Dec 2026
-- **[Rag_Pipeline](https://github.com/HarshDubey23/Rag_Pipeline)** · [Fix local Gemini setup and document PDF retrieval](https://github.com/HarshDubey23/Rag_Pipeline/pull/1) · 4 Dec 2026
-- **[SELLABLE](https://github.com/HarshDubey23/SELLABLE)** · [README: headline result above the fold, real screenshots, install fix, fresh evidence](https://github.com/HarshDubey23/SELLABLE/pull/24) · 2 Dec 2026
 <!-- recent:end -->
 
 </details>
