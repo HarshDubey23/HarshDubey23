@@ -75,12 +75,15 @@
 ### Upstream contributions
 
 <!-- oss:start -->
-- **[mesa/mesa#4587](https://github.com/mesa/mesa/pull/4587)** (open): Score the starting moves in the Prisoner's Dilemma example
-- **[graphistry/pygraphistry#2652](https://github.com/graphistry/pygraphistry/pull/2652)** (open): fix(gfql): keep each alias's edges when an edge id is bound in relationship WHERE (#2648)
 - **[openvinotoolkit/openvino.genai#5267](https://github.com/openvinotoolkit/openvino.genai/pull/5267)** (open): Reject an empty stop string in GenerationConfig::validate
+- **[mesa/mesa#4645](https://github.com/mesa/mesa/pull/4645)** (merged): Copy a cell's given position before making it read-only
+- **[openvinotoolkit/openvino.genai#5257](https://github.com/openvinotoolkit/openvino.genai/pull/5257)** (open): Size the stop string window by bytes, not standalone tokens
+- **[graphistry/pygraphistry#2680](https://github.com/graphistry/pygraphistry/pull/2680)** (open): fix(gfql): keep one binding row per match when an edge plays two roles in relationship WHERE (#2678)
+- **[graphistry/pygraphistry#2652](https://github.com/graphistry/pygraphistry/pull/2652)** (merged): fix(gfql): keep each alias's edges when an edge id is bound in relationship WHERE (#2648)
+- **[mesa/mesa#4604](https://github.com/mesa/mesa/pull/4604)** (merged): Make Cell.position read-only on every space
+- **[mesa/mesa#4587](https://github.com/mesa/mesa/pull/4587)** (merged): Score the starting moves in the Prisoner's Dilemma example
 - **[punkpeye/awesome-mcp-servers#22846](https://github.com/punkpeye/awesome-mcp-servers/pull/22846)** (open): Add SELLABLE to E-Commerce
 - **[aboutcode-org/scancode-toolkit#5622](https://github.com/aboutcode-org/scancode-toolkit/pull/5622)** (open): Do not report ==X.* PyPI requirements as pinned #5621
-- **[openvinotoolkit/openvino.genai#5257](https://github.com/openvinotoolkit/openvino.genai/pull/5257)** (open): Size the stop string window by bytes, not standalone tokens
 - **[aboutcode-org/scancode-toolkit#5628](https://github.com/aboutcode-org/scancode-toolkit/pull/5628)** (open): Add buildpack_toml to the expected --list-packages output
 - **[graphistry/pygraphistry#2635](https://github.com/graphistry/pygraphistry/pull/2635)** (merged): fix(gfql): compare temporal columns with date() literals on Polars (#2631)
 - **[graphistry/pygraphistry#2619](https://github.com/graphistry/pygraphistry/pull/2619)** (merged): fix(gfql): keep parallel edges apart in relationship WHERE pruning (#2615)
