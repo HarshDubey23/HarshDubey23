@@ -1,10 +1,17 @@
 <p>
+<sub><b>CONTRIBUTED TO</b></sub><br>
 <a href="https://github.com/openai/openai-agents-python/issues/6624"><img src="https://github.com/openai.png?size=96" width="36" height="36" alt="OpenAI" title="OpenAI"></a>&nbsp;
 <a href="https://github.com/mesa/mesa/pulls?q=author%3AHarshDubey23+is%3Amerged"><img src="https://github.com/mesa.png?size=96" width="36" height="36" alt="Mesa" title="Mesa"></a>&nbsp;
 <a href="https://github.com/graphistry/pygraphistry/pulls?q=author%3AHarshDubey23+is%3Amerged"><img src="https://github.com/graphistry.png?size=96" width="36" height="36" alt="Graphistry" title="Graphistry"></a>&nbsp;
 <a href="https://github.com/openvinotoolkit/openvino_tokenizers/pull/884"><img src="https://github.com/openvinotoolkit.png?size=96" width="36" height="36" alt="OpenVINO" title="OpenVINO"></a>&nbsp;
 <a href="https://github.com/wagtail/wagtail/pull/14899"><img src="https://github.com/wagtail.png?size=96" width="36" height="36" alt="Wagtail" title="Wagtail"></a>
-<br><sub>My code and debugging have landed in these projects.</sub>
+<br><br>
+<sub><b>PUBLISHED ON</b></sub><br>
+<a href="https://huggingface.co/datasets/Harsharhs/ChokeBench"><img src="https://github.com/huggingface.png?size=96" width="36" height="36" alt="Hugging Face: ChokeBench dataset and Space" title="Hugging Face: ChokeBench dataset and Space"></a>&nbsp;
+<a href="https://hub.xerj.org/corpus/harshdubey23--early-failure-detection-cot"><img src="https://hub.xerj.org/favicon.png" width="36" height="36" alt="XERJ Corpus Hub: ChokeBench research" title="XERJ Corpus Hub: ChokeBench research"></a>&nbsp;
+<a href="https://pypi.org/project/sellable-mcp/"><img src="https://github.com/pypi.png?size=96" width="36" height="36" alt="PyPI: sellable-mcp" title="PyPI: sellable-mcp"></a>&nbsp;
+<a href="https://www.npmjs.com/package/@theharshdubey/reporeel"><img src="https://github.com/npm.png?size=96" width="36" height="36" alt="npm: @theharshdubey/reporeel" title="npm: @theharshdubey/reporeel"></a>&nbsp;
+<a href="https://registry.modelcontextprotocol.io/v0.1/servers/io.github.HarshDubey23%2Fsellable/versions/latest"><img src="https://github.com/modelcontextprotocol.png?size=96" width="36" height="36" alt="Official MCP Registry: SELLABLE" title="Official MCP Registry: SELLABLE"></a>
 </p>
 
 <pre>
@@ -17,10 +24,17 @@
      <b>harsh</b> [<b>--gate</b> <i>agents</i>] [<b>--run</b> <i>on-device</i>] [<b>--eval</b> <i>with-limits</i>]
 
 <b>DESCRIPTION</b>
-     AI/ML engineer. Puts deterministic gates between AI agents and the
-     tools they call, runs models on the device, and writes evaluations
-     that state their own limits. B.Tech CSE (AI &amp; ML), class of 2028.
-     AWS Certified Cloud Practitioner.
+     AI/ML engineer and researcher. Puts deterministic gates between AI
+     agents and the tools they call, runs models on the device, and
+     writes evaluations that state their own limits.
+     B.Tech CSE (AI &amp; ML), class of 2028. AWS Certified Cloud Practitioner.
+
+<b>RESEARCH</b>
+     <a href="https://github.com/HarshDubey23/early-failure-detection-cot">chokebench</a>      Where is an LLM's reasoning failure actually decided?
+                     A process reward model finds <b>73%</b> of human-marked first
+                     errors but only <b>45%</b> of choke points, the step where the
+                     model's own chance of success collapses.
+                     <a href="https://huggingface.co/datasets/Harsharhs/ChokeBench">dataset</a> &middot; <a href="https://huggingface.co/spaces/Harsharhs/choke">live space</a> &middot; <a href="https://github.com/HarshDubey23/early-failure-detection-cot">code</a> &middot; <a href="https://hub.xerj.org/corpus/harshdubey23--early-failure-detection-cot">XERJ hub</a>
 
 <b>UPSTREAM</b>
      <a href="https://github.com/openai/openai-agents-python/issues/6624">openai-agents</a>   ✓ credited   root cause of a stream-cancel leak
@@ -35,7 +49,6 @@
      <a href="https://github.com/HarshDubey23/SELLABLE">sellable</a>      agent payments inside signed budgets         <a href="https://pypi.org/project/sellable-mcp/">PyPI</a>
      <a href="https://github.com/HarshDubey23/StrataIQ">strataiq</a>      test a shop site before the lease            <a href="https://strataiq-app.centralindia.cloudapp.azure.com/">live</a>
      <a href="https://github.com/HarshDubey23/ProctorIQ">proctoriq</a>     exam integrity; video stays on device        <a href="https://proctoriq-exam.onrender.com/">live</a>
-     <a href="https://github.com/HarshDubey23/early-failure-detection-cot">chokebench</a>    where LLM reasoning first breaks             <a href="https://huggingface.co/datasets/Harsharhs/ChokeBench">dataset</a>
      <a href="https://github.com/HarshDubey23/abhed">abhed</a>         allow, review or block, on a signed ledger   <a href="https://github.com/HarshDubey23/abhed/blob/main/docs/video/abhed-demo.mp4">demo</a>
      <a href="https://github.com/HarshDubey23/reporeel">reporeel</a>      a repository in, a narrated film out         <a href="https://www.npmjs.com/package/@theharshdubey/reporeel">npm</a>
      <a href="https://github.com/HarshDubey23/RepoTale">repotale</a>      architecture from real imports               <a href="https://harshdubey23.github.io/RepoTale/">live</a>
