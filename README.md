@@ -1,97 +1,110 @@
-<p>
-<sub><b>CONTRIBUTED TO</b></sub><br>
-<a href="https://github.com/openai/openai-agents-python/issues/6624"><img src="https://github.com/openai.png?size=96" width="36" height="36" alt="OpenAI" title="OpenAI"></a>&nbsp;
-<a href="https://github.com/mesa/mesa/pulls?q=author%3AHarshDubey23+is%3Amerged"><img src="https://github.com/mesa.png?size=96" width="36" height="36" alt="Mesa" title="Mesa"></a>&nbsp;
-<a href="https://github.com/graphistry/pygraphistry/pulls?q=author%3AHarshDubey23+is%3Amerged"><img src="https://github.com/graphistry.png?size=96" width="36" height="36" alt="Graphistry" title="Graphistry"></a>&nbsp;
-<a href="https://github.com/openvinotoolkit/openvino_tokenizers/pull/884"><img src="https://github.com/openvinotoolkit.png?size=96" width="36" height="36" alt="OpenVINO" title="OpenVINO"></a>&nbsp;
-<a href="https://github.com/wagtail/wagtail/pull/14899"><img src="https://github.com/wagtail.png?size=96" width="36" height="36" alt="Wagtail" title="Wagtail"></a>
-<br><br>
-<sub><b>PUBLISHED ON</b></sub><br>
-<a href="https://huggingface.co/datasets/Harsharhs/ChokeBench"><img src="https://github.com/huggingface.png?size=96" width="36" height="36" alt="Hugging Face: ChokeBench dataset and Space" title="Hugging Face: ChokeBench dataset and Space"></a>&nbsp;
-<a href="https://hub.xerj.org/corpus/harshdubey23--early-failure-detection-cot"><img src="https://hub.xerj.org/favicon.png" width="36" height="36" alt="XERJ Corpus Hub: ChokeBench research" title="XERJ Corpus Hub: ChokeBench research"></a>&nbsp;
-<a href="https://pypi.org/project/sellable-mcp/"><img src="https://github.com/pypi.png?size=96" width="36" height="36" alt="PyPI: sellable-mcp" title="PyPI: sellable-mcp"></a>&nbsp;
-<a href="https://www.npmjs.com/package/@theharshdubey/reporeel"><img src="https://github.com/npm.png?size=96" width="36" height="36" alt="npm: @theharshdubey/reporeel" title="npm: @theharshdubey/reporeel"></a>&nbsp;
-<a href="https://registry.modelcontextprotocol.io/v0.1/servers/io.github.HarshDubey23%2Fsellable/versions/latest"><img src="https://github.com/modelcontextprotocol.png?size=96" width="36" height="36" alt="Official MCP Registry: SELLABLE" title="Official MCP Registry: SELLABLE"></a>
-</p>
+<picture>
+  <img src="./assets/profile-header.svg" alt="Harsh Dubey — engineering portfolio, applied AI and LLM evaluation" width="100%">
+</picture>
 
-<pre>
-<b>HARSH(1)</b>                   General Commands Manual                    <b>HARSH(1)</b>
+# Harsh Dubey
 
-<b>NAME</b>
-     harsh dubey - builds AI systems that can be checked
+**AI engineering · Agent safety · Open-source software**
 
-<b>SYNOPSIS</b>
-     <b>harsh</b> [<b>--gate</b> <i>agents</i>] [<b>--run</b> <i>on-device</i>] [<b>--eval</b> <i>with-limits</i>]
+I work on the boundary between a model's decision and the action it takes: tool authorization, reliable execution, and evaluations that make failure visible.
 
-<b>DESCRIPTION</b>
-     AI/ML engineer and researcher. Puts deterministic gates between AI
-     agents and the tools they call, runs models on the device, and
-     writes evaluations that state their own limits.
-     B.Tech CSE (AI &amp; ML), class of 2028. AWS Certified Cloud Practitioner.
+B.Tech CSE (AI & ML), KIET · Class of 2028 · AWS Certified Cloud Practitioner
 
-<b>RESEARCH</b>
-     <a href="https://github.com/HarshDubey23/early-failure-detection-cot">chokebench</a>      Where is an LLM's reasoning failure actually decided?
-                     A process reward model finds <b>73%</b> of human-marked first
-                     errors but only <b>45%</b> of choke points, the step where the
-                     model's own chance of success collapses.
-                     <a href="https://huggingface.co/datasets/Harsharhs/ChokeBench">dataset</a> &middot; <a href="https://huggingface.co/spaces/Harsharhs/choke">live space</a> &middot; <a href="https://github.com/HarshDubey23/early-failure-detection-cot">code</a> &middot; <a href="https://hub.xerj.org/corpus/harshdubey23--early-failure-detection-cot">XERJ hub</a>
+[Portfolio](https://iamharshdubey.onrender.com/) &nbsp;·&nbsp; [Resume](./assets/Harsh_Dubey_Resume.pdf) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/harsh-dubey-224b08328/) &nbsp;·&nbsp; [Email](mailto:harshimp123455@gmail.com)
 
-<b>UPSTREAM</b>
-     <a href="https://github.com/openai/openai-agents-python/issues/6624">openai-agents</a>   ✓ credited   root cause of a stream-cancel leak
-                     <i>"Thanks to @HarshDubey23"</i>  - OpenAI maintainer, <a href="https://github.com/openai/openai-agents-python/issues/6624">#6624</a>
-     <a href="https://github.com/mesa/mesa/pulls?q=author%3AHarshDubey23+is%3Amerged">mesa</a>            ✓ 6 merged   reactive signals, cell spaces, SolaraViz
-                     <i>"the implementation is clean"</i>  - Mesa maintainer, <a href="https://github.com/mesa/mesa/pull/4770">#4770</a>
-     <a href="https://github.com/graphistry/pygraphistry/pulls?q=author%3AHarshDubey23+is%3Amerged">pygraphistry</a>    ✓ 6 merged   GFQL query correctness, CPU and GPU
-     <a href="https://github.com/openvinotoolkit/openvino_tokenizers/pull/884">openvino</a>        ✓ 1 merged   detokenizer cleanup; 2 more in review
-     <a href="https://github.com/wagtail/wagtail/pull/14899">wagtail</a>         ✓ credited   docs fix, Wagtail 8.2 release notes
+---
 
-<b>PROJECTS</b>
-     <a href="https://github.com/HarshDubey23/SELLABLE">sellable</a>      agent payments inside signed budgets         <a href="https://pypi.org/project/sellable-mcp/">PyPI</a>
-     <a href="https://github.com/HarshDubey23/StrataIQ">strataiq</a>      test a shop site before the lease            <a href="https://strataiq-app.centralindia.cloudapp.azure.com/">live</a>
-     <a href="https://github.com/HarshDubey23/ProctorIQ">proctoriq</a>     exam integrity; video stays on device        <a href="https://proctoriq-exam.onrender.com/">live</a>
-     <a href="https://github.com/HarshDubey23/abhed">abhed</a>         allow, review or block, on a signed ledger   <a href="https://github.com/HarshDubey23/abhed/blob/main/docs/video/abhed-demo.mp4">demo</a>
-     <a href="https://github.com/HarshDubey23/reporeel">reporeel</a>      a repository in, a narrated film out         <a href="https://www.npmjs.com/package/@theharshdubey/reporeel">npm</a>
-     <a href="https://github.com/HarshDubey23/RepoTale">repotale</a>      architecture from real imports               <a href="https://harshdubey23.github.io/RepoTale/">live</a>
-     <a href="https://github.com/HarshDubey23/saakh">saakh</a>         zero-knowledge credit proof in the browser   <a href="https://harshdubey23.github.io/saakh/#demo">demo</a>
+## Open-source engineering
 
-<b>EXAMPLES</b>
-     Put a signed budget between an AI agent and checkout:
-           $ uvx sellable-mcp serve --http --sandbox
+Selected upstream work, with the original pull requests and maintainer discussions. Merged code and issue acknowledgements are listed separately.
 
-     Turn the current repository into a narrated film:
-           $ npx @theharshdubey/reporeel
+| Project | Selected work | Evidence |
+| :--- | :--- | :--- |
+| **Mesa** | Reactive computed-property invalidation, inherited signal subscriptions, cell-space correctness | [Merged PRs](https://github.com/mesa/mesa/pulls?q=author%3AHarshDubey23+is%3Amerged) · [#4771](https://github.com/mesa/mesa/pull/4771) · [#4770](https://github.com/mesa/mesa/pull/4770) |
+| **Graphistry** | GFQL query semantics, relationship bindings and regression tests | [Merged PRs](https://github.com/graphistry/pygraphistry/pulls?q=author%3AHarshDubey23+is%3Amerged) · [#2680](https://github.com/graphistry/pygraphistry/pull/2680) |
+| **OpenVINO** | Detokenizer compatibility with Hugging Face text cleanup | [Merged #884](https://github.com/openvinotoolkit/openvino_tokenizers/pull/884) |
+| **OpenAI Agents SDK** | Stream-cancellation leak investigation | [Issue #6624 · acknowledgement](https://github.com/openai/openai-agents-python/issues/6624) |
+| **Wagtail** | Documentation correction | [#14899 · acknowledgement](https://github.com/wagtail/wagtail/pull/14899) |
 
-     Watch an agent's refund get blocked, held for a person, and logged:
-           $ git clone https://github.com/HarshDubey23/abhed &amp;&amp; cd abhed
-           $ npm install &amp;&amp; npm run demo
+[All public merged pull requests](https://github.com/search?q=is%3Apr+is%3Amerged+author%3AHarshDubey23+-user%3AHarshDubey23+is%3Apublic&type=pullrequests)
 
-<b>ENVIRONMENT</b>
-     TZ          Asia/Kolkata
-     OPEN_TO     AI/ML and software engineering internships
+## Selected projects
 
-<b>SEE ALSO</b>
-     <a href="https://iamharshdubey.onrender.com">portfolio</a>(7), <a href="./assets/Harsh_Dubey_Resume.pdf">resume</a>(1), <a href="https://www.linkedin.com/in/harsh-dubey-224b08328/">linkedin</a>(7), <a href="mailto:harshimp123455@gmail.com">mail</a>(1), <a href="./PORTFOLIO.md">projects</a>(5)
+### SELLABLE — transaction safety for shopping agents
 
-<b>NOTES</b>
-     <i>Simplicity is prerequisite for reliability.</i>  - Edsger W. Dijkstra
-     <i>Talk is cheap. Show me the code.</i>             - Linus Torvalds
+<a href="https://sellable-mcp.vercel.app/#cart"><img src="./assets/shots/sellable.jpg" width="100%" alt="SELLABLE shopping-agent transaction safety interface"></a>
 
-<b>EXIT STATUS</b>
-     0     Every number on this page was checked on 17 December 2026.
+An open-source MCP server that lets agents propose shopping baskets while a deterministic gateway checks signed budgets, product restrictions and single-use approvals. Checkout is simulated; no real payment is required.
 
-<b>BUGS</b>
-     A claim I can no longer verify is removed, not softened.
-     Found one? <a href="https://github.com/HarshDubey23/HarshDubey23/issues">Open an issue</a>.
+**Recorded evaluation:** 0/240 unauthorized simulated transactions with the gateway versus 32/240 with a direct payment tool. These are results for the tested scenarios, not a production security guarantee.
 
-<b>harsh 2026.12</b>                    17 December 2026                     <b>HARSH(1)</b>
-</pre>
+[Source](https://github.com/HarshDubey23/SELLABLE) · [Live sandbox](https://sellable-mcp.vercel.app/#cart) · [PyPI](https://pypi.org/project/sellable-mcp/) · [Benchmark and limitations](https://github.com/HarshDubey23/SELLABLE/blob/main/eval/llm_injection/RESULTS.md)
 
-<p>
-<img src="https://skillicons.dev/icons?i=python,ts,pytorch,fastapi,nextjs,postgres,docker,azure,githubactions&perline=9" height="36" alt="Python, TypeScript, PyTorch, FastAPI, Next.js, PostgreSQL, Docker, Azure, GitHub Actions">
-</p>
+```sh
+uvx sellable-mcp serve --http --sandbox
+```
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/HarshDubey23/abhed"><img src="./assets/cards/abhed.gif" width="100%" alt="Abhed agent governance demonstration"></a>
+<h3>Abhed</h3>
+<p>Action-level policy checks, human review and a tamper-evident ledger for AI agents.</p>
+<p><a href="https://github.com/HarshDubey23/abhed">Source</a> · <a href="https://abhed.onrender.com/">Live demo</a></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://strataiq-app.centralindia.cloudapp.azure.com/"><img src="./assets/shots/strataiq.jpg" width="100%" alt="StrataIQ site-selection and simulation dashboard"></a>
+<h3>StrataIQ</h3>
+<p>Geospatial site selection using synthetic customer scenarios; estimates, not observed sales.</p>
+<p><a href="https://github.com/HarshDubey23/StrataIQ">Source</a> · <a href="https://strataiq-app.centralindia.cloudapp.azure.com/">Azure demo</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/HarshDubey23/ProctorIQ"><img src="./assets/shots/proctoriq.jpg" width="100%" alt="ProctorIQ exam integrity interface"></a>
+<h3>ProctorIQ</h3>
+<p>Exam integrity with on-device video processing.</p>
+<p><a href="https://github.com/HarshDubey23/ProctorIQ">Source</a> · <a href="https://proctoriq-exam.onrender.com/">Live demo</a></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://harshdubey23.github.io/RepoTale/"><img src="./assets/shots/repotale.jpg" width="100%" alt="RepoTale repository architecture and import graph"></a>
+<h3>RepoTale</h3>
+<p>Explore a codebase through its actual imports and subsystem relationships.</p>
+<p><a href="https://github.com/HarshDubey23/RepoTale">Source</a> · <a href="https://harshdubey23.github.io/RepoTale/">Live demo</a></p>
+</td>
+</tr>
+</table>
+
+[Full project portfolio](./PORTFOLIO.md) · [RepoReel](https://github.com/HarshDubey23/reporeel) · [Saakh](https://github.com/HarshDubey23/saakh)
+
+## Research — when reasoning fails
+
+<a href="https://github.com/HarshDubey23/early-failure-detection-cot"><img src="./assets/shots/research.jpg" width="100%" alt="Research on language-model reasoning and retry auditing"></a>
+
+I study where failed reasoning becomes difficult to recover, how a retry policy changes the answers it delivers, and what limited labels can establish about its risk.
+
+| Study | Research question |
+| :--- | :--- |
+| **Errors Are Not Choke Points** | Where does prefix recoverability collapse, and when is rewinding better than restarting? |
+| **Calibrate the Loop, Not the Answer** | How should a retry policy be calibrated against the answers it actually delivers? |
+| **Sharp finite-cap auditing** | What can first-attempt labels and coverage establish about delivered risk? |
+
+[Research repository and manuscripts](https://github.com/HarshDubey23/early-failure-detection-cot) · [ChokeBench dataset](https://huggingface.co/datasets/Harsharhs/ChokeBench) · [Live Space](https://huggingface.co/spaces/Harsharhs/choke) · [Corpus Hub](https://hub.xerj.org/corpus/harshdubey23--early-failure-detection-cot)
+
+<sub>Research artifacts and experimental evaluations; independent review is outstanding. See the repository for methodology, errata and reproducibility limits.</sub>
+
+## Published software
+
+| Artifact | Install / inspect |
+| :--- | :--- |
+| SELLABLE MCP server | [PyPI](https://pypi.org/project/sellable-mcp/) · [MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.HarshDubey23%2Fsellable/versions/latest) |
+| RepoReel | [npm](https://www.npmjs.com/package/@theharshdubey/reporeel) · `npx @theharshdubey/reporeel` |
+| ChokeBench | [Hugging Face](https://huggingface.co/datasets/Harsharhs/ChokeBench) |
+
+**Tooling:** Python, TypeScript, PyTorch, FastAPI, Next.js, PostgreSQL, Docker, Azure and GitHub Actions.
 
 <details>
-<summary><b>Activity</b> &middot; updates itself</summary>
+<summary><b>Recent open-source activity</b> — automatically refreshed</summary>
 
 #### Upstream pull requests
 
@@ -127,3 +140,7 @@
 <!-- recent:end -->
 
 </details>
+
+---
+
+Open to AI/ML research and software engineering internships. [Get in touch](mailto:harshimp123455@gmail.com).
