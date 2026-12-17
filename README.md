@@ -6,6 +6,26 @@
 
 <p align="center"><a href="./assets/Harsh_Dubey_Resume.pdf"><strong>Resume (PDF)</strong></a> · updated 11 Dec 2026</p>
 
+## Open-source engineering
+
+I work on reproducible bug reports, regression tests and correctness fixes across AI inference, graph query engines, agent-based simulation and developer tooling.
+
+| Upstream project | Selected accepted work |
+| :--- | :--- |
+| **OpenVINO** · LLM inference | [Tokenizers #884](https://github.com/openvinotoolkit/openvino_tokenizers/pull/884) — preserve whitespace before a backslash during detokenizer cleanup. Merged. |
+| **Mesa** · agent-based simulation | [#4756](https://github.com/mesa/mesa/pull/4756) — surface model initialization failures on SolaraViz reset; [#4604](https://github.com/mesa/mesa/pull/4604) and [#4645](https://github.com/mesa/mesa/pull/4645) — enforce cell-position immutability without freezing caller-owned arrays; [#4587](https://github.com/mesa/mesa/pull/4587) — correct initial-round scoring in the Prisoner's Dilemma model. Merged. |
+| **Graphistry** · graph query correctness | [#2680](https://github.com/graphistry/pygraphistry/pull/2680), [#2652](https://github.com/graphistry/pygraphistry/pull/2652) and [#2619](https://github.com/graphistry/pygraphistry/pull/2619) — preserve edge identity and binding multiplicity in GFQL; [#2635](https://github.com/graphistry/pygraphistry/pull/2635) — correct temporal comparisons on Polars; [#2618](https://github.com/graphistry/pygraphistry/pull/2618) — validate unsupported path alias references. Merged. |
+| **Wagtail** · Django CMS | [#14880](https://github.com/wagtail/wagtail/issues/14880) — reproduced a documented slug-formatter example causing HTTP 500; [#14899](https://github.com/wagtail/wagtail/pull/14899) — corrected the example. Integrated by a maintainer in [`9ecbb7e`](https://github.com/wagtail/wagtail/commit/9ecbb7e260fa1c0b6c5a15ec55de8c6dae95484a), with credit in the changelog, contributors list and Wagtail 8.2 release notes. |
+
+**Currently in review:** OpenVINO GenAI — [stop-string validation #5267](https://github.com/openvinotoolkit/openvino.genai/pull/5267) and [stop-string buffering #5257](https://github.com/openvinotoolkit/openvino.genai/pull/5257).
+
+<sub>Selected upstream work verified 17 Dec 2026. See [additional contributions](#open-source-activity) for the broader activity feed.</sub>
+
+## Selected projects & research
+
+AI agent safety, LLM evaluation, applied machine learning and full-stack systems. The demos below show actual project behavior; the case studies separate measured results from limitations.
+
+
 <p align="center">
 <a href="https://github.com/HarshDubey23/SELLABLE"><img src="./assets/cards/sellable.gif" width="32%" alt="SELLABLE, recorded running locally: the gauntlet fires eight known attacks at the payment gateway; 8 of 8 blocked, 0 money API calls."></a>
 <a href="https://strataiq-app.centralindia.cloudapp.azure.com/"><img src="./assets/cards/strataiq.gif" width="32%" alt="StrataIQ, the live app: an Austin address, 75 real rival gyms from Foursquare, then the 10,000-customer simulation."></a>
@@ -65,9 +85,9 @@
 
 <sub>Also: [Abhed MCP](./PORTFOLIO.md#abhed-mcp) · [Calibrate the Loop](./PORTFOLIO.md#calibrate-the-loop-not-the-answer) · [Hybrid retrieval &amp; LLM-as-judge](./PORTFOLIO.md#hybrid-retrieval--llm-as-judge) · [PDF retrieval](./PORTFOLIO.md#pdf-retrieval-assistant) · [Chandra Gram Sabha](./PORTFOLIO.md#chandra-gram-sabha) · [DarshanEase](./PORTFOLIO.md#darshanease) · [ExpenseTracker](./PORTFOLIO.md#expensetracker) · [JollyRx prototype](./PORTFOLIO.md#jollyrx-storefront-prototype) · [DecodeLabs ML](./PORTFOLIO.md#decodelabs-ml-projects)</sub>
 
-## Open source
+## Open-source activity
 
-<picture><source media="(max-width: 600px)" srcset="./assets/sheets/upstream-narrow.svg"><img src="./assets/sheets/upstream.svg" width="100%" alt="FIG. 12, upstream work as of 10 Dec 2026: two pull requests in review, drawn dashed until merged. BerriAI/litellm #48368: Forward provider-specific params in the Responses API. ethz-spylab/agentdojo #232: Fix --max-workers > 1 passing wrong arguments."></picture>
+Selected accepted work is highlighted above; this feed includes open work and recent repository updates.
 
 <details>
 <summary><strong>Upstream contributions and recent updates</strong></summary>
@@ -75,6 +95,9 @@
 ### Upstream contributions
 
 <!-- oss:start -->
+- **[wagtail/wagtail#14899](https://github.com/wagtail/wagtail/pull/14899)** (integrated by maintainer): Remove extra list level from the Cyrillic slug formatter example; [upstream commit](https://github.com/wagtail/wagtail/commit/9ecbb7e260fa1c0b6c5a15ec55de8c6dae95484a)
+- **[mesa/mesa#4756](https://github.com/mesa/mesa/pull/4756)** (merged): Show an error when Reset can't create the model in SolaraViz
+- **[openvinotoolkit/openvino_tokenizers#884](https://github.com/openvinotoolkit/openvino_tokenizers/pull/884)** (merged): Keep the space before a backslash in detokenizer cleanup
 - **[graphistry/pygraphistry#2680](https://github.com/graphistry/pygraphistry/pull/2680)** (merged): fix(gfql): keep one binding row per match when an edge plays two roles in relationship WHERE (#2678)
 - **[foss42/apidash#2010](https://github.com/foss42/apidash/pull/2010)** (open): Set text/plain content type in Dart (dio) snippets for text bodies
 - **[openvinotoolkit/openvino.genai#5267](https://github.com/openvinotoolkit/openvino.genai/pull/5267)** (open): Reject an empty stop string in GenerationConfig::validate
@@ -108,4 +131,4 @@
 
 <picture><source media="(max-width: 600px)" srcset="./assets/sheets/parts-narrow.svg"><img src="./assets/sheets/parts.svg" width="100%" alt="Parts list: TypeScript: RepoTale, ProctorIQ, abhed, Saakh, RepoReel; Python: SELLABLE, StrataIQ, ChokeBench, fraud, outreach; FastAPI: SELLABLE, StrataIQ, ProctorIQ, fraud; Next.js: StrataIQ, abhed; PostGIS: StrataIQ; PyTorch: ChokeBench, nlp_labs; ONNX, WebAssembly: ProctorIQ; Circom, Solidity: Saakh; MCP: SELLABLE, RepoTale, abhed-mcp; Docker, Azure: StrataIQ."></picture>
 
-<sub>Numbers and links checked 10 Dec 2026. A claim I can no longer verify is removed, not softened. [Browse all public repositories](./PORTFOLIO.md#repository-index).</sub>
+<sub>Project benchmark figures and demo links last checked 10 Dec 2026; selected upstream work checked 17 Dec 2026. A claim I can no longer verify is removed, not softened. [Browse all public repositories](./PORTFOLIO.md#repository-index).</sub>
