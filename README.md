@@ -95,14 +95,12 @@ Selected accepted work is highlighted above; this feed includes open work and re
 ### Upstream contributions
 
 <!-- oss:start -->
-- **[wagtail/wagtail#14899](https://github.com/wagtail/wagtail/pull/14899)** (integrated by maintainer): Remove extra list level from the Cyrillic slug formatter example; [upstream commit](https://github.com/wagtail/wagtail/commit/9ecbb7e260fa1c0b6c5a15ec55de8c6dae95484a)
 - **[mesa/mesa#4756](https://github.com/mesa/mesa/pull/4756)** (merged): Show an error when Reset can't create the model in SolaraViz
-- **[openvinotoolkit/openvino_tokenizers#884](https://github.com/openvinotoolkit/openvino_tokenizers/pull/884)** (merged): Keep the space before a backslash in detokenizer cleanup
+- **[openvinotoolkit/openvino.genai#5257](https://github.com/openvinotoolkit/openvino.genai/pull/5257)** (open): Size the stop string window by bytes, not standalone tokens
+- **[openvinotoolkit/openvino.genai#5267](https://github.com/openvinotoolkit/openvino.genai/pull/5267)** (open): Reject an empty stop string in GenerationConfig::validate
 - **[graphistry/pygraphistry#2680](https://github.com/graphistry/pygraphistry/pull/2680)** (merged): fix(gfql): keep one binding row per match when an edge plays two roles in relationship WHERE (#2678)
 - **[foss42/apidash#2010](https://github.com/foss42/apidash/pull/2010)** (open): Set text/plain content type in Dart (dio) snippets for text bodies
-- **[openvinotoolkit/openvino.genai#5267](https://github.com/openvinotoolkit/openvino.genai/pull/5267)** (open): Reject an empty stop string in GenerationConfig::validate
 - **[mesa/mesa#4645](https://github.com/mesa/mesa/pull/4645)** (merged): Copy a cell's given position before making it read-only
-- **[openvinotoolkit/openvino.genai#5257](https://github.com/openvinotoolkit/openvino.genai/pull/5257)** (open): Size the stop string window by bytes, not standalone tokens
 - **[graphistry/pygraphistry#2652](https://github.com/graphistry/pygraphistry/pull/2652)** (merged): fix(gfql): keep each alias's edges when an edge id is bound in relationship WHERE (#2648)
 - **[mesa/mesa#4604](https://github.com/mesa/mesa/pull/4604)** (merged): Make Cell.position read-only on every space
 - **[mesa/mesa#4587](https://github.com/mesa/mesa/pull/4587)** (merged): Score the starting moves in the Prisoner's Dilemma example
@@ -119,7 +117,7 @@ Selected accepted work is highlighted above; this feed includes open work and re
 ### Recent updates
 
 <!-- recent:start -->
-- **[SELLABLE](https://github.com/HarshDubey23/SELLABLE)** · [Add `sellable-mcp demo`: an offline, checked run of one approve and one reject](https://github.com/HarshDubey23/SELLABLE/pull/26) · 15 Dec 2026
+- **[SELLABLE](https://github.com/HarshDubey23/SELLABLE)** · [Attach signed provenance to releases and hash-pin release tools](https://github.com/HarshDubey23/SELLABLE/pull/177) · 17 Dec 2026
 - **[TripMate-AI](https://github.com/HarshDubey23/TripMate-AI)** · [Redesign TripMate with an illustrated responsive planner and recovera…](https://github.com/HarshDubey23/TripMate-AI/pull/1) · 13 Dec 2026
 - **[abhed](https://github.com/HarshDubey23/abhed)** · [Align the gateway summary with the measured evaluation](https://github.com/HarshDubey23/abhed/pull/10) · 4 Dec 2026
 - **[nlp_labs](https://github.com/HarshDubey23/nlp_labs)** · [Make the first NLP lab runnable with sample reviews](https://github.com/HarshDubey23/nlp_labs/pull/1) · 4 Dec 2026
