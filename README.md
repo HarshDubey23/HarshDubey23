@@ -1,3 +1,12 @@
+<p>
+<a href="https://github.com/openai/openai-agents-python/issues/6624"><img src="https://github.com/openai.png?size=96" width="36" height="36" alt="OpenAI" title="OpenAI"></a>&nbsp;
+<a href="https://github.com/mesa/mesa/pulls?q=author%3AHarshDubey23+is%3Amerged"><img src="https://github.com/mesa.png?size=96" width="36" height="36" alt="Mesa" title="Mesa"></a>&nbsp;
+<a href="https://github.com/graphistry/pygraphistry/pulls?q=author%3AHarshDubey23+is%3Amerged"><img src="https://github.com/graphistry.png?size=96" width="36" height="36" alt="Graphistry" title="Graphistry"></a>&nbsp;
+<a href="https://github.com/openvinotoolkit/openvino_tokenizers/pull/884"><img src="https://github.com/openvinotoolkit.png?size=96" width="36" height="36" alt="OpenVINO" title="OpenVINO"></a>&nbsp;
+<a href="https://github.com/wagtail/wagtail/pull/14899"><img src="https://github.com/wagtail.png?size=96" width="36" height="36" alt="Wagtail" title="Wagtail"></a>
+<br><sub>My code and debugging have landed in these projects.</sub>
+</p>
+
 <pre>
 <b>HARSH(1)</b>                   General Commands Manual                    <b>HARSH(1)</b>
 
@@ -14,11 +23,13 @@
      AWS Certified Cloud Practitioner.
 
 <b>UPSTREAM</b>
-     <a href="https://github.com/mesa/mesa/pulls?q=author%3AHarshDubey23+is%3Amerged">mesa</a>            6 merged   reactive signals, cell spaces, SolaraViz
+     <a href="https://github.com/openai/openai-agents-python/issues/6624">openai-agents</a>   ✓ credited   root cause of a stream-cancel leak
+                     <i>"Thanks to @HarshDubey23"</i>  - OpenAI maintainer, <a href="https://github.com/openai/openai-agents-python/issues/6624">#6624</a>
+     <a href="https://github.com/mesa/mesa/pulls?q=author%3AHarshDubey23+is%3Amerged">mesa</a>            ✓ 6 merged   reactive signals, cell spaces, SolaraViz
                      <i>"the implementation is clean"</i>  - Mesa maintainer, <a href="https://github.com/mesa/mesa/pull/4770">#4770</a>
-     <a href="https://github.com/graphistry/pygraphistry/pulls?q=author%3AHarshDubey23+is%3Amerged">pygraphistry</a>    6 merged   GFQL query correctness, CPU and GPU
-     <a href="https://github.com/openvinotoolkit/openvino_tokenizers/pull/884">openvino</a>        1 merged   detokenizer cleanup; 2 more in review
-     <a href="https://github.com/wagtail/wagtail/pull/14899">wagtail</a>         credited   docs fix, Wagtail 8.2 release notes
+     <a href="https://github.com/graphistry/pygraphistry/pulls?q=author%3AHarshDubey23+is%3Amerged">pygraphistry</a>    ✓ 6 merged   GFQL query correctness, CPU and GPU
+     <a href="https://github.com/openvinotoolkit/openvino_tokenizers/pull/884">openvino</a>        ✓ 1 merged   detokenizer cleanup; 2 more in review
+     <a href="https://github.com/wagtail/wagtail/pull/14899">wagtail</a>         ✓ credited   docs fix, Wagtail 8.2 release notes
 
 <b>PROJECTS</b>
      <a href="https://github.com/HarshDubey23/SELLABLE">sellable</a>      agent payments inside signed budgets         <a href="https://pypi.org/project/sellable-mcp/">PyPI</a>
@@ -61,6 +72,10 @@
 
 <b>harsh 2026.12</b>                    17 December 2026                     <b>HARSH(1)</b>
 </pre>
+
+<p>
+<img src="https://skillicons.dev/icons?i=python,ts,pytorch,fastapi,nextjs,postgres,docker,azure,githubactions&perline=9" height="36" alt="Python, TypeScript, PyTorch, FastAPI, Next.js, PostgreSQL, Docker, Azure, GitHub Actions">
+</p>
 
 <details>
 <summary><b>Activity</b> &middot; updates itself</summary>
