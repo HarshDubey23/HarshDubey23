@@ -109,6 +109,13 @@ I study where failed reasoning becomes difficult to recover, how a retry policy 
 #### Upstream pull requests
 
 <!-- oss:start -->
+- **[mesa/mesa#4818](https://github.com/mesa/mesa/pull/4818)** (merged): Dispatch batched signals when the batch body raises
+- **[graphistry/pygraphistry#2742](https://github.com/graphistry/pygraphistry/pull/2742)** (open): fix(gfql): edge-property CALL on Polars LazyFrame edges (#2694 item 2)
+- **[mesa/mesa#4817](https://github.com/mesa/mesa/pull/4817)** (merged): Document that each scenario in run_scenarios needs its own run id
+- **[mesa/mesa#4808](https://github.com/mesa/mesa/pull/4808)** (merged): Let copy.copy() of an ObservableList return a plain list
+- **[up-for-grabs/up-for-grabs.net#6708](https://github.com/up-for-grabs/up-for-grabs.net/pull/6708)** (open): Add SELLABLE
+- **[mesa/mesa#4770](https://github.com/mesa/mesa/pull/4770)** (merged): Let class-level subscriptions reach instances of subclasses
+- **[mesa/mesa#4771](https://github.com/mesa/mesa/pull/4771)** (merged): Mark computed properties dirty right away inside batch()
 - **[mesa/mesa#4756](https://github.com/mesa/mesa/pull/4756)** (merged): Show an error when Reset can't create the model in SolaraViz
 - **[openvinotoolkit/openvino.genai#5257](https://github.com/openvinotoolkit/openvino.genai/pull/5257)** (open): Size the stop string window by bytes, not standalone tokens
 - **[openvinotoolkit/openvino.genai#5267](https://github.com/openvinotoolkit/openvino.genai/pull/5267)** (open): Reject an empty stop string in GenerationConfig::validate
@@ -131,7 +138,7 @@ I study where failed reasoning becomes difficult to recover, how a retry policy 
 #### Recently shipped
 
 <!-- recent:start -->
-- **[SELLABLE](https://github.com/HarshDubey23/SELLABLE)** · [Attach signed provenance to releases and hash-pin release tools](https://github.com/HarshDubey23/SELLABLE/pull/177) · 17 Dec 2026
+- **[SELLABLE](https://github.com/HarshDubey23/SELLABLE)** · [Add langchain-sellable toolkit package](https://github.com/HarshDubey23/SELLABLE/pull/197) · 18 Dec 2026
 - **[TripMate-AI](https://github.com/HarshDubey23/TripMate-AI)** · [Redesign TripMate with an illustrated responsive planner and recovera…](https://github.com/HarshDubey23/TripMate-AI/pull/1) · 13 Dec 2026
 - **[abhed](https://github.com/HarshDubey23/abhed)** · [Align the gateway summary with the measured evaluation](https://github.com/HarshDubey23/abhed/pull/10) · 4 Dec 2026
 - **[nlp_labs](https://github.com/HarshDubey23/nlp_labs)** · [Make the first NLP lab runnable with sample reviews](https://github.com/HarshDubey23/nlp_labs/pull/1) · 4 Dec 2026
