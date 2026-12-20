@@ -109,7 +109,15 @@ I study where failed reasoning becomes difficult to recover, how a retry policy 
 #### Upstream pull requests
 
 <!-- oss:start -->
+- **[graphistry/pygraphistry#2767](https://github.com/graphistry/pygraphistry/pull/2767)** (open): fix(networkx): reject missing endpoint IDs before edge write-back scoring (#2694)
+- **[mesa/mesa#4904](https://github.com/mesa/mesa/pull/4904)** (open): Free meta-agent group classes once no model uses them
 - **[mesa/mesa#4881](https://github.com/mesa/mesa/pull/4881)** (open): Pass arguments to scheduled events through schedule_event and schedule_recurring
+- **[metabrainz/picard#3718](https://github.com/metabrainz/picard/pull/3718)** (open): PICARD-2309: Ignore the left-to-right mark when sorting items
+- **[mesa/mesa#4907](https://github.com/mesa/mesa/pull/4907)** (open): Let ContinuousStates with a callable rate be pickled
+- **[graphistry/pygraphistry#2761](https://github.com/graphistry/pygraphistry/pull/2761)** (open): fix(gfql): explicit engine='pandas' accepts Polars input for same-path WHERE (#2758)
+- **[metabrainz/picard#3717](https://github.com/metabrainz/picard/pull/3717)** (open): PICARD-1863: Leave the cluster artist empty if no file has an artist
+- **[metabrainz/picard#3720](https://github.com/metabrainz/picard/pull/3720)** (open): PICARD-2810: Retry loading other versions after a failed request
+- **[metabrainz/picard#3716](https://github.com/metabrainz/picard/pull/3716)** (open): PICARD-1977: Don't duplicate MP4 tags also set in a freeform atom
 - **[graphistry/pygraphistry#2742](https://github.com/graphistry/pygraphistry/pull/2742)** (merged): fix(gfql): edge-property CALL on Polars LazyFrame edges (#2694 item 2)
 - **[mesa/mesa#4818](https://github.com/mesa/mesa/pull/4818)** (merged): Dispatch batched signals when the batch body raises
 - **[mesa/mesa#4817](https://github.com/mesa/mesa/pull/4817)** (merged): Document that each scenario in run_scenarios needs its own run id
@@ -132,14 +140,12 @@ I study where failed reasoning becomes difficult to recover, how a retry policy 
 - **[graphistry/pygraphistry#2635](https://github.com/graphistry/pygraphistry/pull/2635)** (merged): fix(gfql): compare temporal columns with date() literals on Polars (#2631)
 - **[graphistry/pygraphistry#2619](https://github.com/graphistry/pygraphistry/pull/2619)** (merged): fix(gfql): keep parallel edges apart in relationship WHERE pruning (#2615)
 - **[graphistry/pygraphistry#2634](https://github.com/graphistry/pygraphistry/pull/2634)** (merged): docs(gfql): full-length underline for the Cypher guide heading (#2504)
-- **[graphistry/pygraphistry#2618](https://github.com/graphistry/pygraphistry/pull/2618)** (merged): fix(gfql): reject fixed-length named path alias references at validation (#2616)
-- **[BerriAI/litellm#48368](https://github.com/BerriAI/litellm/pull/48368)** (open): fix(hosted_vllm): forward provider-specific params in Responses API (closes #48362)
 <!-- oss:end -->
 
 #### Recently shipped
 
 <!-- recent:start -->
-- **[SELLABLE](https://github.com/HarshDubey23/SELLABLE)** · [Show how Cart Lab catches a same-price product substitution](https://github.com/HarshDubey23/SELLABLE/pull/223) · 18 Dec 2026
+- **[SELLABLE](https://github.com/HarshDubey23/SELLABLE)** · [Add a roadmap that groups open work by what it does for users](https://github.com/HarshDubey23/SELLABLE/pull/232) · 19 Dec 2026
 - **[TripMate-AI](https://github.com/HarshDubey23/TripMate-AI)** · [Redesign TripMate with an illustrated responsive planner and recovera…](https://github.com/HarshDubey23/TripMate-AI/pull/1) · 13 Dec 2026
 - **[abhed](https://github.com/HarshDubey23/abhed)** · [Align the gateway summary with the measured evaluation](https://github.com/HarshDubey23/abhed/pull/10) · 4 Dec 2026
 - **[nlp_labs](https://github.com/HarshDubey23/nlp_labs)** · [Make the first NLP lab runnable with sample reviews](https://github.com/HarshDubey23/nlp_labs/pull/1) · 4 Dec 2026
