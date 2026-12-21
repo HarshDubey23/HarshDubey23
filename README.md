@@ -109,12 +109,12 @@ I study where failed reasoning becomes difficult to recover, how a retry policy 
 #### Upstream pull requests
 
 <!-- oss:start -->
-- **[graphistry/pygraphistry#2767](https://github.com/graphistry/pygraphistry/pull/2767)** (open): fix(networkx): reject missing endpoint IDs before edge write-back scoring (#2694)
+- **[mesa/mesa#4881](https://github.com/mesa/mesa/pull/4881)** (merged): Pass arguments to scheduled events through schedule_event and schedule_recurring
 - **[mesa/mesa#4904](https://github.com/mesa/mesa/pull/4904)** (open): Free meta-agent group classes once no model uses them
-- **[mesa/mesa#4881](https://github.com/mesa/mesa/pull/4881)** (open): Pass arguments to scheduled events through schedule_event and schedule_recurring
+- **[graphistry/pygraphistry#2767](https://github.com/graphistry/pygraphistry/pull/2767)** (open): fix(networkx): reject missing endpoint IDs before edge write-back scoring (#2694)
+- **[graphistry/pygraphistry#2761](https://github.com/graphistry/pygraphistry/pull/2761)** (open): fix(gfql): explicit engine='pandas' accepts Polars input for same-path WHERE (#2758)
 - **[metabrainz/picard#3718](https://github.com/metabrainz/picard/pull/3718)** (open): PICARD-2309: Ignore the left-to-right mark when sorting items
 - **[mesa/mesa#4907](https://github.com/mesa/mesa/pull/4907)** (open): Let ContinuousStates with a callable rate be pickled
-- **[graphistry/pygraphistry#2761](https://github.com/graphistry/pygraphistry/pull/2761)** (open): fix(gfql): explicit engine='pandas' accepts Polars input for same-path WHERE (#2758)
 - **[metabrainz/picard#3717](https://github.com/metabrainz/picard/pull/3717)** (open): PICARD-1863: Leave the cluster artist empty if no file has an artist
 - **[metabrainz/picard#3720](https://github.com/metabrainz/picard/pull/3720)** (open): PICARD-2810: Retry loading other versions after a failed request
 - **[metabrainz/picard#3716](https://github.com/metabrainz/picard/pull/3716)** (open): PICARD-1977: Don't duplicate MP4 tags also set in a freeform atom
