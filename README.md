@@ -38,6 +38,12 @@ I traced a socket leak to a second `cancel()` interrupting cleanup and tested a 
 
 <table>
 <tr>
+<td colspan="2" align="center">
+<a href="https://harshdubey23.github.io/keyfall/"><img src="./assets/cards/keyfall.gif" width="100%" alt="Keyfall · Pulling the Google hook out of a wall of keys and watching 39 of 50 fall"></a><br>
+<a href="https://github.com/HarshDubey23/keyfall">Keyfall</a> &nbsp;·&nbsp; <a href="https://harshdubey23.github.io/keyfall/">Demo</a>
+</td>
+</tr>
+<tr>
 <td width="50%" align="center">
 <a href="https://sellable-mcp.vercel.app/#studio"><img src="./assets/cards/sellable.gif" width="100%" alt="SELLABLE · Testing a shopping agent’s spending limits"></a><br>
 <a href="https://github.com/HarshDubey23/SELLABLE">SELLABLE</a> &nbsp;·&nbsp; <a href="https://sellable-mcp.vercel.app/#studio">Demo</a>
