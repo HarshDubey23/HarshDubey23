@@ -30,12 +30,12 @@ def splice(text, name, lines):
 # Count only the organizations displayed below. Search the entire org so
 # contributions to both mesa and mesa-examples are included.
 ORGS = (
-    ("mesa", "Mesa", 8754505),
-    ("graphistry", "Graphistry", 6157633),
-    ("openvinotoolkit", "OpenVINO", 55443902),
-    ("metabrainz", "MetaBrainz", 293421),
-    ("up-for-grabs", "Up For Grabs", 15620132),
-    ("Chain-Love", "Chain Love", 224585032),
+    ("mesa", "Mesa"),
+    ("graphistry", "Graphistry"),
+    ("openvinotoolkit", "OpenVINO"),
+    ("metabrainz", "MetaBrainz"),
+    ("up-for-grabs", "Up For Grabs"),
+    ("Chain-Love", "Chain Love"),
 )
 
 
@@ -51,26 +51,25 @@ def merge_count(org):
 
 
 def summary(counts):
-    return [f"I’ve had **{sum(counts)} PRs merged** across the six projects below, mostly in Mesa and Graphistry."]
+    return [f"I’ve had **{sum(counts)} PRs merged** across these six projects. Most of my work is in [Mesa](https://github.com/mesa/mesa) and [Graphistry](https://github.com/graphistry/pygraphistry)."]
 
 
 def logo_rows(counts, assets):
-    icons, numbers = [], []
-    for (org, name, avatar), count in zip(ORGS, counts, strict=True):
+    links = []
+    for (org, name), count in zip(ORGS, counts, strict=True):
         url = "https://github.com/search?type=pullrequests&amp;q=" + urllib.parse.quote(query(org))
         title = f"{name} · {count} merged PR" + ("s" if count != 1 else "")
-        link = f'<a href="{url}" title="{title}">'
-        icons.append(link + f'<img src="https://avatars.githubusercontent.com/u/{avatar}?s=96" width="32" height="32" alt="{name}"></a>')
         path = f"merged-{org.lower()}.svg"
-        numbers.append(link + f'<img src="./assets/{path}" width="32" height="20" alt="{count}"></a>')
-        svg = (
-            '<svg xmlns="http://www.w3.org/2000/svg" width="32" height="20" viewBox="0 0 32 20">\n'
-            '  <style>text{fill:#59636e}@media(prefers-color-scheme:dark){text{fill:#a7b2bf}}</style>\n'
-            f'  <text x="16" y="15" text-anchor="middle" font-family="Arial,sans-serif" font-size="14">{count}</text>\n'
-            '</svg>\n'
-        )
-        (assets / path).write_text(svg, encoding="utf-8", newline="\n")
-    return ["<p>", "&emsp;".join(icons) + "<br>", "&emsp;".join(numbers), "</p>"]
+        links.append(f'<a href="{url}" title="{title}"><img src="./assets/{path}" width="84" alt="{title}"></a>')
+        file = assets / path
+        svg = file.read_text(encoding="utf-8")
+        updated, matches = re.subn(r'(<text id="count"[^>]*>)[0-9]+(</text>)',
+                                   lambda m: f"{m[1]}{count}{m[2]}", svg)
+        if matches != 1:
+            raise ValueError(f"Expected one count in {path}")
+        if updated != svg:
+            file.write_text(updated, encoding="utf-8", newline="\n")
+    return ['<p>', "".join(links), '</p>']
 
 
 def refresh_counts(text, counts, assets):
@@ -97,5 +96,5 @@ if __name__ == "__main__":
         selftest()
         sys.exit()
     text = README.read_text(encoding="utf-8")
-    text = refresh_counts(text, [merge_count(org) for org, _, _ in ORGS], README.parent / "assets")
+    text = refresh_counts(text, [merge_count(org) for org, _ in ORGS], README.parent / "assets")
     README.write_text(text, encoding="utf-8", newline="\n")
