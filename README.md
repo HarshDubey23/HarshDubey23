@@ -1,16 +1,16 @@
-<img align="left" width="148" src="./assets/upstream-fox.png" alt="A fox in a teal scarf above a Merged upstream sign">
+# Harsh Dubey
 
-**Hey, I’m Harsh.** I study AI & ML at KIET, class of 2028.
+**AI and ML engineer. I build safety checks for AI agents and study where language models go wrong.**
 
-If you give a shopping agent ₹500 for groceries, what stops it from spending ₹700? I built [SELLABLE](https://github.com/HarshDubey23/SELLABLE) to check the cart before the agent can pay.
+Third-year B.Tech in AI and ML at KIET, class of 2028. Based in Delhi NCR, India, and open to paid remote work.
+
+[Portfolio](https://iamharshdubey.onrender.com/) · [Résumé](https://iamharshdubey.onrender.com/resume.pdf) · [LinkedIn](https://www.linkedin.com/in/harsh-dubey-224b08328/) · [Hugging Face](https://huggingface.co/Harsharhs) · [Email](mailto:harshimp123455@gmail.com)
+
+## Open source
 
 <!-- merges:start -->
-I’ve had **35 PRs merged** across these six projects. Most of my work is in [Mesa](https://github.com/mesa/mesa) and [Graphistry](https://github.com/graphistry/pygraphistry).
+**36 pull requests merged** into 7 projects I don’t own. Most are in [Mesa](https://github.com/mesa/mesa) and [PyGraphistry](https://github.com/graphistry/pygraphistry).
 <!-- merges:end -->
-
-[Portfolio](https://iamharshdubey.onrender.com/) &nbsp; [Research](#when-can-a-model-still-recover) &nbsp; [LinkedIn](https://www.linkedin.com/in/harsh-dubey-224b08328/) &nbsp; [Résumé](./assets/Harsh_Dubey_Resume.pdf) &nbsp; [Email](mailto:harshimp123455@gmail.com)
-
-<br clear="left">
 
 <!-- logos:start -->
 <p>
@@ -18,59 +18,60 @@ I’ve had **35 PRs merged** across these six projects. Most of my work is in [M
 </p>
 <!-- logos:end -->
 
-<img align="left" src="./assets/agents-sdk.svg" width="44" alt="OpenAI">
+- [Mesa #4771](https://github.com/mesa/mesa/pull/4771): reading a value halfway through a batch could leave it stuck there. Now the cache clears as soon as an input changes.
+- [PyGraphistry #2619](https://github.com/graphistry/pygraphistry/pull/2619): two edges connected the same nodes. Only one passed the filter, but both showed up. Now each edge has to pass.
+- [OpenVINO Tokenizers #884](https://github.com/openvinotoolkit/openvino_tokenizers/pull/884): decoding could quietly remove a space before a backslash in code or LaTeX. I narrowed the punctuation rule.
+- OpenAI Agents SDK: I traced a socket leak to a second `cancel()` interrupting cleanup and tested a fix locally. [My diagnosis](https://github.com/openai/openai-agents-python/issues/6624#issuecomment-7590015382), [the maintainer’s reply](https://github.com/openai/openai-agents-python/issues/6624#issuecomment-7603142005).
 
-**OpenAI Agents SDK** · [My diagnosis](https://github.com/openai/openai-agents-python/issues/6624#issuecomment-7590015382) · [Maintainer’s reply](https://github.com/openai/openai-agents-python/issues/6624#issuecomment-7603142005)  
-I traced a socket leak to a second `cancel()` interrupting cleanup and tested a fix locally.
-
-<br clear="left">
-
-<details>
-<summary>Three bugs I fixed upstream</summary>
-
-- [Mesa #4771](https://github.com/mesa/mesa/pull/4771) · Reading a value halfway through a batch could leave it stuck there. Now the cache clears as soon as an input changes.
-- [Graphistry #2619](https://github.com/graphistry/pygraphistry/pull/2619) · Two edges connected the same nodes. Only one passed the filter, but both showed up. Now each edge has to pass.
-- [OpenVINO #884](https://github.com/openvinotoolkit/openvino_tokenizers/pull/884) · Decoding could quietly remove a space before a backslash in code or LaTeX. I narrowed the punctuation rule.
-
-</details>
-
-### A few things I’ve built
+## Projects
 
 <table>
 <tr>
-<td colspan="2" align="center">
-<a href="https://harshdubey23.github.io/keyfall/"><img src="./assets/cards/keyfall.gif" width="100%" alt="Keyfall · Pulling the Google hook out of a wall of keys and watching 39 of 50 fall"></a><br>
-<a href="https://github.com/HarshDubey23/keyfall">Keyfall</a> &nbsp;·&nbsp; <a href="https://harshdubey23.github.io/keyfall/">Demo</a>
+<td width="50%">
+<a href="https://iamharshdubey.onrender.com/work/sellable/"><img src="./assets/projects/sellable.jpg" width="100%" alt="SELLABLE: Spending rules an AI agent can’t talk its way past"></a><br>
+<b>SELLABLE</b>: Spending rules an AI agent can’t talk its way past.<br>
+<a href="https://iamharshdubey.onrender.com/work/sellable/">Story</a> · <a href="https://github.com/HarshDubey23/SELLABLE">Code</a> · <a href="https://sellable-mcp.vercel.app/#studio">Demo</a>
+</td>
+<td width="50%">
+<a href="https://iamharshdubey.onrender.com/work/abhed/"><img src="./assets/projects/abhed.jpg" width="100%" alt="Abhed: Every action an agent takes passes one gate"></a><br>
+<b>Abhed</b>: Every action an agent takes passes one gate.<br>
+<a href="https://iamharshdubey.onrender.com/work/abhed/">Story</a> · <a href="https://github.com/HarshDubey23/abhed">Code</a> · <a href="https://github.com/HarshDubey23/abhed/blob/main/docs/video/abhed-demo.mp4">Video</a>
 </td>
 </tr>
 <tr>
-<td width="50%" align="center">
-<a href="https://sellable-mcp.vercel.app/#studio"><img src="./assets/cards/sellable.gif" width="100%" alt="SELLABLE · Testing a shopping agent’s spending limits"></a><br>
-<a href="https://github.com/HarshDubey23/SELLABLE">SELLABLE</a> &nbsp;·&nbsp; <a href="https://sellable-mcp.vercel.app/#studio">Demo</a>
+<td width="50%">
+<a href="https://iamharshdubey.onrender.com/work/strataiq/"><img src="./assets/projects/strataiq.jpg" width="100%" alt="StrataIQ: Test a shop’s location before signing the lease"></a><br>
+<b>StrataIQ</b>: Test a shop’s location before signing the lease.<br>
+<a href="https://iamharshdubey.onrender.com/work/strataiq/">Story</a> · <a href="https://github.com/HarshDubey23/StrataIQ">Code</a> · <a href="https://strataiq-app.centralindia.cloudapp.azure.com/">Demo</a>
 </td>
-<td width="50%" align="center">
-<a href="https://abhed.onrender.com/"><img src="./assets/cards/abhed.gif" width="100%" alt="Abhed · Cancelling a simulated refund"></a><br>
-<a href="https://github.com/HarshDubey23/abhed">Abhed</a> &nbsp;·&nbsp; <a href="https://abhed.onrender.com/">Demo</a>
+<td width="50%">
+<a href="https://iamharshdubey.onrender.com/work/repotale/"><img src="./assets/projects/repotale.jpg" width="100%" alt="RepoTale: Understand a codebase you didn’t write"></a><br>
+<b>RepoTale</b>: Understand a codebase you didn’t write.<br>
+<a href="https://iamharshdubey.onrender.com/work/repotale/">Story</a> · <a href="https://github.com/HarshDubey23/RepoTale">Code</a> · <a href="https://harshdubey23.github.io/RepoTale/#demo">Demo</a>
 </td>
 </tr>
 <tr>
-<td width="50%" align="center">
-<a href="https://strataiq-app.centralindia.cloudapp.azure.com/"><img src="./assets/cards/strataiq.gif" width="100%" alt="StrataIQ · Comparing locations for a gym"></a><br>
-<a href="https://github.com/HarshDubey23/StrataIQ">StrataIQ</a> &nbsp;·&nbsp; <a href="https://strataiq-app.centralindia.cloudapp.azure.com/">Demo</a>
+<td width="50%">
+<a href="https://iamharshdubey.onrender.com/work/keyfall/"><img src="./assets/projects/keyfall.jpg" width="100%" alt="Keyfall: What you lose when Google locks you out"></a><br>
+<b>Keyfall</b>: What you lose when Google locks you out.<br>
+<a href="https://iamharshdubey.onrender.com/work/keyfall/">Story</a> · <a href="https://github.com/HarshDubey23/keyfall">Code</a> · <a href="https://harshdubey23.github.io/keyfall/">Demo</a>
 </td>
-<td width="50%" align="center">
-<a href="https://harshdubey23.github.io/RepoTale/#demo"><img src="./assets/cards/repotale.gif" width="100%" alt="RepoTale · Mapping imports in a repository"></a><br>
-<a href="https://github.com/HarshDubey23/RepoTale">RepoTale</a> &nbsp;·&nbsp; <a href="https://harshdubey23.github.io/RepoTale/#demo">Demo</a>
+<td width="50%">
+<a href="https://iamharshdubey.onrender.com/work/proctoriq/"><img src="./assets/projects/proctoriq.jpg" width="100%" alt="ProctorIQ: Exam monitoring that keeps your video at home"></a><br>
+<b>ProctorIQ</b>: Exam monitoring that keeps your video at home.<br>
+<a href="https://iamharshdubey.onrender.com/work/proctoriq/">Story</a> · <a href="https://github.com/HarshDubey23/ProctorIQ">Code</a> · <a href="https://proctoriq-exam.onrender.com/">Demo</a>
 </td>
 </tr>
 </table>
 
 In [240 simulated attacks per setup](https://github.com/HarshDubey23/SELLABLE/blob/main/eval/llm_injection/RESULTS.md), agents broke the payment rules 32 times with direct payment access and 0 times with SELLABLE.
 
-### When can a model still recover?
+All ten projects have a page on [my site](https://iamharshdubey.onrender.com/). The full list of repositories is in [PORTFOLIO.md](./PORTFOLIO.md).
 
-<a href="https://github.com/HarshDubey23/early-failure-detection-cot"><img src="./assets/branching-paths.jpg" width="100%" alt="A fox with a lantern looks down several branching paths through a moonlit valley"></a>
+## Research
 
-A model can make a mistake and still get the answer right. I’m studying how far back you need to rewind before it has a good chance of getting back on track.
+<a href="https://iamharshdubey.onrender.com/work/research/"><img src="./assets/projects/research.jpg" width="100%" alt="Chokepoints: the first mistake is often not where an AI fails"></a>
 
-[Read the paper](https://github.com/HarshDubey23/early-failure-detection-cot/blob/main/paper/main.pdf) &nbsp; [ChokeBench](https://huggingface.co/datasets/Harsharhs/ChokeBench) &nbsp; [Experiments](https://github.com/HarshDubey23/early-failure-detection-cot/tree/main/research/prefix-recoverability) &nbsp; [More projects →](./PORTFOLIO.md)
+A model can make a mistake and still get the answer right. I study how far back you need to rewind before it has a good chance of getting back on track, using 469 wrong solutions by four language models.
+
+[Paper](https://github.com/HarshDubey23/early-failure-detection-cot/blob/main/paper/main.pdf) · [ChokeBench dataset](https://huggingface.co/datasets/Harsharhs/ChokeBench) · [Try it in your browser](https://huggingface.co/spaces/Harsharhs/choke) · [Experiments](https://github.com/HarshDubey23/early-failure-detection-cot/tree/main/research/prefix-recoverability)

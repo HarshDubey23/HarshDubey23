@@ -37,6 +37,8 @@ ORGS = (
     ("up-for-grabs", "Up For Grabs"),
     ("Chain-Love", "Chain Love"),
 )
+# Counted in the total but shown without a logo.
+MORE = (("aces", "CBRAIN"),)
 
 
 def query(org):
@@ -51,7 +53,7 @@ def merge_count(org):
 
 
 def summary(counts):
-    return [f"I’ve had **{sum(counts)} PRs merged** across these six projects. Most of my work is in [Mesa](https://github.com/mesa/mesa) and [Graphistry](https://github.com/graphistry/pygraphistry)."]
+    return [f"**{sum(counts)} pull requests merged** into {len(counts)} projects I don’t own. Most are in [Mesa](https://github.com/mesa/mesa) and [PyGraphistry](https://github.com/graphistry/pygraphistry)."]
 
 
 def logo_rows(counts, assets):
@@ -74,7 +76,7 @@ def logo_rows(counts, assets):
 
 def refresh_counts(text, counts, assets):
     text = splice(text, "merges", summary(counts))
-    return splice(text, "logos", logo_rows(counts, assets))
+    return splice(text, "logos", logo_rows(counts[:len(ORGS)], assets))
 
 
 def selftest():
@@ -86,7 +88,7 @@ def selftest():
         raise AssertionError("missing marker must fail")
     except SystemExit:
         pass
-    assert "23 PRs merged" in summary([12, 7, 1, 1, 1, 1])[0]
+    assert "24 pull requests merged** into 7 projects" in summary([12, 7, 1, 1, 1, 1, 1])[0]
     assert query("mesa").endswith(" org:mesa")
     print("selftest ok")
 
@@ -96,5 +98,5 @@ if __name__ == "__main__":
         selftest()
         sys.exit()
     text = README.read_text(encoding="utf-8")
-    text = refresh_counts(text, [merge_count(org) for org, _ in ORGS], README.parent / "assets")
+    text = refresh_counts(text, [merge_count(org) for org, _ in ORGS + MORE], README.parent / "assets")
     README.write_text(text, encoding="utf-8", newline="\n")
