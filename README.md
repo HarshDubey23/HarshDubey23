@@ -10,16 +10,21 @@ Third-year B.Tech in AI and ML at KIET, class of 2028. Based in Delhi NCR, India
 
 The keyboard above works: every key is a link.
 
-## Projects
+## What happens when an AI agent gets it wrong?
 
-- [**SELLABLE**](https://iamharshdubey.onrender.com/work/sellable/): spending rules an AI agent can’t talk its way past. [Code](https://github.com/HarshDubey23/SELLABLE) · [Demo](https://sellable-mcp.vercel.app/#studio)
-- [**Abhed**](https://iamharshdubey.onrender.com/work/abhed/): every action an agent takes passes one gate. [Code](https://github.com/HarshDubey23/abhed) · [Video](https://github.com/HarshDubey23/abhed/blob/main/docs/video/abhed-demo.mp4)
+Three projects, three ways to answer it.
+
+- **Stop it.** [**SELLABLE**](https://iamharshdubey.onrender.com/work/sellable/) lets an agent shop without setting the price, the payee or the budget. With three AI models, 0 of 240 attacks moved money it shouldn’t have. With a plain payment tool, 32 did. More than 30 other people have [merged changes into it](https://github.com/HarshDubey23/SELLABLE/graphs/contributors). [Code](https://github.com/HarshDubey23/SELLABLE) · [Demo](https://sellable-mcp.vercel.app/#studio) · [Test results](https://github.com/HarshDubey23/SELLABLE/blob/main/eval/llm_injection/RESULTS.md) · [What failed at first](https://github.com/HarshDubey23/SELLABLE/blob/main/docs/security-evaluation.md)
+- **Hold it to account.** [**Abhed**](https://iamharshdubey.onrender.com/work/abhed/) checks every action, sends the risky ones to a person and keeps a record that shows tampering. It began as a hackathon team project. [Code](https://github.com/HarshDubey23/abhed) · [Video](https://github.com/HarshDubey23/abhed/blob/main/docs/video/abhed-demo.mp4) · [How we broke it](https://github.com/HarshDubey23/abhed/blob/main/docs/ATTACK_REPORT.md)
+- **Find where it went wrong.** [**Chokepoints**](https://iamharshdubey.onrender.com/work/research/) shows that the first mistake is often not where a model fails. More under [Research](#research). [Code](https://github.com/HarshDubey23/early-failure-detection-cot) · [Demo](https://huggingface.co/spaces/Harsharhs/choke)
+
+## Also built
+
 - [**StrataIQ**](https://iamharshdubey.onrender.com/work/strataiq/): test a shop’s location before signing the lease. [Code](https://github.com/HarshDubey23/StrataIQ) · [Demo](https://strataiq-app.centralindia.cloudapp.azure.com/)
 - [**Keyfall**](https://iamharshdubey.onrender.com/work/keyfall/): what you lose when Google locks you out. [Code](https://github.com/HarshDubey23/keyfall) · [Demo](https://harshdubey23.github.io/keyfall/)
 - [**Shakeout**](https://iamharshdubey.onrender.com/work/shakeout/): see which companies sit inside your phone’s apps. [Code](https://github.com/HarshDubey23/shakeout) · [Demo](https://harshdubey23.github.io/shakeout/)
 - [**RepoTale**](https://iamharshdubey.onrender.com/work/repotale/): understand a codebase you didn’t write. [Code](https://github.com/HarshDubey23/RepoTale) · [Demo](https://harshdubey23.github.io/RepoTale/#demo)
 - [**ProctorIQ**](https://iamharshdubey.onrender.com/work/proctoriq/): exam monitoring that keeps your video at home. [Code](https://github.com/HarshDubey23/ProctorIQ) · [Demo](https://proctoriq-exam.onrender.com/)
-- [**Chokepoints**](https://iamharshdubey.onrender.com/work/research/): the first mistake is often not where an AI fails. [Code](https://github.com/HarshDubey23/early-failure-detection-cot) · [Demo](https://huggingface.co/spaces/Harsharhs/choke)
 
 ## Open source
 
