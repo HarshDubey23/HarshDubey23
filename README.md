@@ -1,3 +1,5 @@
+<p><a href="https://iamharshdubey.onrender.com/#top"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/keys/h1.png"><img src="./assets/keys/h1.webp" align="top" width="14.36%" alt="H: my site"></picture></a><a href="https://iamharshdubey.onrender.com/work/sellable/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/keys/a2.png"><img src="./assets/keys/a2.webp" align="top" width="14.36%" alt="A: agents, the SELLABLE story"></picture></a><a href="https://github.com/search?type=pullrequests&amp;q=is%3Apublic+is%3Apr+is%3Amerged+author%3AHarshDubey23+-user%3AHarshDubey23"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/keys/r3.png"><img src="./assets/keys/r3.webp" align="top" width="14.36%" alt="R: repos, my merged pull requests"></picture></a><a href="https://iamharshdubey.onrender.com/resume.pdf"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/keys/s4.png"><img src="./assets/keys/s4.webp" align="top" width="14.36%" alt="S: résumé"></picture></a><a href="https://iamharshdubey.onrender.com/work/abhed/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/keys/h5.png"><img src="./assets/keys/h5.webp" align="top" width="14.36%" alt="H: hackathons, the Abhed story"></picture></a><a href="https://iamharshdubey.onrender.com/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/keys/enter.png"><img src="./assets/keys/enter.webp" align="top" width="28.2%" alt="Enter: my whole site"></picture></a></p>
+
 # Harsh Dubey
 
 **AI and ML engineer. I build safety checks for AI agents and study where language models go wrong.**
@@ -5,6 +7,19 @@
 Third-year B.Tech in AI and ML at KIET, class of 2028. Based in Delhi NCR, India, and open to paid remote work.
 
 [Portfolio](https://iamharshdubey.onrender.com/) · [Résumé](https://iamharshdubey.onrender.com/resume.pdf) · [LinkedIn](https://www.linkedin.com/in/harsh-dubey-224b08328/) · [Hugging Face](https://huggingface.co/Harsharhs) · [Email](mailto:harshimp123455@gmail.com)
+
+The keyboard above works: every key is a link.
+
+## Projects
+
+- [**SELLABLE**](https://iamharshdubey.onrender.com/work/sellable/): spending rules an AI agent can’t talk its way past. [Code](https://github.com/HarshDubey23/SELLABLE) · [Demo](https://sellable-mcp.vercel.app/#studio)
+- [**Abhed**](https://iamharshdubey.onrender.com/work/abhed/): every action an agent takes passes one gate. [Code](https://github.com/HarshDubey23/abhed) · [Video](https://github.com/HarshDubey23/abhed/blob/main/docs/video/abhed-demo.mp4)
+- [**StrataIQ**](https://iamharshdubey.onrender.com/work/strataiq/): test a shop’s location before signing the lease. [Code](https://github.com/HarshDubey23/StrataIQ) · [Demo](https://strataiq-app.centralindia.cloudapp.azure.com/)
+- [**Keyfall**](https://iamharshdubey.onrender.com/work/keyfall/): what you lose when Google locks you out. [Code](https://github.com/HarshDubey23/keyfall) · [Demo](https://harshdubey23.github.io/keyfall/)
+- [**Shakeout**](https://iamharshdubey.onrender.com/work/shakeout/): see which companies sit inside your phone’s apps. [Code](https://github.com/HarshDubey23/shakeout) · [Demo](https://harshdubey23.github.io/shakeout/)
+- [**RepoTale**](https://iamharshdubey.onrender.com/work/repotale/): understand a codebase you didn’t write. [Code](https://github.com/HarshDubey23/RepoTale) · [Demo](https://harshdubey23.github.io/RepoTale/#demo)
+- [**ProctorIQ**](https://iamharshdubey.onrender.com/work/proctoriq/): exam monitoring that keeps your video at home. [Code](https://github.com/HarshDubey23/ProctorIQ) · [Demo](https://proctoriq-exam.onrender.com/)
+- [**Chokepoints**](https://iamharshdubey.onrender.com/work/research/): the first mistake is often not where an AI fails. [Code](https://github.com/HarshDubey23/early-failure-detection-cot) · [Demo](https://huggingface.co/spaces/Harsharhs/choke)
 
 ## Open source
 
@@ -18,59 +33,17 @@ Third-year B.Tech in AI and ML at KIET, class of 2028. Based in Delhi NCR, India
 </p>
 <!-- logos:end -->
 
+<details>
+<summary>Four bugs I worked on</summary>
+
 - [Mesa #4771](https://github.com/mesa/mesa/pull/4771): reading a value halfway through a batch could leave it stuck there. Now the cache clears as soon as an input changes.
 - [PyGraphistry #2619](https://github.com/graphistry/pygraphistry/pull/2619): two edges connected the same nodes. Only one passed the filter, but both showed up. Now each edge has to pass.
 - [OpenVINO Tokenizers #884](https://github.com/openvinotoolkit/openvino_tokenizers/pull/884): decoding could quietly remove a space before a backslash in code or LaTeX. I narrowed the punctuation rule.
 - OpenAI Agents SDK: I traced a socket leak to a second `cancel()` interrupting cleanup and tested a fix locally. [My diagnosis](https://github.com/openai/openai-agents-python/issues/6624#issuecomment-7590015382), [the maintainer’s reply](https://github.com/openai/openai-agents-python/issues/6624#issuecomment-7603142005).
 
-## Projects
-
-<table>
-<tr>
-<td width="50%">
-<a href="https://iamharshdubey.onrender.com/work/sellable/"><img src="./assets/projects/sellable.jpg" width="100%" alt="SELLABLE: Spending rules an AI agent can’t talk its way past"></a><br>
-<b>SELLABLE</b>: Spending rules an AI agent can’t talk its way past.<br>
-<a href="https://iamharshdubey.onrender.com/work/sellable/">Story</a> · <a href="https://github.com/HarshDubey23/SELLABLE">Code</a> · <a href="https://sellable-mcp.vercel.app/#studio">Demo</a>
-</td>
-<td width="50%">
-<a href="https://iamharshdubey.onrender.com/work/abhed/"><img src="./assets/projects/abhed.jpg" width="100%" alt="Abhed: Every action an agent takes passes one gate"></a><br>
-<b>Abhed</b>: Every action an agent takes passes one gate.<br>
-<a href="https://iamharshdubey.onrender.com/work/abhed/">Story</a> · <a href="https://github.com/HarshDubey23/abhed">Code</a> · <a href="https://github.com/HarshDubey23/abhed/blob/main/docs/video/abhed-demo.mp4">Video</a>
-</td>
-</tr>
-<tr>
-<td width="50%">
-<a href="https://iamharshdubey.onrender.com/work/strataiq/"><img src="./assets/projects/strataiq.jpg" width="100%" alt="StrataIQ: Test a shop’s location before signing the lease"></a><br>
-<b>StrataIQ</b>: Test a shop’s location before signing the lease.<br>
-<a href="https://iamharshdubey.onrender.com/work/strataiq/">Story</a> · <a href="https://github.com/HarshDubey23/StrataIQ">Code</a> · <a href="https://strataiq-app.centralindia.cloudapp.azure.com/">Demo</a>
-</td>
-<td width="50%">
-<a href="https://iamharshdubey.onrender.com/work/repotale/"><img src="./assets/projects/repotale.jpg" width="100%" alt="RepoTale: Understand a codebase you didn’t write"></a><br>
-<b>RepoTale</b>: Understand a codebase you didn’t write.<br>
-<a href="https://iamharshdubey.onrender.com/work/repotale/">Story</a> · <a href="https://github.com/HarshDubey23/RepoTale">Code</a> · <a href="https://harshdubey23.github.io/RepoTale/#demo">Demo</a>
-</td>
-</tr>
-<tr>
-<td width="50%">
-<a href="https://iamharshdubey.onrender.com/work/keyfall/"><img src="./assets/projects/keyfall.jpg" width="100%" alt="Keyfall: What you lose when Google locks you out"></a><br>
-<b>Keyfall</b>: What you lose when Google locks you out.<br>
-<a href="https://iamharshdubey.onrender.com/work/keyfall/">Story</a> · <a href="https://github.com/HarshDubey23/keyfall">Code</a> · <a href="https://harshdubey23.github.io/keyfall/">Demo</a>
-</td>
-<td width="50%">
-<a href="https://iamharshdubey.onrender.com/work/proctoriq/"><img src="./assets/projects/proctoriq.jpg" width="100%" alt="ProctorIQ: Exam monitoring that keeps your video at home"></a><br>
-<b>ProctorIQ</b>: Exam monitoring that keeps your video at home.<br>
-<a href="https://iamharshdubey.onrender.com/work/proctoriq/">Story</a> · <a href="https://github.com/HarshDubey23/ProctorIQ">Code</a> · <a href="https://proctoriq-exam.onrender.com/">Demo</a>
-</td>
-</tr>
-</table>
-
-In [240 simulated attacks per setup](https://github.com/HarshDubey23/SELLABLE/blob/main/eval/llm_injection/RESULTS.md), agents broke the payment rules 32 times with direct payment access and 0 times with SELLABLE.
-
-All ten projects have a page on [my site](https://iamharshdubey.onrender.com/). The full list of repositories is in [PORTFOLIO.md](./PORTFOLIO.md).
+</details>
 
 ## Research
-
-<a href="https://iamharshdubey.onrender.com/work/research/"><img src="./assets/projects/research.jpg" width="100%" alt="Chokepoints: the first mistake is often not where an AI fails"></a>
 
 A model can make a mistake and still get the answer right. I study how far back you need to rewind before it has a good chance of getting back on track, using 469 wrong solutions by four language models.
 
