@@ -18,7 +18,7 @@ from showcase import INK, LIME, MUT, STYLE, label, panel, svg
 ASSETS = Path(__file__).resolve().parent.parent / "assets"
 SEED, SCATTER, PITCH, DOT, STEP_SECONDS, TRACK = 23, 18, 4, 1.55, 0.09, -0.015
 NAME = "Harsh Dubey"
-ROLE = ("AI & ML Engineer", "Safety layers for AI agents", "LLM failure research")
+ROLE = ("AI & ML Engineer", "Frontend design", "AI agent safety", "LLM failure research")
 DOT_GAP = "  ·  "
 
 

@@ -1,6 +1,6 @@
 <picture>
   <source media="(max-width: 600px)" srcset="./assets/hero-narrow.svg">
-  <img src="./assets/hero.svg" width="100%" alt="Harsh Dubey. AI and ML Engineer: safety layers for AI agents, LLM failure research.">
+  <img src="./assets/hero.svg" width="100%" alt="Harsh Dubey. AI and ML Engineer: frontend design, AI agent safety, LLM failure research.">
 </picture>
 
 <p>
@@ -18,12 +18,12 @@ Agents can pay for things now.<br>
 Anyone can talk them into it.<br>
 **I build the part that says no.**
 
-I also study where LLM reasoning breaks, and fix bugs in the open-source tools I use. Open to remote work.
+I also design the sites I ship, study where LLM reasoning breaks, and fix bugs in the open-source tools I use. Open to remote work.
 
 <p>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py%2Cts%2Cpytorch%2Cfastapi%2Cnextjs%2Cdocker%2Clinux&amp;theme=dark">
-  <img src="https://skillicons.dev/icons?i=py%2Cts%2Cpytorch%2Cfastapi%2Cnextjs%2Cdocker%2Clinux&amp;theme=light" width="386" height="48" alt="Python, TypeScript, PyTorch, FastAPI, Next.js, Docker, Linux">
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py%2Cts%2Creact%2Cnextjs%2Ctailwind%2Cpytorch%2Cfastapi%2Cdocker%2Clinux&amp;theme=dark">
+  <img src="https://skillicons.dev/icons?i=py%2Cts%2Creact%2Cnextjs%2Ctailwind%2Cpytorch%2Cfastapi%2Cdocker%2Clinux&amp;theme=light" width="498" height="48" alt="Python, TypeScript, React, Next.js, Tailwind CSS, PyTorch, FastAPI, Docker, Linux">
 </picture>
 </p>
 
@@ -67,6 +67,13 @@ Draws a codebase’s architecture from its real imports, and every claim points 
 | [Shakeout](https://github.com/HarshDubey23/shakeout) | See which companies sit inside your phone’s apps. | [Demo](https://harshdubey23.github.io/shakeout/) |
 
 </details>
+
+## Frontend
+
+<a href="https://iamharshdubey.onrender.com/"><img src="./assets/showcase/frontend.svg" width="100%" alt="Frontend: the sites I design and build, shown one at a time in a browser frame: Shakeout, Download More SSD, Keyfall, RepoTale and SELLABLE."></a>
+
+I design and build the sites for my own projects, mostly with React and Tailwind or plain HTML and JavaScript.<br>
+[Shakeout](https://harshdubey23.github.io/shakeout/) · [Download More SSD](https://harshdubey23.github.io/download-more-ssd/) · [Keyfall](https://harshdubey23.github.io/keyfall/) · [RepoTale](https://harshdubey23.github.io/RepoTale/) · [SELLABLE](https://sellable-mcp.vercel.app/) · [My portfolio](https://iamharshdubey.onrender.com/)
 
 ## Open source
 
