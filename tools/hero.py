@@ -2,21 +2,23 @@
 
 Every agent follows one rule: walk to the nearest free spot of the name that it can see,
 otherwise wander. It sees one cell further each step. The SVG replays the recorded walks,
-then the dots give way to the same letters as solid type.
+then the dots give way to the same letters as solid type. The role line under it is static.
 Run: python tools/hero.py   (needs Mesa 4, Pillow and fontTools)
 """
 import random
 from pathlib import Path
 
 import mesa
-from kit import FONTS, SEMI
+from kit import FONTS, MED, SEMI, t
 from mesa.discrete_space import CellAgent, OrthogonalMooreGrid
 from PIL import Image, ImageDraw, ImageFont
 
 ASSETS = Path(__file__).resolve().parent.parent / "assets"
 SEED, SCATTER, PITCH, DOT, STEP_SECONDS, TRACK = 23, 18, 4, 1.55, 0.09, -0.015
-INK = {"dark": "#f0f6fc", "light": "#1f2328"}
+INK = {"dark": ("#f0f6fc", "#9198a1"), "light": ("#1f2328", "#59636e")}
 NAME = "Harsh Dubey"
+ROLE = ("AI & ML Engineer", "Safety layers for AI agents", "LLM failure research")
+DOT_GAP = "  ·  "
 
 
 def name_cells(size, x, baseline, cols, rows):
@@ -88,7 +90,7 @@ def walk(points):
     return "".join(f"l{dx * n * PITCH} {dy * n * PITCH}" for (dx, dy), n in legs)
 
 
-def draw(model, width, height, type_path, ink):
+def draw(model, width, height, type_path, ink, caption):
     dots = ""
     for a in model.agents:
         (hx, hy), (sx, sy) = a.home, a.trail[0]
@@ -105,23 +107,34 @@ def draw(model, width, height, type_path, ink):
     return (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {width} {height}" fill="{ink}" role="img">'
             f"<title>{NAME}</title><style>.still{{display:none}}"
             "@media (prefers-reduced-motion:reduce){.still{display:inline}.live{display:none}}</style>"
-            f'<path class="still" d="{type_path}"/><g class="live"><g>{fade(1, 0)}{dots}</g>'
+            f'{caption}<path class="still" d="{type_path}"/><g class="live"><g>{fade(1, 0)}{dots}</g>'
             f'<path opacity="0" d="{type_path}">{fade(0, 1)}</path></g></svg>\n')
 
 
 if __name__ == "__main__":
-    for suffix, width, height, size, baseline in (("", 845, 176, 136, 128), ("-narrow", 400, 96, 64, 66)):
+    # suffix, width, name size, name baseline, height of the name area, role size
+    for suffix, width, size, baseline, area, role in (("", 845, 112, 104, 136, 24), ("-narrow", 400, 64, 60, 80, 17)):
         left = -SEMI.gs["H"].lsb * size / SEMI.upm  # the H starts exactly on the margin
-        cols, rows = int(left + SEMI.width(NAME, size, TRACK)) // PITCH + 8, height // PITCH
+        assert left + SEMI.width(NAME, size, TRACK) <= width, "the name is wider than the picture"
+        cols, rows = int(left + SEMI.width(NAME, size, TRACK)) // PITCH + 8, area // PITCH
         name = name_cells(size, left, baseline, cols, rows)
         model = NameModel(cols, rows, name)
         while model.free:
             model.step()
             assert model.time < 400, "agents never finished the name"
         assert {a.home for a in model.agents} == name
+        lines = [ROLE[0]]  # whole phrases per line, never a phrase cut in two
+        for phrase in ROLE[1:]:
+            joined = lines[-1] + DOT_GAP + phrase
+            if MED.width(joined, role) <= width:
+                lines[-1] = joined
+            else:
+                lines.append(phrase)
+        height = area + round(role * 1.5 * len(lines)) + 6
         type_path = SEMI.path(NAME, size, left, baseline, TRACK)
-        for theme, ink in INK.items():
+        for theme, (ink, muted) in INK.items():
+            caption = "".join(t(MED, line, role, 0, area + role * (1.1 + 1.5 * i), muted)
+                              for i, line in enumerate(lines))
             file = ASSETS / f"hero-{theme}{suffix}.svg"
-            file.write_text(draw(model, width, height, type_path, ink), encoding="utf-8", newline="\n")
-        assert left + SEMI.width(NAME, size, TRACK) <= width, "the name is wider than the picture"
-        print(file.name, file.stat().st_size, "bytes,", len(name), "agents")
+            file.write_text(draw(model, width, height, type_path, ink, caption), encoding="utf-8", newline="\n")
+        print(file.name, file.stat().st_size, "bytes,", len(name), "agents,", len(lines), "role lines")
