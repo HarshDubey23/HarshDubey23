@@ -1,51 +1,103 @@
-<p><a href="https://iamharshdubey.onrender.com/#top"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/keys/h1.png"><img src="./assets/keys/h1.webp" align="top" width="14.36%" alt="H: my site"></picture></a><a href="https://iamharshdubey.onrender.com/work/sellable/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/keys/a2.png"><img src="./assets/keys/a2.webp" align="top" width="14.36%" alt="A: agents, the SELLABLE story"></picture></a><a href="https://github.com/search?type=pullrequests&amp;q=is%3Apublic+is%3Apr+is%3Amerged+author%3AHarshDubey23+-user%3AHarshDubey23"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/keys/r3.png"><img src="./assets/keys/r3.webp" align="top" width="14.36%" alt="R: repos, my merged pull requests"></picture></a><a href="https://iamharshdubey.onrender.com/resume.pdf"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/keys/s4.png"><img src="./assets/keys/s4.webp" align="top" width="14.36%" alt="S: résumé"></picture></a><a href="https://iamharshdubey.onrender.com/work/abhed/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/keys/h5.png"><img src="./assets/keys/h5.webp" align="top" width="14.36%" alt="H: hackathons, the Abhed story"></picture></a><a href="https://iamharshdubey.onrender.com/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/keys/enter.png"><img src="./assets/keys/enter.webp" align="top" width="28.2%" alt="Enter: my whole site"></picture></a></p>
+<p align="center">
+  <picture>
+    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/hero-dark-narrow.svg">
+    <source media="(max-width: 600px)" srcset="./assets/hero-light-narrow.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
+    <img src="./assets/hero-light.svg" width="100%" alt="Harsh Dubey, AI and ML Systems Engineer. Safety infrastructure for AI agents and LLM failure research. 55+ merged open-source pull requests across 10 projects. Open to remote.">
+  </picture>
+</p>
 
-# Harsh Dubey
+<p align="center">
+  <a href="https://www.youtube.com/watch?v=7NOSDKb0HlU">
+    <picture>
+      <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/player-dark-narrow.svg">
+      <source media="(max-width: 600px)" srcset="./assets/player-light-narrow.svg">
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/player-dark.svg">
+      <img src="./assets/player-light.svg" width="100%" alt="Now playing: Lofi Hip Hop Radio by Chillhop Music. Listen.">
+    </picture>
+  </a>
+</p>
 
-**AI and ML engineer. I build safety checks for AI agents and study where language models go wrong.**
+<p align="center">
+  <a href="https://iamharshdubey.onrender.com/">Portfolio</a> ·
+  <a href="https://iamharshdubey.onrender.com/resume.pdf">Résumé</a> ·
+  <a href="https://x.com/i_harshdubey">X</a> ·
+  <a href="https://www.linkedin.com/in/harsh-dubey-224b08328/">LinkedIn</a> ·
+  <a href="https://huggingface.co/Harsharhs">Hugging Face</a> ·
+  <a href="mailto:harshimp123455@gmail.com">Email</a>
+</p>
 
-Third-year B.Tech in AI and ML at KIET, class of 2028. Based in Delhi NCR, India, and open to paid remote work.
+## Shipped
 
-[Portfolio](https://iamharshdubey.onrender.com/) · [Résumé](https://iamharshdubey.onrender.com/resume.pdf) · [LinkedIn](https://www.linkedin.com/in/harsh-dubey-224b08328/) · [Hugging Face](https://huggingface.co/Harsharhs) · [Email](mailto:harshimp123455@gmail.com)
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/HarshDubey23/SELLABLE"><img src="./assets/shots/sellable.jpg" width="100%" alt="SELLABLE studio interface."></a>
+      <p><strong>SELLABLE</strong><br>
+      MCP server and CLI that tests shopping agents against signed spending budgets. 40 forks, 1,023 tests.<br>
+      <a href="https://github.com/HarshDubey23/SELLABLE">Code</a> ·
+      <a href="https://sellable-mcp.vercel.app/#studio">Live studio</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/HarshDubey23/abhed"><img src="./assets/shots/abhed.jpg" width="100%" alt="Abhed accountability layer interface."></a>
+      <p><strong>Abhed</strong><br>
+      Every AI agent action passes a deterministic security gate. Team build; I wrote the backend safeguards.<br>
+      <a href="https://github.com/HarshDubey23/abhed">Code</a> ·
+      <a href="https://github.com/HarshDubey23/abhed/blob/main/docs/video/abhed-demo.mp4">Demo video</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/HarshDubey23/early-failure-detection-cot"><img src="./assets/shots/research.jpg" width="100%" alt="ChokeBench figures on reasoning failures and choke points."></a>
+      <p><strong>Chokepoints / ChokeBench</strong><br>
+      Prefix recoverability across 469 failed solutions from 4 models.<br>
+      <a href="https://github.com/HarshDubey23/early-failure-detection-cot">Code</a> ·
+      <a href="https://github.com/HarshDubey23/early-failure-detection-cot/blob/main/paper/main.pdf">Paper</a> ·
+      <a href="https://huggingface.co/datasets/Harsharhs/ChokeBench">Dataset</a> ·
+      <a href="https://huggingface.co/spaces/Harsharhs/choke">Space</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://harshdubey23.github.io/RepoTale/#demo"><img src="./assets/shots/repotale.jpg" width="100%" alt="RepoTale import graph of the ky codebase."></a>
+      <p><strong>RepoTale</strong><br>
+      Architecture from real imports. Every claim points at a line.<br>
+      <a href="https://github.com/HarshDubey23/RepoTale">Code</a> ·
+      <a href="https://harshdubey23.github.io/RepoTale/#demo">Live demo</a></p>
+    </td>
+  </tr>
+</table>
 
-The keyboard above works: every key is a link.
+<details>
+<summary>More shipped systems</summary>
 
-## Projects
+| Project | What it does | Links |
+| --- | --- | --- |
+| [StrataIQ](https://github.com/HarshDubey23/StrataIQ) | Test a shop’s location before signing the lease. | [Demo](https://strataiq-app.centralindia.cloudapp.azure.com/) |
+| [ProctorIQ](https://github.com/HarshDubey23/ProctorIQ) | Exam monitoring that keeps video on the device. | [Demo](https://proctoriq-exam.onrender.com/) |
+| [Keyfall](https://github.com/HarshDubey23/keyfall) | What you lose when Google locks you out. | [Demo](https://harshdubey23.github.io/keyfall/) |
+| [Shakeout](https://github.com/HarshDubey23/shakeout) | See which companies sit inside your phone’s apps. | [Demo](https://harshdubey23.github.io/shakeout/) |
+| [Download More SSD](https://github.com/HarshDubey23/download-more-ssd) | Get gigabytes back on Windows without deleting files. | [Demo](https://harshdubey23.github.io/download-more-ssd/) |
 
-- [**SELLABLE**](https://iamharshdubey.onrender.com/work/sellable/): spending rules an AI agent can’t talk its way past. [Code](https://github.com/HarshDubey23/SELLABLE) · [Demo](https://sellable-mcp.vercel.app/#studio)
-- [**Abhed**](https://iamharshdubey.onrender.com/work/abhed/): every action an agent takes passes one gate. [Code](https://github.com/HarshDubey23/abhed) · [Video](https://github.com/HarshDubey23/abhed/blob/main/docs/video/abhed-demo.mp4)
-- [**StrataIQ**](https://iamharshdubey.onrender.com/work/strataiq/): test a shop’s location before signing the lease. [Code](https://github.com/HarshDubey23/StrataIQ) · [Demo](https://strataiq-app.centralindia.cloudapp.azure.com/)
-- [**Keyfall**](https://iamharshdubey.onrender.com/work/keyfall/): what you lose when Google locks you out. [Code](https://github.com/HarshDubey23/keyfall) · [Demo](https://harshdubey23.github.io/keyfall/)
-- [**Download More SSD**](https://github.com/HarshDubey23/download-more-ssd#readme): get gigabytes back on Windows without deleting anything. [Code](https://github.com/HarshDubey23/download-more-ssd) · [Demo](https://harshdubey23.github.io/download-more-ssd/)
-- [**Shakeout**](https://iamharshdubey.onrender.com/work/shakeout/): see which companies sit inside your phone’s apps. [Code](https://github.com/HarshDubey23/shakeout) · [Demo](https://harshdubey23.github.io/shakeout/)
-- [**RepoTale**](https://iamharshdubey.onrender.com/work/repotale/): understand a codebase you didn’t write. [Code](https://github.com/HarshDubey23/RepoTale) · [Demo](https://harshdubey23.github.io/RepoTale/#demo)
-- [**ProctorIQ**](https://iamharshdubey.onrender.com/work/proctoriq/): exam monitoring that keeps your video at home. [Code](https://github.com/HarshDubey23/ProctorIQ) · [Demo](https://proctoriq-exam.onrender.com/)
-- [**Chokepoints**](https://iamharshdubey.onrender.com/work/research/): the first mistake is often not where an AI fails. [Code](https://github.com/HarshDubey23/early-failure-detection-cot) · [Demo](https://huggingface.co/spaces/Harsharhs/choke)
+</details>
 
 ## Open source
 
 <!-- merges:start -->
-**45 pull requests merged** into 7 projects I don’t own. Most are in [Mesa](https://github.com/mesa/mesa) and [PyGraphistry](https://github.com/graphistry/pygraphistry).
+**55 pull requests merged** into 10 projects I don’t own. Most are in [Mesa](https://github.com/mesa/mesa) and [PyGraphistry](https://github.com/graphistry/pygraphistry).
 <!-- merges:end -->
 
 <!-- logos:start -->
 <p>
-<a href="https://github.com/search?type=pullrequests&amp;q=is%3Apublic%20is%3Apr%20is%3Amerged%20author%3AHarshDubey23%20org%3Amesa" title="Mesa · 25 merged PRs"><img src="./assets/merged-mesa.svg" width="84" alt="Mesa · 25 merged PRs"></a><a href="https://github.com/search?type=pullrequests&amp;q=is%3Apublic%20is%3Apr%20is%3Amerged%20author%3AHarshDubey23%20org%3Agraphistry" title="Graphistry · 12 merged PRs"><img src="./assets/merged-graphistry.svg" width="84" alt="Graphistry · 12 merged PRs"></a><a href="https://github.com/search?type=pullrequests&amp;q=is%3Apublic%20is%3Apr%20is%3Amerged%20author%3AHarshDubey23%20org%3Aopenvinotoolkit" title="OpenVINO · 1 merged PR"><img src="./assets/merged-openvinotoolkit.svg" width="84" alt="OpenVINO · 1 merged PR"></a><a href="https://github.com/search?type=pullrequests&amp;q=is%3Apublic%20is%3Apr%20is%3Amerged%20author%3AHarshDubey23%20org%3Ametabrainz" title="MetaBrainz · 4 merged PRs"><img src="./assets/merged-metabrainz.svg" width="84" alt="MetaBrainz · 4 merged PRs"></a><a href="https://github.com/search?type=pullrequests&amp;q=is%3Apublic%20is%3Apr%20is%3Amerged%20author%3AHarshDubey23%20org%3Aup-for-grabs" title="Up For Grabs · 1 merged PR"><img src="./assets/merged-up-for-grabs.svg" width="84" alt="Up For Grabs · 1 merged PR"></a><a href="https://github.com/search?type=pullrequests&amp;q=is%3Apublic%20is%3Apr%20is%3Amerged%20author%3AHarshDubey23%20org%3AChain-Love" title="Chain Love · 1 merged PR"><img src="./assets/merged-chain-love.svg" width="84" alt="Chain Love · 1 merged PR"></a>
+<a href="https://github.com/search?type=pullrequests&amp;q=is%3Apublic%20is%3Apr%20is%3Amerged%20author%3AHarshDubey23%20org%3Amesa" title="Mesa · 25 merged PRs"><img src="./assets/merged-mesa.svg" width="84" alt="Mesa · 25 merged PRs"></a><a href="https://github.com/search?type=pullrequests&amp;q=is%3Apublic%20is%3Apr%20is%3Amerged%20author%3AHarshDubey23%20org%3Agraphistry" title="Graphistry · 13 merged PRs"><img src="./assets/merged-graphistry.svg" width="84" alt="Graphistry · 13 merged PRs"></a><a href="https://github.com/search?type=pullrequests&amp;q=is%3Apublic%20is%3Apr%20is%3Amerged%20author%3AHarshDubey23%20org%3Aopenvinotoolkit" title="OpenVINO · 1 merged PR"><img src="./assets/merged-openvinotoolkit.svg" width="84" alt="OpenVINO · 1 merged PR"></a><a href="https://github.com/search?type=pullrequests&amp;q=is%3Apublic%20is%3Apr%20is%3Amerged%20author%3AHarshDubey23%20org%3Ametabrainz" title="MetaBrainz · 4 merged PRs"><img src="./assets/merged-metabrainz.svg" width="84" alt="MetaBrainz · 4 merged PRs"></a><a href="https://github.com/search?type=pullrequests&amp;q=is%3Apublic%20is%3Apr%20is%3Amerged%20author%3AHarshDubey23%20org%3Aup-for-grabs" title="Up For Grabs · 1 merged PR"><img src="./assets/merged-up-for-grabs.svg" width="84" alt="Up For Grabs · 1 merged PR"></a><a href="https://github.com/search?type=pullrequests&amp;q=is%3Apublic%20is%3Apr%20is%3Amerged%20author%3AHarshDubey23%20org%3AChain-Love" title="Chain Love · 1 merged PR"><img src="./assets/merged-chain-love.svg" width="84" alt="Chain Love · 1 merged PR"></a>
 </p>
 <!-- logos:end -->
 
-<details>
-<summary>Four bugs I worked on</summary>
+**Selected upstream fixes**
 
-- [Mesa #4771](https://github.com/mesa/mesa/pull/4771): reading a value halfway through a batch could leave it stuck there. Now the cache clears as soon as an input changes.
-- [PyGraphistry #2619](https://github.com/graphistry/pygraphistry/pull/2619): two edges connected the same nodes. Only one passed the filter, but both showed up. Now each edge has to pass.
+- [Mesa #4771](https://github.com/mesa/mesa/pull/4771): reading a value halfway through a batch could leave it stuck there. The cache now clears as soon as an input changes.
+- [PyGraphistry #2619](https://github.com/graphistry/pygraphistry/pull/2619): two edges connected the same nodes. Only one passed the filter, but both showed up. Each edge now has to pass.
 - [OpenVINO Tokenizers #884](https://github.com/openvinotoolkit/openvino_tokenizers/pull/884): decoding could quietly remove a space before a backslash in code or LaTeX. I narrowed the punctuation rule.
-- OpenAI Agents SDK: I traced a socket leak to a second `cancel()` interrupting cleanup and tested a fix locally. [My diagnosis](https://github.com/openai/openai-agents-python/issues/6624#issuecomment-7590015382), [the maintainer’s reply](https://github.com/openai/openai-agents-python/issues/6624#issuecomment-7603142005).
+- OpenAI Agents SDK: I traced a socket leak to a second `cancel()` interrupting cleanup and tested a fix locally. [Diagnosis](https://github.com/openai/openai-agents-python/issues/6624#issuecomment-7590015382) · [maintainer reply](https://github.com/openai/openai-agents-python/issues/6624#issuecomment-7603142005).
 
-</details>
+## Stack
 
-## Research
-
-A model can make a mistake and still get the answer right. I study how far back you need to rewind before it has a good chance of getting back on track, using 469 wrong solutions by four language models.
-
-[Paper](https://github.com/HarshDubey23/early-failure-detection-cot/blob/main/paper/main.pdf) · [ChokeBench dataset](https://huggingface.co/datasets/Harsharhs/ChokeBench) · [Try it in your browser](https://huggingface.co/spaces/Harsharhs/choke) · [Experiments](https://github.com/HarshDubey23/early-failure-detection-cot/tree/main/research/prefix-recoverability)
+Python · TypeScript · MCP · PyTorch · Agent safety & evals · FastAPI · Next.js · Linux · Docker
