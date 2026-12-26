@@ -5,7 +5,6 @@ Change TITLE, ARTIST, and URL, then run:
 Also update the matching href in README.md.
 """
 
-TITLE = "lofi hip hop radio"
+TITLE = "Lofi Hip Hop Radio"
 ARTIST = "Chillhop Music"
 URL = "https://www.youtube.com/watch?v=7NOSDKb0HlU"
-KIND = "CODING BEAT"

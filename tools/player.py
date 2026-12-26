@@ -1,7 +1,7 @@
-"""Animated Now Playing card for the profile README.
+"""Minimal now-playing bar for the profile README.
 
-GitHub strips <audio>, so this draws a vinyl + equalizer SVG and the README
-wraps it in a link to TRACK.URL. Swap the song in tools/track.py, then run:
+GitHub strips <audio>, so this draws a monochrome liquid-glass strip and the
+README wraps it in a link to TRACK.URL. Swap the song in tools/track.py, then:
     PYTHONUTF8=1 python tools/player.py
 """
 import pathlib
@@ -9,100 +9,80 @@ import sys
 
 sys.path.insert(0, str(pathlib.Path(__file__).parent))
 import kit  # noqa: E402
-from kit import BLACK, MONO, REG, SEMI, svg, t  # noqa: E402
-from track import ARTIST, KIND, TITLE  # noqa: E402
+from kit import MONO, REG, SEMI, svg, t  # noqa: E402
+from track import ARTIST, TITLE  # noqa: E402
 
 kit.OUT = pathlib.Path(__file__).parent.parent / "assets"
 
 THEMES = {
     "dark": {
-        "bg": "#09090b",
-        "panel": "#111114",
-        "ink": "#f6f6f2",
-        "muted": "#b7b7c2",
-        "line": "#f6f6f2",
-        "acid": "#d6ff3f",
-        "hot": "#ff4d8d",
-        "vinyl": "#1a1a20",
-        "groove": "#2a2a33",
-        "shadow": "#d6ff3f",
+        "bg": "#0d1117",
+        "card": "#161b22",
+        "ink": "#f0f6fc",
+        "muted": "#8b949e",
+        "line": "rgba(240,246,252,0.08)",
+        "disc": "#21262d",
+        "bar": "#8b949e",
     },
     "light": {
-        "bg": "#f3efe4",
-        "panel": "#fffaf0",
-        "ink": "#111114",
-        "muted": "#3f3f48",
-        "line": "#111114",
-        "acid": "#c6f000",
-        "hot": "#ff2d78",
-        "vinyl": "#1a1a20",
-        "groove": "#2f2f38",
-        "shadow": "#111114",
+        "bg": "#ffffff",
+        "card": "#f6f8fa",
+        "ink": "#1f2328",
+        "muted": "#656d76",
+        "line": "rgba(31,35,40,0.10)",
+        "disc": "#eaeef2",
+        "bar": "#656d76",
     },
 }
 
+MOTION = """<style>
+  @keyframes eq { 0%,100% { transform: scaleY(.45); } 50% { transform: scaleY(1); } }
+  .bar { transform-box: fill-box; transform-origin: center bottom; animation: eq 1.1s ease-in-out infinite; }
+  @media (prefers-reduced-motion: reduce) { .bar { animation: none; transform: scaleY(.7); } }
+</style>"""
 
-def vinyl(cx, cy, r, th):
-    grooves = "".join(
-        f'<circle cx="{cx}" cy="{cy}" r="{r - 10 - i * 8}" fill="none" '
-        f'stroke="{th["groove"]}" stroke-width="1.4"/>'
-        for i in range(5)
-    )
+
+def display_title():
+    return TITLE[:1].upper() + TITLE[1:] if TITLE else TITLE
+
+
+def disc(cx, cy, th):
     return (
-        f'<g>'
-        f'<circle cx="{cx}" cy="{cy}" r="{r}" fill="{th["vinyl"]}" stroke="{th["line"]}" stroke-width="4"/>'
-        f"{grooves}"
-        f'<circle cx="{cx}" cy="{cy}" r="22" fill="{th["acid"]}" stroke="{th["line"]}" stroke-width="3"/>'
-        f'<circle cx="{cx}" cy="{cy}" r="6" fill="{th["panel"]}"/>'
-        f'<animateTransform attributeName="transform" type="rotate" '
-        f'from="0 {cx} {cy}" to="360 {cx} {cy}" dur="6s" repeatCount="indefinite"/>'
-        f"</g>"
+        f'<circle cx="{cx}" cy="{cy}" r="16" fill="{th["disc"]}" stroke="{th["line"]}"/>'
+        f'<circle cx="{cx}" cy="{cy}" r="5.5" fill="none" stroke="{th["muted"]}" stroke-width="1.2"/>'
+        f'<circle cx="{cx}" cy="{cy}" r="1.6" fill="{th["muted"]}"/>'
     )
 
 
-def bars(x, y, th, n=18, gap=8, max_h=54):
+def bars(x, baseline, th, n=9):
     out = []
+    heights = (10, 16, 8, 18, 12, 15, 9, 17, 11)
     for i in range(n):
-        bx = x + i * gap
-        h1 = 12 + (i * 7) % 28
-        h2 = 18 + (i * 11) % 36
-        h3 = 10 + (i * 5) % 32
-        color = th["acid"] if i % 3 else th["hot"]
+        h = heights[i % len(heights)]
+        delay = 0.08 * i
         out.append(
-            f'<rect x="{bx}" y="{y - h1}" width="5" height="{h1}" fill="{color}">'
-            f'<animate attributeName="height" values="{h1};{h2};{h3};{h1}" '
-            f'dur="{0.7 + (i % 5) * 0.12:.2f}s" repeatCount="indefinite"/>'
-            f'<animate attributeName="y" values="{y - h1};{y - h2};{y - h3};{y - h1}" '
-            f'dur="{0.7 + (i % 5) * 0.12:.2f}s" repeatCount="indefinite"/>'
-            f"</rect>"
+            f'<rect class="bar" x="{x + i * 6}" y="{baseline - h}" width="3" height="{h}" '
+            f'rx="1" fill="{th["bar"]}" style="animation-delay:{delay:.2f}s"/>'
         )
     return "".join(out)
 
 
 def card(theme_name, narrow=False):
     th = THEMES[theme_name]
-    W, H = (720, 220) if narrow else (1280, 200)
-    title = f"Now playing: {TITLE} by {ARTIST}. Click to open the coding beat."
-    vx, vy, vr = (78, 110, 62) if narrow else (92, 100, 68)
-    text_x = 168 if narrow else 196
+    W, H = (720, 72) if narrow else (1280, 68)
+    label = f"{display_title()}  ·  {ARTIST}"
+    title = f"Now playing: {display_title()} by {ARTIST}. Listen."
+    cy = H / 2
     body = [
+        MOTION,
         f'<rect width="{W}" height="{H}" fill="{th["bg"]}"/>',
-        f'<rect x="16" y="16" width="{W - 24}" height="{H - 24}" fill="{th["shadow"]}"/>',
-        f'<rect x="8" y="8" width="{W - 24}" height="{H - 24}" fill="{th["panel"]}" '
-        f'stroke="{th["line"]}" stroke-width="4"/>',
-        vinyl(vx, vy, vr, th),
-        t(MONO, f"NOW PLAYING  ·  {KIND}", 13, text_x, 52 if not narrow else 48, th["hot"], 0.12),
-        t(BLACK, TITLE.upper(), 34 if not narrow else 26, text_x - 2, 96 if not narrow else 86, th["ink"], -0.02),
-        t(SEMI, ARTIST, 18 if not narrow else 16, text_x, 126 if not narrow else 114, th["muted"]),
-        t(REG, "Click to play the coding beat  →", 15, text_x, 158 if not narrow else 144, th["ink"]),
-        bars(860 if not narrow else 168, 150 if not narrow else 188, th, n=16 if not narrow else 22),
+        f'<rect x="0.5" y="0.5" width="{W - 1}" height="{H - 1}" rx="12" fill="{th["card"]}" '
+        f'stroke="{th["line"]}"/>',
+        disc(28, cy, th),
+        t(SEMI, label, 15 if not narrow else 14, 56, cy + 5, th["ink"], -0.01),
+        bars(W - (168 if not narrow else 148), cy + 10, th, n=8 if narrow else 10),
+        t(REG, "Listen ↗", 13, W - 22, cy + 5, th["muted"], 0.0, "end"),
     ]
-    if not narrow:
-        body.append(
-            f'<rect x="1128" y="72" width="96" height="56" fill="{th["acid"]}" '
-            f'stroke="{th["line"]}" stroke-width="4"/>'
-        )
-        body.append(t(BLACK, "PLAY", 22, 1176, 108, "#111114", 0.04, "middle"))
     return svg(W, H, "".join(body), title)
 
 
