@@ -117,6 +117,53 @@ def card(tag, name, line, art):
     return svg(W, H, body, f"{name}: {line}")
 
 
+SITES = (("Shakeout", "shakeout", "harshdubey23.github.io/shakeout"),
+         ("Download More SSD", "ssd", "harshdubey23.github.io/download-more-ssd"),
+         ("Keyfall", "keyfall", "harshdubey23.github.io/keyfall"),
+         ("RepoTale", "repotale", "harshdubey23.github.io/RepoTale"),
+         ("SELLABLE", "sellable", "sellable-mcp.vercel.app"))
+HOLD, FADE = 3.0, 0.5  # seconds each site stays, seconds of crossfade
+
+
+def level(i, t):
+    """How visible site i is at second t of the loop: fade in, hold, fade out as the next fades in."""
+    d = (t - HOLD * i) % (HOLD * len(SITES))
+    return d / FADE if d < FADE else 1 if d < HOLD else max(0.0, 1 - (d - HOLD) / FADE)
+
+
+def shown(i):
+    cycle, start = HOLD * len(SITES), HOLD * i
+    marks = sorted({0.0, cycle} | {(start + o) % cycle for o in (0, FADE, HOLD, HOLD + FADE)})
+    return (f'opacity="{level(i, 0):g}"><animate attributeName="opacity" values="{";".join(f"{level(i, m):g}" for m in marks)}" '
+            f'keyTimes="{";".join(f"{m / cycle:.4f}" for m in marks)}" dur="{cycle:g}s" repeatCount="indefinite"/>')
+
+
+def frontend():
+    """The sites I designed, one at a time in a browser frame, their names listed on the left."""
+    import base64
+    h, fx, fy, fw = 400, 436, 26, 508
+    ih = round(fw * 476 / 762)
+    sites = Path(__file__).resolve().parent.parent / "assets" / "sites"
+    body = (STYLE + panel(W, h) + label("FRONTEND DESIGN", X, 66) + t(SEMI, "Frontend", 76, X - 4, 150, INK, track=-0.015)
+            + t(MED, "Sites I design and build.", 22, X, 192, MUT)
+            + f'<rect x="{fx}" y="{fy}" width="{fw}" height="{ih + 30}" rx="10" fill="#1a211b" stroke="{LINE}" stroke-width="2"/>'
+            + "".join(f'<circle cx="{fx + 16 + k * 14}" cy="{fy + 15}" r="4" fill="{LINE}"/>' for k in range(3))
+            + f'<rect x="{fx + 66}" y="{fy + 6}" width="{fw - 82}" height="18" rx="9" fill="{BG}"/>'
+            + f'<clipPath id="c"><rect x="{fx}" y="{fy + 30}" width="{fw}" height="{ih}" rx="2"/></clipPath>')
+    pics = urls = names = ""
+    for i, (name, file, url) in enumerate(SITES):
+        data = base64.b64encode((sites / f"{file}.jpg").read_bytes()).decode()
+        pics += (f'<image id="s{i}" x="{fx}" y="{fy + 30}" width="{fw}" height="{ih}" '
+                 f'href="data:image/jpeg;base64,{data}" ' + shown(i) + '</image>')
+        urls += f'<g {shown(i)}{t(MONO, url, 11, fx + 80, fy + 19, MUT)}</g>'
+        y = 236 + i * 27
+        names += (t(MONO, name, 15, X + 18, y, MUT)
+                  + f'<g {shown(i)}<circle cx="{X + 4}" cy="{y - 5}" r="4" fill="{LIME}"/>{t(MONO, name, 15, X + 18, y, LIME)}</g>')
+    still = f'<g class="still"><use href="#s0"/>{t(MONO, SITES[0][2], 11, fx + 80, fy + 19, MUT)}</g>'
+    body += f'<g clip-path="url(#c)"><g class="live">{pics}</g>{still}</g><g class="live">{urls}{names}</g>'
+    return svg(W, h, body, "Frontend: sites I design and build, " + ", ".join(s[0] for s in SITES))
+
+
 PROJECTS = (
     ("sellable", "AGENT PAYMENTS", "SELLABLE", "A wallet your agent can't open.", sellable),
     ("abhed", "AGENT GATEWAY", "Abhed", "Allow, block or ask a person.", abhed),
@@ -130,3 +177,8 @@ if __name__ == "__main__":
         out = CARDS / f"{file}.svg"
         out.write_text(card(*spec), encoding="utf-8", newline="\n")
         print(out.name, out.stat().st_size, "bytes")
+    # the frame is never empty and never shows two sites at full strength
+    assert all(abs(sum(level(i, k / 8) for i in range(len(SITES))) - 1) < 1e-9 for k in range(int(HOLD * len(SITES) * 8)))
+    out = CARDS / "frontend.svg"
+    out.write_text(frontend(), encoding="utf-8", newline="\n")
+    print(out.name, out.stat().st_size, "bytes")
