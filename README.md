@@ -25,7 +25,7 @@ The keyboard above works: every key is a link.
 ## Open source
 
 <!-- merges:start -->
-**45 pull requests merged** into 7 projects I don’t own. Most are in [Mesa](https://github.com/mesa/mesa) and [PyGraphistry](https://github.com/graphistry/pygraphistry).
+**54 pull requests merged** into 10 projects I don’t own. Most are in [Mesa](https://github.com/mesa/mesa) and [PyGraphistry](https://github.com/graphistry/pygraphistry).
 <!-- merges:end -->
 
 <!-- logos:start -->
