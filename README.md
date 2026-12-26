@@ -1,44 +1,68 @@
-<p>
 <picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/hero-dark-narrow.svg">
-  <source media="(max-width: 600px)" srcset="./assets/hero-light-narrow.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
-  <img src="./assets/hero-light.svg" width="100%" alt="Harsh Dubey">
+  <source media="(max-width: 600px)" srcset="./assets/hero-narrow.svg">
+  <img src="./assets/hero.svg" width="100%" alt="Harsh Dubey. AI and ML Engineer: safety layers for AI agents, LLM failure research.">
 </picture>
+
+<p>
+<a href="https://iamharshdubey.onrender.com/"><img src="https://img.shields.io/badge/Portfolio-c6f432?style=for-the-badge&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyBmaWxsPSIjMGMxMDBkIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxNiIgaGVpZ2h0PSIxNiIgdmlld0JveD0iMCAwIDE2IDE2Ij48cGF0aCBkPSJNOCAwYTggOCAwIDEgMSAwIDE2QTggOCAwIDAgMSA4IDBaTTUuNzggOC43NWE5LjY0IDkuNjQgMCAwIDAgMS4zNjMgNC4xNzdjLjI1NS40MjYuNTQyLjgzMi44NTcgMS4yMTUuMjQ1LS4yOTYuNTUxLS43MDUuODU3LTEuMjE1QTkuNjQgOS42NCAwIDAgMCAxMC4yMiA4Ljc1Wm00LjQ0LTEuNWE5LjY0IDkuNjQgMCAwIDAtMS4zNjMtNC4xNzdjLS4zMDctLjUxLS42MTItLjkxOS0uODU3LTEuMjE1YTkuOTI3IDkuOTI3IDAgMCAwLS44NTcgMS4yMTVBOS42NCA5LjY0IDAgMCAwIDUuNzggNy4yNVptLTUuOTQ0IDEuNUgxLjU0M2E2LjUwNyA2LjUwNyAwIDAgMCA0LjY2NiA1LjVjLS4xMjMtLjE4MS0uMjQtLjM2NS0uMzUyLS41NTItLjcxNS0xLjE5Mi0xLjQzNy0yLjg3NC0xLjU4MS00Ljk0OFptLTIuNzMzLTEuNWgyLjczM2MuMTQ0LTIuMDc0Ljg2Ni0zLjc1NiAxLjU4LTQuOTQ4LjEyLS4xOTcuMjM3LS4zODEuMzUzLS41NTJhNi41MDcgNi41MDcgMCAwIDAtNC42NjYgNS41Wm0xMC4xODEgMS41Yy0uMTQ0IDIuMDc0LS44NjYgMy43NTYtMS41OCA0Ljk0OC0uMTIuMTk3LS4yMzcuMzgxLS4zNTMuNTUyYTYuNTA3IDYuNTA3IDAgMCAwIDQuNjY2LTUuNVptMi43MzMtMS41YTYuNTA3IDYuNTA3IDAgMCAwLTQuNjY2LTUuNWMuMTIzLjE4MS4yNC4zNjUuMzUzLjU1Mi43MTQgMS4xOTIgMS40MzYgMi44NzQgMS41OCA0Ljk0OFoiLz48L3N2Zz4%3D&amp;logoColor=white" alt="Portfolio"></a>
+<a href="https://iamharshdubey.onrender.com/resume.pdf"><img src="https://img.shields.io/badge/R%C3%A9sum%C3%A9-24292f?style=for-the-badge&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyBmaWxsPSJ3aGl0ZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIiB3aWR0aD0iMTYiIGhlaWdodD0iMTYiIHZpZXdCb3g9IjAgMCAxNiAxNiI%2BPHBhdGggZD0iTTIgMS43NUMyIC43ODQgMi43ODQgMCAzLjc1IDBoNi41ODZjLjQ2NCAwIC45MDkuMTg0IDEuMjM3LjUxM2wyLjkxNCAyLjkxNGMuMzI5LjMyOC41MTMuNzczLjUxMyAxLjIzN3Y5LjU4NkExLjc1IDEuNzUgMCAwIDEgMTMuMjUgMTZoLTkuNUExLjc1IDEuNzUgMCAwIDEgMiAxNC4yNVptMS43NS0uMjVhLjI1LjI1IDAgMCAwLS4yNS4yNXYxMi41YzAgLjEzOC4xMTIuMjUuMjUuMjVoOS41YS4yNS4yNSAwIDAgMCAuMjUtLjI1VjZoLTIuNzVBMS43NSAxLjc1IDAgMCAxIDkgNC4yNVYxLjVabTYuNzUuMDYyVjQuMjVjMCAuMTM4LjExMi4yNS4yNS4yNWgyLjY4OGwtLjAxMS0uMDEzLTIuOTE0LTIuOTE0LS4wMTMtLjAxMVoiLz48L3N2Zz4%3D&amp;logoColor=white" alt="Résumé"></a>
+<a href="https://www.linkedin.com/in/harsh-dubey-224b08328/"><img src="https://img.shields.io/badge/LinkedIn-24292f?style=for-the-badge&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyBmaWxsPSJ3aGl0ZSIgcm9sZT0iaW1nIiB2aWV3Qm94PSIwIDAgMjQgMjQiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI%2BPHBhdGggZD0iTTIwLjQ0NyAyMC40NTJoLTMuNTU0di01LjU2OWMwLTEuMzI4LS4wMjctMy4wMzctMS44NTItMy4wMzctMS44NTMgMC0yLjEzNiAxLjQ0NS0yLjEzNiAyLjkzOXY1LjY2N0g5LjM1MVY5aDMuNDE0djEuNTYxaC4wNDZjLjQ3Ny0uOSAxLjYzNy0xLjg1IDMuMzctMS44NSAzLjYwMSAwIDQuMjY3IDIuMzcgNC4yNjcgNS40NTV2Ni4yODZ6TTUuMzM3IDcuNDMzYy0xLjE0NCAwLTIuMDYzLS45MjYtMi4wNjMtMi4wNjUgMC0xLjEzOC45Mi0yLjA2MyAyLjA2My0yLjA2MyAxLjE0IDAgMi4wNjQuOTI1IDIuMDY0IDIuMDYzIDAgMS4xMzktLjkyNSAyLjA2NS0yLjA2NCAyLjA2NXptMS43ODIgMTMuMDE5SDMuNTU1VjloMy41NjR2MTEuNDUyek0yMi4yMjUgMEgxLjc3MUMuNzkyIDAgMCAuNzc0IDAgMS43Mjl2MjAuNTQyQzAgMjMuMjI3Ljc5MiAyNCAxLjc3MSAyNGgyMC40NTFDMjMuMiAyNCAyNCAyMy4yMjcgMjQgMjIuMjcxVjEuNzI5QzI0IC43NzQgMjMuMiAwIDIyLjIyMiAwaC4wMDN6Ii8%2BPC9zdmc%2B&amp;logoColor=white" alt="LinkedIn"></a>
+<a href="https://x.com/i_harshdubey"><img src="https://img.shields.io/badge/X-24292f?style=for-the-badge&amp;logo=x&amp;logoColor=white" alt="X"></a>
+<a href="https://huggingface.co/Harsharhs"><img src="https://img.shields.io/badge/Hugging%20Face-24292f?style=for-the-badge&amp;logo=huggingface&amp;logoColor=white" alt="Hugging Face"></a>
+<a href="mailto:harshimp123455@gmail.com"><img src="https://img.shields.io/badge/Email-24292f?style=for-the-badge&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyBmaWxsPSJ3aGl0ZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIiB3aWR0aD0iMTYiIGhlaWdodD0iMTYiIHZpZXdCb3g9IjAgMCAxNiAxNiI%2BPHBhdGggZD0iTTEuNzUgMmgxMi41Yy45NjYgMCAxLjc1Ljc4NCAxLjc1IDEuNzV2OC41QTEuNzUgMS43NSAwIDAgMSAxNC4yNSAxNEgxLjc1QTEuNzUgMS43NSAwIDAgMSAwIDEyLjI1di04LjVDMCAyLjc4NC43ODQgMiAxLjc1IDJaTTEuNSAxMi4yNTFjMCAuMTM4LjExMi4yNS4yNS4yNWgxMi41YS4yNS4yNSAwIDAgMCAuMjUtLjI1VjUuODA5TDguMzggOS4zOTdhLjc1Ljc1IDAgMCAxLS43NiAwTDEuNSA1LjgwOXY2LjQ0MlptMTMtOC4xODF2LS4zMmEuMjUuMjUgMCAwIDAtLjI1LS4yNUgxLjc1YS4yNS4yNSAwIDAgMC0uMjUuMjV2LjMyTDggNy44OFoiLz48L3N2Zz4%3D&amp;logoColor=white" alt="Email"></a>
 </p>
 
-AI and ML engineer in Delhi NCR. I build the checks that sit between an AI agent and real money, study where LLM reasoning fails, and fix bugs in the open-source tools I use. Open to remote work.
+I'm **Harsh**. I build the checks that sit between an AI agent and real money.
 
-[Portfolio](https://iamharshdubey.onrender.com/) · [Résumé](https://iamharshdubey.onrender.com/resume.pdf) · [LinkedIn](https://www.linkedin.com/in/harsh-dubey-224b08328/) · [X](https://x.com/i_harshdubey) · [Hugging Face](https://huggingface.co/Harsharhs) · [Email](mailto:harshimp123455@gmail.com)
+Agents can pay for things now.<br>
+Anyone can talk them into it.<br>
+**I build the part that says no.**
+
+I also study where LLM reasoning breaks, and fix bugs in the open-source tools I use. Open to remote work.
+
+<p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py%2Cts%2Cpytorch%2Cfastapi%2Cnextjs%2Cdocker%2Clinux&amp;theme=dark">
+  <img src="https://skillicons.dev/icons?i=py%2Cts%2Cpytorch%2Cfastapi%2Cnextjs%2Cdocker%2Clinux&amp;theme=light" width="386" height="48" alt="Python, TypeScript, PyTorch, FastAPI, Next.js, Docker, Linux">
+</picture>
+</p>
 
 ## Projects
 
-**[SELLABLE](https://github.com/HarshDubey23/SELLABLE)** checks whether an AI agent can buy from an online store, and tests shopping agents against a signed budget. Below, three open models face the same 240 attacks twice. Each square is one run, and red means simulated money moved when it should not have. [Try it](https://sellable-mcp.vercel.app/) · [Full results and limits](https://github.com/HarshDubey23/SELLABLE/blob/main/eval/llm_injection/RESULTS.md)
+<a href="https://github.com/HarshDubey23/SELLABLE"><img src="./assets/showcase/sellable.svg" width="100%" alt="SELLABLE: attacks fly at a wallet and stop at the gateway."></a>
 
-<p>
-<picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/attacks-dark-narrow.svg">
-  <source media="(max-width: 600px)" srcset="./assets/attacks-light-narrow.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/attacks-dark.svg">
-  <img src="./assets/attacks-light.svg" width="100%" alt="240 attacks on AI shopping agents, 48 of each kind. With a plain payment tool, 32 moved money: 4 over budget, 15 for a forbidden item, 9 to the wrong payee, 4 with extra quantity, 0 with a changed price. With SELLABLE, 0 of 240 moved money.">
-</picture>
-</p>
+Tests AI shopping agents against the budget a person signed. In 240 recorded attacks, none moved money the wrong way, against 32 with a plain payment tool.<br>
+[Code](https://github.com/HarshDubey23/SELLABLE) · [Try it](https://sellable-mcp.vercel.app/) · [Results](https://github.com/HarshDubey23/SELLABLE/blob/main/eval/llm_injection/RESULTS.md)
 
-**[Abhed](https://github.com/HarshDubey23/abhed)** puts one gate in front of every tool call an AI agent makes: allow it, block it, or ask a person. Built by a team of five. I wrote the rulebook, the gateway and the ledger. [Demo video](https://github.com/HarshDubey23/abhed/blob/main/docs/video/abhed-demo.mp4)
+<br>
 
-**[ChokeBench](https://github.com/HarshDubey23/early-failure-detection-cot)** asks where a wrong answer was really lost. On 230 failed maths solutions, a process reward model found the first mistake 73% of the time, but the point of no return only 45% of the time. [Paper](https://github.com/HarshDubey23/early-failure-detection-cot/blob/main/paper/main.pdf) · [Dataset](https://huggingface.co/datasets/Harsharhs/ChokeBench) · [Demo](https://huggingface.co/spaces/Harsharhs/choke)
+<a href="https://github.com/HarshDubey23/abhed"><img src="./assets/showcase/abhed.svg" width="100%" alt="Abhed: tool calls reach one gate and are allowed, blocked or held for a person."></a>
 
-**[Download More SSD](https://github.com/HarshDubey23/download-more-ssd)** squeezes installed Windows programs without deleting a file. On a fresh Windows Server 2022 machine it won back 17.2 of 30 GB. [Try it](https://harshdubey23.github.io/download-more-ssd/)
+One gate in front of every tool call an AI agent makes. Team of five; I built the rulebook, gateway and ledger.<br>
+[Code](https://github.com/HarshDubey23/abhed) · [Demo video](https://github.com/HarshDubey23/abhed/blob/main/docs/video/abhed-demo.mp4)
 
-**[RepoTale](https://github.com/HarshDubey23/RepoTale)** draws a codebase’s architecture from its real imports, and every claim points at a line. [Live demo](https://harshdubey23.github.io/RepoTale/#demo)
+<br>
+
+<a href="https://github.com/HarshDubey23/early-failure-detection-cot"><img src="./assets/showcase/chokebench.svg" width="100%" alt="ChokeBench: a chain of reasoning steps breaks at the first mistake."></a>
+
+On 230 failed maths solutions, a reward model found 73% of first mistakes but only 45% of points of no return.<br>
+[Code](https://github.com/HarshDubey23/early-failure-detection-cot) · [Paper](https://github.com/HarshDubey23/early-failure-detection-cot/blob/main/paper/main.pdf) · [Dataset](https://huggingface.co/datasets/Harsharhs/ChokeBench)
+
+<br>
+
+<a href="https://github.com/HarshDubey23/RepoTale"><img src="./assets/showcase/repotale.svg" width="100%" alt="RepoTale: imports flow between the parts of a codebase."></a>
+
+Draws a codebase’s architecture from its real imports, and every claim points at a line.<br>
+[Code](https://github.com/HarshDubey23/RepoTale) · [Live demo](https://harshdubey23.github.io/RepoTale/#demo)
 
 <details>
 <summary>More projects</summary>
 
 | Project | What it does | Links |
 | --- | --- | --- |
-| [StrataIQ](https://github.com/HarshDubey23/StrataIQ) | Test a shop’s location before signing the lease. | [Demo](https://strataiq-app.centralindia.cloudapp.azure.com/) |
-| [ProctorIQ](https://github.com/HarshDubey23/ProctorIQ) | Exam monitoring that keeps video on the device. | [Demo](https://proctoriq-exam.onrender.com/) |
+| [StrataIQ](https://github.com/HarshDubey23/StrataIQ) | Tests a shop’s location before the lease is signed, with 10,000 simulated customers. | [Demo](https://strataiq-app.centralindia.cloudapp.azure.com/) |
+| [ProctorIQ](https://github.com/HarshDubey23/ProctorIQ) | Exam monitoring where the video never leaves the device. | [Demo](https://proctoriq-exam.onrender.com/) |
+| [Download More SSD](https://github.com/HarshDubey23/download-more-ssd) | Win back gigabytes on Windows without deleting a file. | [Demo](https://harshdubey23.github.io/download-more-ssd/) |
 | [Keyfall](https://github.com/HarshDubey23/keyfall) | What you lose when Google locks you out. | [Demo](https://harshdubey23.github.io/keyfall/) |
 | [Shakeout](https://github.com/HarshDubey23/shakeout) | See which companies sit inside your phone’s apps. | [Demo](https://harshdubey23.github.io/shakeout/) |
 
@@ -47,22 +71,19 @@ AI and ML engineer in Delhi NCR. I build the checks that sit between an AI agent
 ## Open source
 
 <!-- merges:start -->
-45 pull requests merged into these projects.
+**45 pull requests merged** into projects I don’t own.
 
-| Project&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Merged | One of the fixes |
-| :-- | --: | :-- |
-| <img src="https://raw.githubusercontent.com/mesa/mesa/836047212f9537c87f5f95d0d70e64eaf06559f6/docs/images/mesa_logo.png" width="20" height="20" valign="middle" alt="">&nbsp; [Mesa](https://github.com/mesa/mesa) | [25](https://github.com/search?type=pullrequests&q=is%3Apublic%20is%3Apr%20is%3Amerged%20author%3AHarshDubey23%20org%3Amesa) | A value read halfway through a batch could stay wrong once the batch ended. [#4771](https://github.com/mesa/mesa/pull/4771) |
-| <img src="https://avatars.githubusercontent.com/u/6157633?s=96" width="20" height="20" valign="middle" alt="">&nbsp; [PyGraphistry](https://github.com/graphistry/pygraphistry) | [13](https://github.com/search?type=pullrequests&q=is%3Apublic%20is%3Apr%20is%3Amerged%20author%3AHarshDubey23%20org%3Agraphistry) | A filter that one edge passed also let its twin between the same two nodes through. [#2619](https://github.com/graphistry/pygraphistry/pull/2619) |
-| <img src="https://raw.githubusercontent.com/metabrainz/picard/61277272438e28b230a73f899e6f3777503e9c81/resources/images/128x128/org.musicbrainz.Picard.png" width="20" height="20" valign="middle" alt="">&nbsp; [MusicBrainz](https://github.com/metabrainz/picard) | [4](https://github.com/search?type=pullrequests&q=is%3Apublic%20is%3Apr%20is%3Amerged%20author%3AHarshDubey23%20org%3Ametabrainz) | After a failed lookup, an album’s other versions stayed empty and were never requested again. [#3720](https://github.com/metabrainz/picard/pull/3720) |
-| <img src="https://raw.githubusercontent.com/openvinotoolkit/openvino/3dfbf91e308eec0f959a65ecaa3697e2dc8c20e9/docs/sphinx_setup/_static/favicon.ico" width="20" height="20" valign="middle" alt="">&nbsp; [OpenVINO](https://github.com/openvinotoolkit/openvino_tokenizers) | [1](https://github.com/search?type=pullrequests&q=is%3Apublic%20is%3Apr%20is%3Amerged%20author%3AHarshDubey23%20org%3Aopenvinotoolkit) | Decoding dropped the space before a backslash, which changed code and LaTeX. [#884](https://github.com/openvinotoolkit/openvino_tokenizers/pull/884) |
-| <img src="https://raw.githubusercontent.com/ArduPilot/MethodicConfigurator/889b076cc1af6bf554e0a379ea685023c386bcf7/ardupilot_methodic_configurator/images/ArduPilot_icon.png" width="20" height="20" valign="middle" alt="">&nbsp; [ArduPilot](https://github.com/ArduPilot/MethodicConfigurator) | [1](https://github.com/search?type=pullrequests&q=is%3Apublic%20is%3Apr%20is%3Amerged%20author%3AHarshDubey23%20org%3AArduPilot) | Seven parameters were written to a file twice, so it could not be loaded again. [#2646](https://github.com/ArduPilot/MethodicConfigurator/pull/2646) |
-| <img src="https://raw.githubusercontent.com/aces/cbrain/a18f2f46f7d46095a1de049810cf07f7130136da/BrainPortal/public/images/custom_logos/cb-small_white_blue.png" width="20" height="20" valign="middle" alt="">&nbsp; [CBRAIN](https://github.com/aces/cbrain-cli) | [1](https://github.com/search?type=pullrequests&q=is%3Apublic%20is%3Apr%20is%3Amerged%20author%3AHarshDubey23%20org%3Aaces) | On Windows, a server that was down gave a raw socket error instead of a clear message. [#111](https://github.com/aces/cbrain-cli/pull/111) |
+<table>
+<tr><td align="center" width="33%"><a href="https://github.com/mesa/mesa"><img src="./assets/logos/mesa.png" width="56" height="56" alt="Mesa"></a><br><b>Mesa</b><br><a href="https://github.com/search?type=pullrequests&amp;q=is%3Apublic%20is%3Apr%20is%3Amerged%20author%3AHarshDubey23%20org%3Amesa">25 merged</a></td><td align="center" width="33%"><a href="https://github.com/graphistry/pygraphistry"><img src="./assets/logos/graphistry.png" width="56" height="56" alt="PyGraphistry"></a><br><b>PyGraphistry</b><br><a href="https://github.com/search?type=pullrequests&amp;q=is%3Apublic%20is%3Apr%20is%3Amerged%20author%3AHarshDubey23%20org%3Agraphistry">13 merged</a></td><td align="center" width="33%"><a href="https://github.com/metabrainz/picard"><img src="./assets/logos/picard.png" width="56" height="56" alt="MusicBrainz"></a><br><b>MusicBrainz</b><br><a href="https://github.com/search?type=pullrequests&amp;q=is%3Apublic%20is%3Apr%20is%3Amerged%20author%3AHarshDubey23%20org%3Ametabrainz">4 merged</a></td></tr>
+<tr><td align="center" width="33%"><a href="https://github.com/openvinotoolkit/openvino_tokenizers"><img src="./assets/logos/openvino.svg" width="56" height="56" alt="OpenVINO"></a><br><b>OpenVINO</b><br><a href="https://github.com/search?type=pullrequests&amp;q=is%3Apublic%20is%3Apr%20is%3Amerged%20author%3AHarshDubey23%20org%3Aopenvinotoolkit">1 merged</a></td><td align="center" width="33%"><a href="https://github.com/ArduPilot/MethodicConfigurator"><img src="./assets/logos/ardupilot.png" width="56" height="56" alt="ArduPilot"></a><br><b>ArduPilot</b><br><a href="https://github.com/search?type=pullrequests&amp;q=is%3Apublic%20is%3Apr%20is%3Amerged%20author%3AHarshDubey23%20org%3AArduPilot">1 merged</a></td><td align="center" width="33%"><a href="https://github.com/aces/cbrain-cli"><img src="./assets/logos/cbrain.png" width="56" height="56" alt="CBRAIN"></a><br><b>CBRAIN</b><br><a href="https://github.com/search?type=pullrequests&amp;q=is%3Apublic%20is%3Apr%20is%3Amerged%20author%3AHarshDubey23%20org%3Aaces">1 merged</a></td></tr>
+</table>
 <!-- merges:end -->
 
-I also traced a socket leak in the OpenAI Agents SDK to a second `cancel()` that interrupts cleanup, and tested a fix locally. [Diagnosis](https://github.com/openai/openai-agents-python/issues/6624#issuecomment-7590015382) · [maintainer’s reply](https://github.com/openai/openai-agents-python/issues/6624#issuecomment-7603142005)
+**A few of the fixes**
 
-## Stack
+- [Mesa #4771](https://github.com/mesa/mesa/pull/4771): a value read halfway through a batch could stay wrong once the batch ended.
+- [PyGraphistry #2619](https://github.com/graphistry/pygraphistry/pull/2619): a filter that one edge passed also let its twin between the same two nodes through.
+- [OpenVINO Tokenizers #884](https://github.com/openvinotoolkit/openvino_tokenizers/pull/884): decoding dropped the space before a backslash, which changed code and LaTeX.
+- OpenAI Agents SDK: I traced a socket leak to a second `cancel()` that interrupts cleanup, and tested a fix locally. [Diagnosis](https://github.com/openai/openai-agents-python/issues/6624#issuecomment-7590015382) · [maintainer’s reply](https://github.com/openai/openai-agents-python/issues/6624#issuecomment-7603142005)
 
-Python · TypeScript · MCP · PyTorch · Agent safety & evals · FastAPI · Next.js · Linux · Docker
-
-<sub>The name at the top is drawn by about 2,000 agents in a [small Mesa model](./tools/hero.py).</sub>
+<sub>The name at the top is drawn by agents in a [small Mesa model](./tools/hero.py).</sub>
