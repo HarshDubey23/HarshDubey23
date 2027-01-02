@@ -40,6 +40,16 @@ PROJECTS = (
     ("aces", "CBRAIN", "aces/cbrain-cli", "cbrain.png"),
 )
 COLUMNS = 3
+# Leftover badge files still carry a hardcoded count. Keep those numbers aligned
+# with the same per-organisation search the daily workflow already uses.
+SVG_ORGS = (
+    ("merged-mesa.svg", "mesa"),
+    ("merged-graphistry.svg", "graphistry"),
+    ("merged-metabrainz.svg", "metabrainz"),
+    ("merged-openvinotoolkit.svg", "openvinotoolkit"),
+    ("merged-up-for-grabs.svg", "up-for-grabs"),
+    ("merged-chain-love.svg", "Chain-Love"),
+)
 
 
 def query(org):
@@ -51,6 +61,21 @@ def merge_count(org):
     if result.get("incomplete_results") or result["total_count"] < 1:
         raise RuntimeError(f"Unexpected search result for {org}. Keeping previous counts.")
     return result["total_count"]
+
+
+def refresh_svg_counts(assets, counts_by_org):
+    for path, org in SVG_ORGS:
+        file = assets / path
+        if not file.exists():
+            continue
+        count = counts_by_org[org]
+        svg = file.read_text(encoding="utf-8")
+        updated, matches = re.subn(r'(<text id="count"[^>]*>)[0-9]+(</text>)',
+                                   lambda m: f"{m[1]}{count}{m[2]}", svg)
+        if matches != 1:
+            raise ValueError(f"Expected one count in {path}")
+        if updated != svg:
+            file.write_text(updated, encoding="utf-8", newline="\n")
 
 
 def grid(counts):
@@ -76,6 +101,7 @@ def selftest():
     rows = grid(range(1, len(PROJECTS) + 1))
     assert rows[0].startswith("**21 pull requests") and rows[-1] == "</table>"
     assert sum(row.count("<td") for row in rows) == len(PROJECTS) and len(rows) == 4 + len(PROJECTS) // COLUMNS
+    assert ("merged-mesa.svg", "mesa") in SVG_ORGS
     print("selftest ok")
 
 
@@ -84,5 +110,10 @@ if __name__ == "__main__":
         selftest()
         sys.exit()
     text = README.read_text(encoding="utf-8")
-    text = splice(text, "merges", grid([merge_count(org) for org, *_ in PROJECTS]))
+    counts = [merge_count(org) for org, *_ in PROJECTS]
+    text = splice(text, "merges", grid(counts))
     README.write_text(text, encoding="utf-8", newline="\n")
+    counts_by_org = {org: count for (org, *_), count in zip(PROJECTS, counts, strict=True)}
+    for _, org in SVG_ORGS:
+        counts_by_org.setdefault(org, merge_count(org))
+    refresh_svg_counts(README.parent / "assets", counts_by_org)
